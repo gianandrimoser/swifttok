@@ -8,11 +8,14 @@
 window.SWIFTTOK_CONFIG = {
   // Der Satz auf der Startseite
   tagline:
-    "Your daily dose of Taylor, Harry and quality recipes that will lead you in the one right direction.",
+    "Your daily dose of Taylor, Harry and quality recipes that will lead you in the One right Direction.",
 
-  // Wie lange die Startseite automatisch stehen bleibt (Sekunden).
-  // Mit einem Tipp geht es jederzeit sofort weiter.
-  splashSeconds: 7,
+  // Startseite: Mit einem Tipp geht es weiter zum Feed.
+  // 0 = bleibt stehen, bis man tippt. Eine Zahl (z. B. 8) = geht nach so vielen Sekunden automatisch weiter.
+  splashSeconds: 0,
+
+  // Beiträge im Feed durchmischen (true) oder nach Rubrik sortiert zeigen (false)
+  shufflePosts: true,
 
   // Ab dieser Stunde ist der Feed sichtbar (Zeitzone unten).
   // Von Mitternacht bis zu dieser Stunde bleibt der Feed leer.

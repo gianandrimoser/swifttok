@@ -1,6 +1,6 @@
 # SwiftTok
 
-*Your daily dose of Taylor, Harry and quality recipes that will lead you in the one right direction.*
+*Your daily dose of Taylor, Harry and quality recipes that will lead you in the One right Direction.*
 
 Eine private, nicht-kommerzielle Web-App (PWA) im Stil eines ruhigen Feeds:
 jeden Tag 14 Beiträge über Taylor Swift, One Direction, Harry Styles und «Horizont erweitern»,

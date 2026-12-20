@@ -829,6 +829,215 @@
       ],
       "tip": "Viele Rotweine werden mit tierischen Mitteln geklärt. Für streng vegan einen als vegan gekennzeichneten Wein wählen.",
       "why": null
+    },
+    {
+      "id": "seitan-selbst-gemacht",
+      "title": "Seitan selbst gemacht: saftig, fest und würzig",
+      "diet": "vegan",
+      "time": "1 Std. 30 Min.",
+      "difficulty": "mittel",
+      "servings": 4,
+      "season": "Ganzjährig",
+      "pinned": true,
+      "intro": "Der beste Seitan entsteht nicht im Kochtopf, sondern **gedämpft in Alufolie**. So bleibt er kompakt und bekommt eine «fleischige», leicht faserige Struktur statt schwammig zu werden. Ergibt etwa 500 g.",
+      "ingredients": [
+        {
+          "qty": 150,
+          "unit": "g",
+          "item": "Weizenkleber (Seitan-Fix / «vital wheat gluten», Bioladen oder online)"
+        },
+        {
+          "qty": 30,
+          "unit": "g",
+          "item": "Kichererbsenmehl"
+        },
+        {
+          "qty": 2,
+          "unit": "EL",
+          "item": "Hefeflocken"
+        },
+        {
+          "qty": 1,
+          "unit": "TL",
+          "item": "Knoblauchpulver"
+        },
+        {
+          "qty": 1,
+          "unit": "TL",
+          "item": "Zwiebelpulver"
+        },
+        {
+          "qty": 1,
+          "unit": "TL",
+          "item": "geräuchertes Paprikapulver"
+        },
+        {
+          "qty": 0.5,
+          "unit": "TL",
+          "item": "Pfeffer"
+        },
+        {
+          "qty": 180,
+          "unit": "ml",
+          "item": "kalte Gemüsebouillon (kräftig)"
+        },
+        {
+          "qty": 2,
+          "unit": "EL",
+          "item": "Sojasauce"
+        },
+        {
+          "qty": 1,
+          "unit": "EL",
+          "item": "Tomatenpüree"
+        },
+        {
+          "qty": 1,
+          "unit": "EL",
+          "item": "Olivenöl"
+        },
+        {
+          "qty": 1,
+          "unit": "TL",
+          "item": "Senf"
+        }
+      ],
+      "steps": [
+        "**Trockenes mischen:** Weizenkleber, Kichererbsenmehl, Hefeflocken und alle Gewürze in einer grossen Schüssel gut vermengen.",
+        "**Nasses mischen:** Kalte Bouillon, Sojasauce, Tomatenpüree, Öl und Senf verrühren. Wichtig: Die Flüssigkeit muss kalt sein, sonst wird der Teig zäh.",
+        "**Zusammenbringen:** Die Flüssigkeit zum Trockenen giessen und mit einer Gabel rühren, bis alles feucht ist. Es bildet sich sofort ein elastischer Klumpen.",
+        "**Kneten:** 2 bis 3 Minuten kräftig mit den Händen kneten. Nicht länger, sonst wird der Seitan gummig. Der Teig soll elastisch sein und leicht zurückfedern.",
+        "**Ruhen lassen:** Teig 10 Minuten zugedeckt ruhen lassen. Dann lässt er sich besser formen.",
+        "**Formen:** Zu einer Rolle von ca. 20 cm formen (oder in 2 kleinere Rollen teilen).",
+        "**Einwickeln:** Die Rolle straff in Alufolie (oder Backpapier und dann Alufolie) wickeln und die Enden wie ein Bonbon fest zudrehen. Der Seitan dehnt sich beim Garen aus, also nicht zu locker, aber auch nicht ganz an den Enden knapp.",
+        "**Dämpfen:** In einem Dampfkorb über leicht köchelndem Wasser zugedeckt **60 Minuten** dämpfen. Ab und zu prüfen, ob noch genug Wasser im Topf ist.",
+        "**Abkühlen:** In der Folie vollständig abkühlen lassen, am besten über Nacht im Kühlschrank. Dadurch wird er noch fester und lässt sich dünn schneiden.",
+        "**Verwenden:** In Scheiben oder Streifen schneiden und in etwas Öl knusprig anbraten. Perfekt für Geschnetzeltes, Kebab, Burger oder als «Aufschnitt»."
+      ],
+      "tip": "Der Seitan hält sich im Kühlschrank 5 bis 6 Tage und lässt sich gut einfrieren. Für «Poulet»-Geschmack Paprika weglassen und dafür 1 TL getrockneten Salbei und Thymian nehmen.",
+      "why": "Seitan liefert sehr viel Eiweiss (ca. 25 g pro 100 g) bei wenig Fett. Achtung: Er besteht aus Weizengluten und ist deshalb nichts bei Zöliakie oder Glutenunverträglichkeit."
+    },
+    {
+      "id": "honig-senf-sauce-fondue-chinoise",
+      "title": "Honig-Senf-Sauce für Fondue chinoise",
+      "diet": "vegi",
+      "time": "5 Min.",
+      "difficulty": "einfach",
+      "servings": 4,
+      "season": "Festtage",
+      "pinned": true,
+      "intro": "Süss, scharf und cremig: die Sauce, die beim Fondue chinoise immer zuerst leer ist. In fünf Minuten gerührt, am besten aber eine Stunde vorher, damit sie durchziehen kann.",
+      "ingredients": [
+        {
+          "qty": 3,
+          "unit": "EL",
+          "item": "Dijon-Senf"
+        },
+        {
+          "qty": 1,
+          "unit": "EL",
+          "item": "körniger Senf"
+        },
+        {
+          "qty": 2.5,
+          "unit": "EL",
+          "item": "flüssiger Honig"
+        },
+        {
+          "qty": 4,
+          "unit": "EL",
+          "item": "Mayonnaise"
+        },
+        {
+          "qty": 3,
+          "unit": "EL",
+          "item": "Joghurt nature (oder Saucenhalbrahm)"
+        },
+        {
+          "qty": 1,
+          "unit": "TL",
+          "item": "Zitronensaft"
+        },
+        {
+          "qty": 1,
+          "unit": "Prise",
+          "item": "Salz"
+        },
+        {
+          "qty": null,
+          "unit": "",
+          "item": "frisch gemahlener Pfeffer"
+        },
+        {
+          "qty": 0.5,
+          "unit": "Bund",
+          "item": "Schnittlauch (optional)"
+        }
+      ],
+      "steps": [
+        "Dijon-Senf, körnigen Senf und Honig in einer Schüssel glatt rühren.",
+        "Mayonnaise und Joghurt dazugeben und rühren, bis die Sauce cremig ist.",
+        "Mit Zitronensaft, Salz und Pfeffer abschmecken. Wer es schärfer mag, gibt noch etwas Dijon-Senf dazu, wer es süsser mag, etwas Honig.",
+        "Schnittlauch fein schneiden und unterheben.",
+        "Zugedeckt mindestens 30 Minuten (besser 1 Stunde) kühl stellen, damit sich die Aromen verbinden."
+      ],
+      "tip": "Für eine vegane Version vegane Mayonnaise, Soja-Joghurt und Agavendicksaft statt Honig nehmen. Passt auch super zu Pommes, Ofengemüse und Seitan-Spiessen."
+    },
+    {
+      "id": "pita-fladenbrot",
+      "title": "Das beste Pita-Fladenbrot mit Tasche",
+      "diet": "vegan",
+      "time": "25 Min. + 1 Std. Gehzeit",
+      "difficulty": "einfach",
+      "servings": 8,
+      "servingsLabel": "Stück",
+      "season": "Ganzjährig",
+      "pinned": true,
+      "intro": "Weich, luftig und mit der perfekten Tasche zum Füllen. Das Geheimnis ist **sehr starke Hitze**: Dann bläht sich die Pita im Ofen in wenigen Minuten auf wie ein Ballon.",
+      "ingredients": [
+        {
+          "qty": 500,
+          "unit": "g",
+          "item": "Weissmehl oder Halbweissmehl (plus etwas zum Auswallen)"
+        },
+        {
+          "qty": 7,
+          "unit": "g",
+          "item": "Trockenhefe (1 Päckchen) oder 20 g frische Hefe"
+        },
+        {
+          "qty": 1,
+          "unit": "TL",
+          "item": "Zucker"
+        },
+        {
+          "qty": 10,
+          "unit": "g",
+          "item": "Salz"
+        },
+        {
+          "qty": 300,
+          "unit": "ml",
+          "item": "lauwarmes Wasser"
+        },
+        {
+          "qty": 2,
+          "unit": "EL",
+          "item": "Olivenöl"
+        }
+      ],
+      "steps": [
+        "Hefe und Zucker im lauwarmen Wasser auflösen und 5 Minuten stehen lassen, bis es leicht schäumt.",
+        "Mehl und Salz in einer Schüssel mischen. Hefewasser und Olivenöl dazugeben.",
+        "Alles 8 bis 10 Minuten zu einem glatten, weichen Teig kneten (von Hand oder mit der Küchenmaschine). Er soll kaum mehr kleben.",
+        "Teig in eine geölte Schüssel legen, zudecken und an einem warmen Ort ca. 1 Stunde gehen lassen, bis er sich verdoppelt hat.",
+        "Ofen mit einem Blech (umgedreht) oder Pizzastein auf **250 °C Ober-/Unterhitze** (oder die höchste Stufe) mindestens 15 Minuten vorheizen.",
+        "Teig in 8 gleich grosse Stücke teilen, zu Kugeln formen und 10 Minuten ruhen lassen.",
+        "Jede Kugel auf wenig Mehl zu einem runden Fladen von ca. 15 cm und **4 bis 5 mm Dicke** auswallen. Gleichmässig dick, damit sie schön aufgeht, und nicht einstechen.",
+        "2 bis 3 Fladen direkt auf das heisse Blech legen und **4 bis 5 Minuten** backen, bis sie sich aufblähen und nur leicht Farbe haben.",
+        "Sofort in ein sauberes Küchentuch wickeln. So bleiben sie weich. Mit den restlichen Fladen gleich verfahren."
+      ],
+      "tip": "Ohne Ofen: In einer sehr heissen, trockenen Bratpfanne pro Seite 1 bis 2 Minuten backen, bis sich Blasen bilden. Pita lässt sich gut einfrieren und kurz im Toaster wieder aufbacken. Variante: Mit der Hälfte Vollkornmehl werden sie nussiger und sättigender, dann 20 bis 30 ml mehr Wasser nehmen."
     }
   ]
 }
