@@ -1,0 +1,25 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 512 512" role="img" aria-label="SwiftTok Logo">
+  <!-- SwiftTok Logo: austauschbar. Einfach diese Datei (und die PNGs in /icons) ersetzen. -->
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#16264A"/>
+      <stop offset="1" stop-color="#0B1428"/>
+    </linearGradient>
+    <linearGradient id="gold" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#EBCB8B"/>
+      <stop offset="1" stop-color="#C49A4E"/>
+    </linearGradient>
+  </defs>
+  <rect width="512" height="512" rx="112" fill="url(#bg)"/>
+  <circle cx="256" cy="242" r="150" fill="none" stroke="url(#gold)" stroke-width="6" stroke-opacity=".55"/>
+  <!-- Mondsichel -->
+  <path d="M256 92a150 150 0 1 0 0 300a118 118 0 1 1 0-300z" fill="url(#gold)" fill-opacity=".12"/>
+  <!-- S -->
+  <text x="256" y="318" text-anchor="middle" font-family="Georgia, 'Times New Roman', serif" font-size="230" font-style="italic" fill="url(#gold)">S</text>
+  <!-- Stern -->
+  <path d="M352 132l7 18 18 7-18 7-7 18-7-18-18-7 18-7z" fill="#F4ECD8"/>
+  <!-- Drei Punkte: Taylor, One Direction, Harry -->
+  <circle cx="214" cy="428" r="13" fill="#F2A7C3"/>
+  <circle cx="256" cy="428" r="13" fill="#8ECDF0"/>
+  <circle cx="298" cy="428" r="13" fill="#F4A259"/>
+</svg>
