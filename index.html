@@ -23,8 +23,17 @@
   <div id="splash" class="splash" role="button" tabindex="0" aria-label="Weiter zur App">
     <img class="splash-logo" src="assets/logo.jpg" alt="" width="96" height="96">
     <h1 class="splash-name">SwiftTok</h1>
+    <div id="splash-dedication" class="splash-dedication" hidden>
+      <p class="ded-intro" id="ded-intro"></p>
+      <p class="ded-name" id="ded-name"></p>
+    </div>
+    <form id="name-form" class="name-form" hidden autocomplete="off">
+      <label for="name-input">Wie heisst du?</label>
+      <input id="name-input" type="text" maxlength="30" autocomplete="given-name" autocapitalize="words" enterkeyhint="done" placeholder="Dein Name">
+      <button type="submit">Los geht's</button>
+    </form>
     <p id="splash-tagline" class="splash-tagline"></p>
-    <p class="splash-hint">Tippen, um zu starten</p>
+    <p class="splash-hint" id="splash-hint">Tippen, um zu starten</p>
   </div>
 
   <div id="app" class="app" hidden>

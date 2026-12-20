@@ -10,6 +10,10 @@ window.SWIFTTOK_CONFIG = {
   tagline:
     "Your daily dose of Taylor, Harry and quality recipes that will lead you in the One right Direction.",
 
+  // Widmung auf der Startseite. Beim ersten Öffnen fragt die App nach dem Namen.
+  askName: true,
+  dedicationText: "Personally made with love for",
+
   // Startseite: Mit einem Tipp geht es weiter zum Feed.
   // 0 = bleibt stehen, bis man tippt. Eine Zahl (z. B. 8) = geht nach so vielen Sekunden automatisch weiter.
   splashSeconds: 0,

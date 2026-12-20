@@ -75,6 +75,7 @@
 
   const ICON = {
     back: '<svg viewBox="0 0 24 24"><path d="M15 5l-7 7 7 7"/></svg>',
+    heart: '<svg viewBox="0 0 24 24"><path d="M12 20.5s-7.5-4.6-9.2-9.4C1.6 7.6 3.9 4 7.4 4c2 0 3.6 1.1 4.6 2.7C13 5.1 14.6 4 16.6 4c3.5 0 5.8 3.6 4.6 7.1-1.7 4.8-9.2 9.4-9.2 9.4z"/></svg>',
     star: '<svg viewBox="0 0 24 24"><path d="M12 3.5l2.6 5.3 5.9.9-4.3 4.1 1 5.8L12 16.9 6.8 19.6l1-5.8L3.5 9.7l5.9-.9z"/></svg>',
     play: '<span><svg viewBox="0 0 24 24"><path d="M7 4.5v15l13-7.5z"/></svg></span>',
     book: '<svg viewBox="0 0 24 24" width="18" height="18" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round"><path d="M4 5a2 2 0 0 1 2-2h13v16H6a2 2 0 0 0-2 2zM4 5v16"/></svg>',
@@ -82,27 +83,73 @@
   };
 
   /* ---------------- Startseite ---------------- */
+  const NAME_KEY = "swifttok.name";
+  const getName = () => (localStorage.getItem(NAME_KEY) || "").trim();
+
   function initSplash() {
     const splash = $("#splash");
     $("#splash-tagline").textContent = CFG.tagline || "";
     let done = false;
+    let ready = false; // erst weiter, wenn (falls nötig) ein Name eingegeben wurde
     const go = () => {
-      if (done) return;
+      if (done || !ready) return;
       done = true;
       splash.classList.add("leaving");
       $("#app").hidden = false;
       setTimeout(() => (splash.hidden = true), 650);
     };
-    if (sessionStorage.getItem("swifttok.splash") === "1") {
+    const showDedication = () => {
+      const name = getName();
+      if (!name) return;
+      $("#ded-intro").textContent = CFG.dedicationText || "Personally made with love for";
+      $("#ded-name").textContent = name;
+      $("#splash-dedication").hidden = false;
+    };
+    const needName = CFG.askName !== false && !getName();
+    if (!needName && sessionStorage.getItem("swifttok.splash") === "1") {
       splash.hidden = true;
       $("#app").hidden = false;
       return;
     }
     sessionStorage.setItem("swifttok.splash", "1");
     splash.addEventListener("click", go);
-    splash.addEventListener("keydown", (e) => (e.key === "Enter" || e.key === " ") && go());
+    splash.addEventListener("keydown", (e) => (e.target === splash) && (e.key === "Enter" || e.key === " ") && go());
+
+    if (needName) {
+      // Erster Start auf diesem Handy: Namen abfragen
+      const form = $("#name-form"), input = $("#name-input");
+      form.hidden = false;
+      $("#splash-hint").hidden = true;
+      form.addEventListener("click", (e) => e.stopPropagation());
+      form.addEventListener("submit", (e) => {
+        e.preventDefault();
+        const name = input.value.replace(/\s+/g, " ").trim().slice(0, 30);
+        if (!name) { input.focus(); return; }
+        localStorage.setItem(NAME_KEY, name);
+        input.blur();
+        form.hidden = true;
+        showDedication();
+        $("#splash-hint").hidden = false;
+        ready = true;
+      });
+      return;
+    }
+    showDedication();
+    ready = true;
     // Weiter geht es erst mit einem Tipp. Nur wenn splashSeconds > 0 ist, geht es automatisch weiter.
     if (CFG.splashSeconds > 0) setTimeout(go, CFG.splashSeconds * 1000);
+  }
+
+  /* ---------------- Gespeicherte Beiträge (Herz) ---------------- */
+  const POSTS_KEY = "swifttok.savedPosts";
+  const getSavedPosts = () => { try { return JSON.parse(localStorage.getItem(POSTS_KEY)) || {}; } catch (_) { return {}; } };
+  const isPostSaved = (id) => !!getSavedPosts()[id];
+  function togglePost(p, date) {
+    const s = getSavedPosts();
+    if (s[p.id]) delete s[p.id];
+    else s[p.id] = { ...p, date, savedAt: new Date().toISOString() };
+    localStorage.setItem(POSTS_KEY, JSON.stringify(s));
+    return !!s[p.id];
   }
 
   /* ---------------- Navigation ---------------- */
@@ -119,6 +166,7 @@
     const [kind, id] = h.split("/");
     if (kind === "post" && id) return openPost(decodeURIComponent(id));
     if (kind === "recipe" && id) return openRecipe(decodeURIComponent(id));
+    if (kind === "saved-post" && id) return openPost(decodeURIComponent(id), true);
     const wasOpen = !$("#reader").hidden;
     closeReader();
     closeSheet();
@@ -126,6 +174,7 @@
     // Zurück aus einem Beitrag: Ansicht nicht neu aufbauen (Scroll-Position bleibt)
     if (wasOpen && tab === state.tab && $("#view").children.length && !(tab === "feed" && state.lastLocked !== isLocked(nowParts()))) {
       if (tab === "saved") renderSaved();
+      if (tab === "feed") document.querySelectorAll("[data-heart]").forEach((el) => el.classList.toggle("on", isPostSaved(el.dataset.heart)));
       if (tab === "recipes") document.querySelectorAll("[data-star]").forEach((el) => el.classList.toggle("starred", isSaved(el.dataset.star)));
       return;
     }
@@ -253,6 +302,15 @@
     view.querySelectorAll("[data-post]").forEach((el) =>
       el.addEventListener("click", () => pushRoute("#post/" + encodeURIComponent(el.dataset.post)))
     );
+    view.querySelectorAll("[data-heart]").forEach((el) => {
+      const toggle = (e) => {
+        e.stopPropagation();
+        const post = feed.posts.find((x) => x.id === el.dataset.heart);
+        if (post) el.classList.toggle("on", togglePost(post, feed.date));
+      };
+      el.addEventListener("click", toggle);
+      el.addEventListener("keydown", (e) => (e.key === "Enter" || e.key === " ") && (e.preventDefault(), toggle(e)));
+    });
     const scrollKey = "swifttok.feedScroll." + feed.date;
     const saved = sessionStorage.getItem(scrollKey);
     if (saved) $("#feed").scrollTop = +saved;
@@ -285,23 +343,32 @@
           </div>
           <div class="card-foot">
             <span class="read-btn">${ICON.book} Lesen</span>
-            <span class="read-time">${p.readingMinutes ? `${p.readingMinutes} Min.` : ""}</span>
+            <span class="foot-right"><span class="read-time">${p.readingMinutes ? `${p.readingMinutes} Min.` : ""}</span>
+            <span class="icon-btn card-heart heart ${isPostSaved(p.id) ? "on" : ""}" role="button" tabindex="0" aria-label="Beitrag speichern" data-heart="${esc(p.id)}">${ICON.heart}</span></span>
           </div>
         </button>
       </div>`;
   }
 
   /* ---------------- Beitrag lesen ---------------- */
-  async function openPost(id) {
+  async function openPost(id, fromSaved = false) {
     const t = nowParts();
-    if (isLocked(t)) { history.replaceState(null, "", "#feed"); return route(); }
-    const feed = await loadFeed(t.date);
-    const posts = feed ? feed.posts : [];
-    const idx = posts.findIndex((p) => p.id === id);
-    if (idx < 0) { history.replaceState(null, "", "#feed"); return route(); }
+    let posts = [], date = null, idx = -1;
+    if (!fromSaved && !isLocked(t)) {
+      const feed = await loadFeed(t.date);
+      posts = feed ? feed.posts : [];
+      date = feed && feed.date;
+      idx = posts.findIndex((p) => p.id === id);
+    }
+    if (idx < 0) {
+      // Gespeicherte Beiträge (Herz) sind jederzeit lesbar, auch am Vormittag
+      const saved = getSavedPosts()[id];
+      if (!saved) { history.replaceState(null, "", fromSaved ? "#saved" : "#feed"); return route(); }
+      fromSaved = true; posts = [saved]; date = saved.date; idx = 0;
+    }
     const p = posts[idx];
     const s = sectionOf(p.section);
-    const next = posts[idx + 1];
+    const next = fromSaved ? null : posts[idx + 1];
 
     const reader = $("#reader");
     reader.style.setProperty("--c", s.color);
@@ -309,7 +376,8 @@
       <div class="reader-bar">
         <button class="icon-btn" id="r-back" aria-label="Zurück">${ICON.back}</button>
         <span class="chip">${esc(s.label)}</span>
-        <span class="counter" style="padding-right:10px">${idx + 1} / ${posts.length}</span>
+        ${fromSaved ? "" : `<span class="counter">${idx + 1} / ${posts.length}</span>`}
+        <button class="icon-btn heart ${isPostSaved(p.id) ? "on" : ""}" id="r-heart" aria-label="Beitrag speichern">${ICON.heart}</button>
       </div>
       <div class="progress" id="r-progress"></div>
       <div class="reader-scroll" id="r-scroll">
@@ -317,16 +385,23 @@
           <div class="kicker">${esc(p.type || "")}<span class="lang">${LANG[p.lang] || ""}</span></div>
           <h1>${inline(p.title)}</h1>
           ${p.teaser ? `<p class="lead">${inline(p.teaser)}</p>` : ""}
-          <div class="meta">${esc(prettyDate(feed.date, false))}${p.readingMinutes ? ` · ${p.readingMinutes} Min. Lesezeit` : ""}</div>
+          <div class="meta">${esc(prettyDate(date, false))}${p.readingMinutes ? ` · ${p.readingMinutes} Min. Lesezeit` : ""}</div>
           <div id="r-blocks">${(p.blocks || []).map(renderBlock).join("")}</div>
           ${(p.sources || []).length ? `<button class="sources-btn" id="r-sources">${ICON.book} Quellen anzeigen (${p.sources.length})</button>` : ""}
           ${next ? `<button class="next-btn" id="r-next"><div><small>Nächster Beitrag · ${esc(sectionOf(next.section).label)}</small><span class="t">${inline(next.title)}</span></div>${ICON.back.replace("M15 5l-7 7 7 7", "M9 5l7 7-7 7").replace("<svg", '<svg width="22" height="22" fill="none" stroke="currentColor" stroke-width="1.8"')}</button>`
+               : fromSaved ? `<button class="next-btn" id="r-done"><div><small>Gespeichert</small><span class="t">Zurück zu «Gemerkt»</span></div></button>`
                : `<button class="next-btn" id="r-done"><div><small>Das war's</small><span class="t">Fertig für heute ✦</span></div></button>`}
         </article>
       </div>`;
     reader.hidden = false;
     mountEmbeds(reader, p.blocks || []);
     $("#r-back").onclick = goBack;
+    $("#r-heart").onclick = (e) => {
+      const on = togglePost(p, date);
+      e.currentTarget.classList.toggle("on", on);
+      const card = document.querySelector(`.card-heart[data-heart="${CSS.escape(p.id)}"]`);
+      if (card) card.classList.toggle("on", on);
+    };
     const src = $("#r-sources");
     if (src) src.onclick = () => openSheet(p.sources);
     if (next) $("#r-next").onclick = () => { history.replaceState({ st: true }, "", "#post/" + encodeURIComponent(next.id)); route(); };
@@ -593,20 +668,36 @@
     const unpinned = getUnpinned();
     const pinned = pool.filter((r) => r.pinned && !unpinned.includes(r.id) && !own.some((o) => o.id === r.id));
     const list = [...own, ...pinned];
+    const posts = Object.values(getSavedPosts()).sort((a, b) => (b.savedAt || "").localeCompare(a.savedAt || ""));
+    const recipeItem = (r) => {
+      const d = DIET[r.diet] || DIET.vegi;
+      return `<button class="saved-item" data-recipe="${esc(r.id)}"><span class="dot" style="background:${d.color}">${esc(r.title.charAt(0))}</span>
+        <div><h4>${esc(r.title)}</h4><small>${esc(d.label)} · ${esc(r.time || "")}</small></div></button>`;
+    };
+    const postItem = (p) => {
+      const sec = sectionOf(p.section);
+      return `<button class="saved-item" data-saved-post="${esc(p.id)}"><span class="dot heart-dot" style="background:${sec.color}">${ICON.heart}</span>
+        <div><h4>${inline(p.title)}</h4><small>${esc(sec.label)} · ${esc(p.type || "")} · ${esc(prettyDate(p.date, false))}</small></div></button>`;
+    };
+    const name = getName();
     view.innerHTML = `<div class="scroll"><div class="page">
-      <div class="page-head"><h2>Gemerkt</h2><p>Deine Lieblingsrezepte, gespeichert auf diesem Gerät.</p></div>
-      ${list.length ? list.map((r) => {
-        const d = DIET[r.diet] || DIET.vegi;
-        return `<button class="saved-item" data-recipe="${esc(r.id)}"><span class="dot" style="background:${d.color}">${esc(r.title.charAt(0))}</span>
-          <div><h4>${esc(r.title)}</h4><small>${esc(d.label)} · ${esc(r.time || "")}</small></div></button>`;
-      }).join("") : `<div class="empty">${ICON.star}<br>Noch nichts gemerkt.<br>Tippe bei einem Rezept auf den Stern.</div>`}
+      <div class="page-head"><h2>Gemerkt</h2><p>Alles gespeichert auf diesem Handy, jederzeit abrufbar.</p></div>
+      <h3 class="saved-h">♥ Beiträge</h3>
+      ${posts.length ? posts.map(postItem).join("") : `<div class="empty small">Tippe bei einem Beitrag auf das Herz, um ihn hier zu speichern.</div>`}
+      <h3 class="saved-h">★ Rezepte</h3>
+      ${list.length ? list.map(recipeItem).join("") : `<div class="empty small">Tippe bei einem Rezept auf den Stern.</div>`}
+      ${CFG.askName !== false ? `<p class="name-change">${name ? `Made with love for ${esc(name)} · ` : ""}<button id="change-name">Name ändern</button></p>` : ""}
     </div></div>`;
     view.querySelectorAll("[data-recipe]").forEach((el) =>
       el.addEventListener("click", () => pushRoute("#recipe/" + encodeURIComponent(el.dataset.recipe)))
     );
+    view.querySelectorAll("[data-saved-post]").forEach((el) =>
+      el.addEventListener("click", () => pushRoute("#saved-post/" + encodeURIComponent(el.dataset.savedPost)))
+    );
+    const cn = $("#change-name");
+    if (cn) cn.onclick = () => { localStorage.removeItem(NAME_KEY); sessionStorage.removeItem("swifttok.splash"); location.hash = "#feed"; location.reload(); };
   }
 
-  // Mengen hübsch runden: Gramm/Milliliter auf ganze bzw. 5er-Zahlen, Löffel & Stück auf Viertel
   function fmtQty(q, unit) {
     if (q == null) return "";
     let r;
