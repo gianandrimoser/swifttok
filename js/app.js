@@ -459,24 +459,45 @@
 
   function mountYouTube(el, b) {
     const watchUrl = `https://www.youtube.com/watch?v=${encodeURIComponent(b.id)}${b.start ? `&t=${b.start}s` : ""}`;
+    const fsBtn = () => el.parentNode && el.parentNode.querySelector(".yt-fs");
+    const removeFs = () => { const x = fsBtn(); if (x) x.remove(); };
+    // Knopf für Querformat im Vollbild (Android & Computer; auf dem iPhone nutzt man den Vollbild-Knopf im Player)
+    const addFs = () => {
+      if (fsBtn() || !(document.fullscreenEnabled || document.webkitFullscreenEnabled)) return;
+      const btn = document.createElement("button");
+      btn.className = "yt-fs";
+      btn.innerHTML = '<svg viewBox="0 0 24 24" width="18" height="18" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round"><path d="M4 9V4h5M20 9V4h-5M4 15v5h5M20 15v5h-5"/></svg> Quer im Vollbild ansehen';
+      btn.onclick = async () => {
+        const target = el.querySelector("iframe") || el;
+        try {
+          if (target.requestFullscreen) await target.requestFullscreen();
+          else if (target.webkitRequestFullscreen) target.webkitRequestFullscreen();
+          if (screen.orientation && screen.orientation.lock) await screen.orientation.lock("landscape").catch(() => {});
+        } catch (_) {}
+      };
+      el.after(btn);
+    };
     const facade = (label) => {
+      removeFs();
       el.className = "yt";
       el.innerHTML = `<img loading="lazy" alt="" src="https://i.ytimg.com/vi/${esc(b.id)}/hqdefault.jpg">
         <button class="yt-play play-badge" aria-label="${esc(label)}">${ICON.play}</button>`;
       el.querySelector("button").onclick = play;
     };
     const fallback = () => {
+      removeFs();
       el.className = "yt";
       el.innerHTML = `<div class="yt-fallback">Dieses Video lässt sich hier leider nicht abspielen.<a href="${esc(watchUrl)}" target="_blank" rel="noopener noreferrer">Auf YouTube ansehen</a></div>`;
     };
     function play() {
       el.innerHTML = `<div class="yt-host"></div>`;
+      addFs();
       const host = el.firstChild;
       loadYouTubeApi().then((YT) => {
         const player = new YT.Player(host, {
           host: "https://www.youtube-nocookie.com",
           videoId: b.id,
-          playerVars: { autoplay: 1, playsinline: 1, rel: 0, modestbranding: 1, iv_load_policy: 3, start: b.start || 0, end: b.end || undefined },
+          playerVars: { autoplay: 1, playsinline: 1, rel: 0, modestbranding: 1, iv_load_policy: 3, fs: 1, start: b.start || 0, end: b.end || undefined },
           events: {
             onStateChange: (e) => {
               if (e.data === 0) { // Video zu Ende: Player entfernen, damit keine Vorschläge erscheinen
@@ -777,6 +798,10 @@
       else if (!$("#reader").hidden) goBack();
     });
     window.addEventListener("hashchange", route);
+    // Nach dem Vollbild die Ausrichtung wieder freigeben
+    document.addEventListener("fullscreenchange", () => {
+      if (!document.fullscreenElement && screen.orientation && screen.orientation.unlock) { try { screen.orientation.unlock(); } catch (_) {} }
+    });
     // Wenn die App wieder geöffnet wird: prüfen, ob ein neuer Tag / 12:00 erreicht ist
     document.addEventListener("visibilitychange", () => {
       if (document.visibilityState !== "visible") return;
