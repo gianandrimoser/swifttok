@@ -109,7 +109,8 @@ Ziele pro Ausgabe:
   `"Foto: Name / Unsplash"`). Die Commons-Dateiseite gehört zusätzlich in die `sources`.
 - Bilder **prüfen**: Die Adresse muss wirklich ein Bild liefern (Dateiseite oder
   `https://commons.wikimedia.org/w/api.php?action=query&titles=File:NAME&prop=imageinfo&iiprop=url|extmetadata&iiurlwidth=1280&format=json`
-  zeigt `thumburl`, Urheber und Lizenz). Keine geratenen Adressen! Lässt sich ein Bild nicht prüfen,
+  zeigt `thumburl`, Urheber und Lizenz; mit `curl -A "SwiftTok-Recherche/1.0 (https://github.com/gianandrimoser/swifttok)"`
+  abrufen, ohne diese Kennung blockiert Wikimedia). Keine geratenen Adressen! Lässt sich ein Bild nicht prüfen,
   lieber weglassen. Lädt ein Bild trotzdem nicht, blendet die App es automatisch aus.
 - Nur Bilder, die die Person respektvoll zeigen (Bühne, Event, Porträt). Keine Paparazzi-Fotos,
   keine Fotos von Kindern oder Privatsituationen.
