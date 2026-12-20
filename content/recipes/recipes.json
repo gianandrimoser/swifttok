@@ -832,29 +832,49 @@
     },
     {
       "id": "seitan-selbst-gemacht",
-      "title": "Seitan selbst gemacht: saftig, fest und würzig",
+      "title": "Seitan aus Mehl: zart-faserig wie Poulet",
       "diet": "vegan",
-      "time": "1 Std. 30 Min.",
-      "difficulty": "mittel",
+      "time": "ca. 4 Std. + Ruhezeit über Nacht",
+      "difficulty": "anspruchsvoll",
       "servings": 4,
       "season": "Ganzjährig",
       "pinned": true,
-      "intro": "Der beste Seitan entsteht nicht im Kochtopf, sondern **gedämpft in Alufolie**. So bleibt er kompakt und bekommt eine «fleischige», leicht faserige Struktur statt schwammig zu werden. Ergibt etwa 500 g.",
+      "intro": "Das ist die klassische, ursprüngliche Methode: Seitan direkt aus Mehl, ganz ohne gekauftes Glutenpulver. Man wäscht aus einem Teig die Stärke heraus, bis nur das reine Weizeneiweiss übrig bleibt. Das braucht Zeit und Geduld, aber nur so bekommt man diese **faserige, saftige Struktur, die sich wie Poulet zerzupfen lässt**. Aus 1 kg Mehl entstehen etwa 300 g rohes Gluten und nach dem Garen rund 450 g Seitan.",
       "ingredients": [
         {
-          "qty": 150,
+          "qty": 1000,
           "unit": "g",
-          "item": "Weizenkleber (Seitan-Fix / «vital wheat gluten», Bioladen oder online)"
+          "item": "Zopfmehl oder Weissmehl (möglichst eiweissreich: 12 g Eiweiss oder mehr pro 100 g, siehe Packung)"
         },
         {
-          "qty": 30,
-          "unit": "g",
-          "item": "Kichererbsenmehl"
+          "qty": 620,
+          "unit": "ml",
+          "item": "kaltes Wasser (für den Teig)"
         },
         {
-          "qty": 2,
+          "qty": 1,
+          "unit": "TL",
+          "item": "Salz (für den Teig)"
+        },
+        {
+          "qty": null,
+          "unit": "",
+          "item": "viel kaltes Wasser zum Auswaschen (mehrere Liter)"
+        },
+        {
+          "qty": null,
+          "unit": "",
+          "item": "**Würze zum Einkneten:**"
+        },
+        {
+          "qty": 1,
           "unit": "EL",
-          "item": "Hefeflocken"
+          "item": "weisse Misopaste (oder 1 EL helle Sojasauce)"
+        },
+        {
+          "qty": 1,
+          "unit": "EL",
+          "item": "neutrales Öl (macht den Seitan zarter)"
         },
         {
           "qty": 1,
@@ -867,55 +887,96 @@
           "item": "Zwiebelpulver"
         },
         {
-          "qty": 1,
+          "qty": 0.5,
           "unit": "TL",
-          "item": "geräuchertes Paprikapulver"
+          "item": "weisser Pfeffer"
         },
         {
           "qty": 0.5,
           "unit": "TL",
-          "item": "Pfeffer"
+          "item": "getrockneter Salbei oder Thymian, fein zerrieben"
         },
         {
-          "qty": 180,
-          "unit": "ml",
-          "item": "kalte Gemüsebouillon (kräftig)"
+          "qty": null,
+          "unit": "",
+          "item": "**«Poulet»-Brühe zum Garen:**"
+        },
+        {
+          "qty": 2,
+          "unit": "l",
+          "item": "Wasser"
+        },
+        {
+          "qty": 3,
+          "unit": "TL",
+          "item": "Gemüsebouillon-Pulver (ideal: vegane Bouillon «Huhn-Art»)"
         },
         {
           "qty": 2,
           "unit": "EL",
-          "item": "Sojasauce"
+          "item": "Hefeflocken"
         },
         {
           "qty": 1,
           "unit": "EL",
-          "item": "Tomatenpüree"
+          "item": "helle Sojasauce"
         },
         {
           "qty": 1,
-          "unit": "EL",
-          "item": "Olivenöl"
+          "unit": "",
+          "item": "Zwiebel, halbiert"
+        },
+        {
+          "qty": 3,
+          "unit": "",
+          "item": "Knoblauchzehen, angedrückt"
         },
         {
           "qty": 1,
+          "unit": "",
+          "item": "Karotte, in Stücken"
+        },
+        {
+          "qty": 1,
+          "unit": "",
+          "item": "Lorbeerblatt"
+        },
+        {
+          "qty": 3,
+          "unit": "Zweige",
+          "item": "Thymian"
+        },
+        {
+          "qty": 0.5,
           "unit": "TL",
-          "item": "Senf"
+          "item": "Kurkuma (für die helle, goldene Farbe)"
+        },
+        {
+          "qty": null,
+          "unit": "",
+          "item": "Ausserdem: Gaze/Käsetuch oder ein sauberes, dünnes Küchentuch und Küchenschnur"
         }
       ],
       "steps": [
-        "**Trockenes mischen:** Weizenkleber, Kichererbsenmehl, Hefeflocken und alle Gewürze in einer grossen Schüssel gut vermengen.",
-        "**Nasses mischen:** Kalte Bouillon, Sojasauce, Tomatenpüree, Öl und Senf verrühren. Wichtig: Die Flüssigkeit muss kalt sein, sonst wird der Teig zäh.",
-        "**Zusammenbringen:** Die Flüssigkeit zum Trockenen giessen und mit einer Gabel rühren, bis alles feucht ist. Es bildet sich sofort ein elastischer Klumpen.",
-        "**Kneten:** 2 bis 3 Minuten kräftig mit den Händen kneten. Nicht länger, sonst wird der Seitan gummig. Der Teig soll elastisch sein und leicht zurückfedern.",
-        "**Ruhen lassen:** Teig 10 Minuten zugedeckt ruhen lassen. Dann lässt er sich besser formen.",
-        "**Formen:** Zu einer Rolle von ca. 20 cm formen (oder in 2 kleinere Rollen teilen).",
-        "**Einwickeln:** Die Rolle straff in Alufolie (oder Backpapier und dann Alufolie) wickeln und die Enden wie ein Bonbon fest zudrehen. Der Seitan dehnt sich beim Garen aus, also nicht zu locker, aber auch nicht ganz an den Enden knapp.",
-        "**Dämpfen:** In einem Dampfkorb über leicht köchelndem Wasser zugedeckt **60 Minuten** dämpfen. Ab und zu prüfen, ob noch genug Wasser im Topf ist.",
-        "**Abkühlen:** In der Folie vollständig abkühlen lassen, am besten über Nacht im Kühlschrank. Dadurch wird er noch fester und lässt sich dünn schneiden.",
-        "**Verwenden:** In Scheiben oder Streifen schneiden und in etwas Öl knusprig anbraten. Perfekt für Geschnetzeltes, Kebab, Burger oder als «Aufschnitt»."
+        "**Teig kneten:** Mehl und Salz in einer grossen Schüssel mischen. Das kalte Wasser nach und nach zugeben und 8 bis 10 Minuten kräftig zu einem festen, glatten Teig kneten (von Hand oder in der Küchenmaschine). Der Teig soll fester sein als ein Brotteig. Je länger du knetest, desto stärker entwickelt sich das Gluten.",
+        "**Ruhen lassen (wichtig!):** Den Teig zu einer Kugel formen, in die Schüssel legen und ganz mit kaltem Wasser bedecken. Mindestens **2 Stunden** ruhen lassen, am besten aber **über Nacht im Kühlschrank**. In dieser Zeit verbinden sich die Eiweisse zu langen Strängen. Das ist der wichtigste Schritt für die Fasern und macht das Auswaschen viel leichter.",
+        "**Erstes Auswaschen:** Das Einweichwasser abgiessen. Frisches lauwarmes Wasser einfüllen und den Teig unter Wasser kneten, drücken und quetschen. Das Wasser wird sofort milchig weiss: Das ist die Stärke. Den Teig dabei immer zusammenhalten, damit er nicht in kleine Stücke zerfällt.",
+        "**Wasser wechseln:** Sobald das Wasser richtig trüb ist, abgiessen (über ein Sieb, falls sich Stückchen lösen) und durch frisches ersetzen. Das wiederholst du **8 bis 12 Mal**. Am Anfang zerfällt der Teig fast und wirkt wie Hüttenkäse. Keine Panik: Das ist normal. Einfach die Stückchen immer wieder zusammendrücken, sie verbinden sich wieder.",
+        "**Warm und kalt abwechseln:** Ein Trick für die Struktur: Mit lauwarmem Wasser löst sich die Stärke schneller, mit kaltem Wasser zieht sich das Gluten zusammen und wird fester. Wasche zuerst lauwarm und die letzten 2 bis 3 Runden eiskalt.",
+        "**Fertig ist es, wenn …** das Wasser beim Kneten nur noch ganz leicht trüb wird und der Teig gummiartig, hellbeige und sehr elastisch ist. Es dauert insgesamt etwa 20 bis 30 Minuten. Zieh ein Stück auseinander: Du siehst jetzt feine Fasern und Löcher wie in einem Schwamm. Übrig bleiben etwa 300 g.",
+        "**Abtropfen und entspannen:** Das Gluten in einem Sieb abtropfen lassen und gut ausdrücken. Dann **30 Minuten** abgedeckt ruhen lassen. Frisch ausgewaschen ist es sehr widerspenstig, nach der Pause lässt es sich besser formen.",
+        "**Würzen:** Das Gluten flach auseinanderziehen. Miso, Öl, Knoblauch- und Zwiebelpulver, weissen Pfeffer und Salbei darauf verteilen. Zusammenklappen und 2 bis 3 Minuten kneten, falten und quetschen, bis die Würze verteilt ist. Es fühlt sich zuerst rutschig an, das wird aber wieder.",
+        "**Fasern formen: Strecken und Falten.** Jetzt kommt das Geheimnis für die Poulet-Textur. Das Gluten zu einem langen Strang ziehen (ca. 40 cm), dann in der Mitte falten, sodass die Stränge nebeneinander liegen. Wieder in die Länge ziehen und falten. Das **5 bis 6 Mal** wiederholen. So richten sich alle Fasern in die gleiche Richtung aus, wie bei einem Muskel.",
+        "**Rollen und binden:** Den gefalteten Strang zum Schluss eng zu einer Rolle oder einem flachen «Pouletbrust»-Stück zusammendrehen. Straff in Gaze oder ein dünnes Tuch einwickeln, die Enden zudrehen und mit Küchenschnur alle 3 cm fest umwickeln. Je straffer, desto kompakter und fleischiger wird der Seitan. Locker gewickelt wird er schwammig.",
+        "**Zuerst dämpfen:** Die Rolle in einen Dampfkorb legen und zugedeckt **30 Minuten** über leicht köchelndem Wasser dämpfen. Das fixiert die Form und die Fasern, bevor der Seitan in die Brühe kommt. Dieser Schritt macht den grössten Unterschied zwischen «gummig» und «wie Poulet».",
+        "**Brühe vorbereiten:** In der Zwischenzeit alle Zutaten für die Brühe in einen grossen Topf geben und aufkochen, dann auf kleinste Stufe zurückschalten.",
+        "**Sanft simmern:** Die gedämpfte Rolle (mit Tuch) in die heisse Brühe legen. **45 bis 60 Minuten ziehen lassen, ohne dass es sprudelnd kocht.** Die Brühe soll nur ganz leicht simmern (ca. 90 °C, kleine Bläschen am Rand). Starkes Kochen lässt den Seitan aufquellen und schwammig werden. Ab und zu wenden.",
+        "**Abkühlen in der Brühe:** Topf vom Herd nehmen und den Seitan **in der Brühe** vollständig abkühlen lassen, dann zugedeckt über Nacht in den Kühlschrank stellen. So saugt er Geschmack auf, bleibt saftig und wird beim Abkühlen noch fester.",
+        "**Auspacken und zerzupfen:** Am nächsten Tag das Tuch entfernen. Den Seitan **in Faserrichtung** mit zwei Gabeln oder den Händen in Stücke zupfen (wie Pulled Chicken) oder quer zur Faser in Scheiben schneiden (wie Pouletbrust).",
+        "**Anbraten:** Für das beste Ergebnis die Stücke gut trocken tupfen und in etwas Öl bei mittlerer bis hoher Hitze rundum goldbraun und knusprig braten. Erst jetzt mit Salz, Pfeffer, Paprika oder deiner Lieblingssauce würzen. Perfekt für Geschnetzeltes, Curry, Wraps, Kebab, Nuggets oder Salat."
       ],
-      "tip": "Der Seitan hält sich im Kühlschrank 5 bis 6 Tage und lässt sich gut einfrieren. Für «Poulet»-Geschmack Paprika weglassen und dafür 1 TL getrockneten Salbei und Thymian nehmen.",
-      "why": "Seitan liefert sehr viel Eiweiss (ca. 25 g pro 100 g) bei wenig Fett. Achtung: Er besteht aus Weizengluten und ist deshalb nichts bei Zöliakie oder Glutenunverträglichkeit."
+      "tip": "**Stärkewasser nicht wegschütten:** Das erste, sehr milchige Wasser ein paar Stunden stehen lassen. Die Stärke setzt sich unten ab. Das Wasser vorsichtig abgiessen, die Stärke bleibt übrig und eignet sich zum Binden von Saucen oder für Pfannkuchen. **Lagern:** In der Brühe hält der Seitan im Kühlschrank 5 bis 6 Tage, eingefroren (in Portionen, mit etwas Brühe) etwa 3 Monate. **Häufige Fehler:** zu kurz geruht (Teig zerfällt beim Waschen), zu locker gewickelt (schwammig), zu stark gekocht (aufgebläht, «Hirn»-Textur).",
+      "why": "Seitan ist fast reines Weizeneiweiss: etwa 25 g Eiweiss pro 100 g, kaum Fett. Wichtig: Er besteht aus Gluten und ist deshalb nichts bei Zöliakie oder Glutenunverträglichkeit. Zopfmehl hat in der Schweiz meist mehr Eiweiss als normales Weissmehl und ergibt deshalb mehr Seitan."
     },
     {
       "id": "honig-senf-sauce-fondue-chinoise",
@@ -1038,6 +1099,107 @@
         "Sofort in ein sauberes Küchentuch wickeln. So bleiben sie weich. Mit den restlichen Fladen gleich verfahren."
       ],
       "tip": "Ohne Ofen: In einer sehr heissen, trockenen Bratpfanne pro Seite 1 bis 2 Minuten backen, bis sich Blasen bilden. Pita lässt sich gut einfrieren und kurz im Toaster wieder aufbacken. Variante: Mit der Hälfte Vollkornmehl werden sie nussiger und sättigender, dann 20 bis 30 ml mehr Wasser nehmen."
+    },
+    {
+      "id": "chili-crisp-honig",
+      "title": "Chili Crisp mit Honig: knusprig, scharf, süss",
+      "diet": "vegi",
+      "time": "45 Min.",
+      "difficulty": "mittel",
+      "servings": 1,
+      "servingsLabel": "Glas (ca. 350 ml)",
+      "season": "Ganzjährig",
+      "pinned": true,
+      "intro": "Das knusprige Chili-Öl, das auf alles passt: Nudeln, Spiegeleier, Dumplings, Reis, Pizza, Avocado-Toast und sogar Vanilleglace. Knusprige Schalotten, Knoblauch und Erdnüsse in duftendem Gewürzöl, mit einer süssen Note von Honig.",
+      "ingredients": [
+        {
+          "qty": 250,
+          "unit": "ml",
+          "item": "neutrales Öl (Erdnuss- oder Rapsöl HOLL)"
+        },
+        {
+          "qty": 4,
+          "unit": "",
+          "item": "Schalotten, sehr fein und gleichmässig geschnitten"
+        },
+        {
+          "qty": 8,
+          "unit": "",
+          "item": "Knoblauchzehen, fein gehackt"
+        },
+        {
+          "qty": 2,
+          "unit": "",
+          "item": "Sternanis"
+        },
+        {
+          "qty": 1,
+          "unit": "",
+          "item": "kleine Zimtstange"
+        },
+        {
+          "qty": 1,
+          "unit": "Stück",
+          "item": "Ingwer (3 cm), in Scheiben"
+        },
+        {
+          "qty": 1,
+          "unit": "TL",
+          "item": "Szechuanpfeffer (plus ½ TL gemahlen für die Schüssel)"
+        },
+        {
+          "qty": 4,
+          "unit": "EL",
+          "item": "mildere Chiliflocken (z. B. koreanische Gochugaru)"
+        },
+        {
+          "qty": 1.5,
+          "unit": "EL",
+          "item": "scharfe Chiliflocken (nach Geschmack)"
+        },
+        {
+          "qty": 2,
+          "unit": "EL",
+          "item": "Sesam, geröstet"
+        },
+        {
+          "qty": 40,
+          "unit": "g",
+          "item": "geröstete, ungesalzene Erdnüsse, grob gehackt"
+        },
+        {
+          "qty": 2,
+          "unit": "EL",
+          "item": "flüssiger Honig"
+        },
+        {
+          "qty": 1,
+          "unit": "EL",
+          "item": "helle Sojasauce"
+        },
+        {
+          "qty": 1,
+          "unit": "TL",
+          "item": "Salz"
+        },
+        {
+          "qty": 1,
+          "unit": "TL",
+          "item": "Zucker (optional, für extra Knusprigkeit)"
+        }
+      ],
+      "steps": [
+        "**Schalotten frittieren:** Schalotten mit dem Öl **kalt** in einen kleinen Topf geben. Bei mittlerer Hitze unter häufigem Rühren 10 bis 15 Minuten braten, bis sie gleichmässig goldbraun sind. Mit einer Schaumkelle herausnehmen und auf Küchenpapier ausbreiten. Sie werden beim Abkühlen knusprig. Lieber etwas zu früh herausnehmen, sie dunkeln nach.",
+        "**Knoblauch frittieren:** Hitze reduzieren, Knoblauch ins gleiche Öl geben und 3 bis 5 Minuten hellgolden braten. Herausnehmen und zu den Schalotten legen. Knoblauch wird schnell bitter, also gut aufpassen.",
+        "**Öl aromatisieren:** Sternanis, Zimt, Ingwer und Szechuanpfeffer ins Öl geben und bei kleiner Hitze 10 Minuten ziehen lassen, ohne dass etwas verbrennt. Dann die Gewürze herausfischen.",
+        "**Chili-Mischung vorbereiten:** In einer **hitzefesten** Schüssel (Glas oder Metall) beide Chiliflocken, Sesam, Salz, Zucker und den gemahlenen Szechuanpfeffer mischen.",
+        "**Heiss übergiessen:** Das Öl nochmals erhitzen, bis es leicht schimmert (ca. 140 °C; ein Chiliflocken-Krümel soll sofort brutzeln, aber nicht schwarz werden). Das heisse Öl in 2 bis 3 Portionen über die Chili-Mischung giessen und rühren. Es zischt und duftet herrlich. Vorsicht, nicht zu heiss, sonst werden die Chiliflocken bitter.",
+        "**Abkühlen lassen:** 10 bis 15 Minuten warten, bis das Öl nur noch lauwarm ist.",
+        "**Honig und Sojasauce:** Jetzt Honig und Sojasauce einrühren. Der Honig löst sich nicht ganz im Öl auf, sondern bildet kleine süsse Tröpfchen. Das ist richtig so: Einfach vor dem Servieren umrühren.",
+        "**Knuspriges dazu:** Erst wenn das Öl ganz abgekühlt ist, die Schalotten, den Knoblauch und die Erdnüsse unterrühren. So bleiben sie knusprig.",
+        "**Abfüllen:** In ein sauberes Schraubglas füllen. Am besten schmeckt es nach einem Tag, wenn die Aromen durchgezogen sind."
+      ],
+      "tip": "Im Kühlschrank aufbewahren und innerhalb von 3 bis 4 Wochen aufbrauchen (wegen Knoblauch, Honig und Sojasauce). Vor dem Gebrauch immer umrühren und mit einem sauberen Löffel herausnehmen. Für eine vegane Version Honig durch Ahornsirup ersetzen. Ohne Erdnüsse (Allergie) mit gerösteten Sonnenblumenkernen."
     }
   ]
 }
