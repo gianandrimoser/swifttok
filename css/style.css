@@ -315,3 +315,9 @@ figure.photo img { width: 100%; border-radius: 14px; display: block; }
   .card-wrap { padding-left: max(14px, env(safe-area-inset-left)); padding-right: max(14px, env(safe-area-inset-right)); }
   .article { max-width: 760px; padding-left: max(22px, env(safe-area-inset-left)); padding-right: max(22px, env(safe-area-inset-right)); }
 }
+
+/* Motivationsspruch am Vormittag */
+.motivation { font-family: var(--serif); font-size: 1.22rem !important; line-height: 1.6 !important; color: var(--cream) !important; max-width: 30ch !important; margin: 22px auto 18px !important; }
+.motivation strong { display: block; margin-top: 12px; font-size: 1.5rem; font-weight: 400; color: var(--gold); letter-spacing: .02em; }
+.unlock-note { font-size: .78rem !important; letter-spacing: .12em; text-transform: uppercase; color: var(--muted) !important; margin: 6px 0 0 !important; }
+.locked .countdown { margin-top: 4px; }

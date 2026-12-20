@@ -26,6 +26,11 @@ window.SWIFTTOK_CONFIG = {
   unlockHour: 12,
   timeZone: "Europe/Zurich",
 
+  // Motivationsspruch im Feed von Mitternacht bis 12:00 (über dem Countdown).
+  // **fett** wird golden hervorgehoben. Leer lassen ("") für den Standardtext.
+  morningMessage:
+    "Do something for your mind, move your body, and work hard for your goals. Your daily dose of news about your passion is waiting for you at noon. Work first, then reward. **Earn it! 💪**",
+
   // Falls die Ausgabe von heute (noch) fehlt: die neueste vorhandene
   // Ausgabe zeigen (true) oder einen leeren Feed (false).
   // Gilt nur nach 12:00 – am Vormittag bleibt der Feed immer leer.
