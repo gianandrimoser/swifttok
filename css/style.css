@@ -321,3 +321,10 @@ figure.photo img { width: 100%; border-radius: 14px; display: block; }
 .motivation strong { display: block; margin-top: 12px; font-size: 1.5rem; font-weight: 400; color: var(--gold); letter-spacing: .02em; }
 .unlock-note { font-size: .78rem !important; letter-spacing: .12em; text-transform: uppercase; color: var(--muted) !important; margin: 6px 0 0 !important; }
 .locked .countdown { margin-top: 4px; }
+
+/* Gemerkt: zwei Bereiche zum Umschalten */
+.seg { display: grid; grid-template-columns: 1fr 1fr; gap: 4px; padding: 4px; margin: 4px 0 16px; border-radius: 14px; background: var(--night-2); border: 1px solid rgba(244,236,216,.08); position: sticky; top: 0; z-index: 2; }
+.seg-btn { padding: 11px 8px; border-radius: 10px; font-size: .95rem; color: var(--cream-dim); }
+.seg-btn span { font-size: .75rem; color: var(--muted); margin-left: 4px; }
+.seg-btn.active { background: var(--gold); color: var(--night); font-weight: 600; }
+.seg-btn.active span { color: var(--night); opacity: .7; }

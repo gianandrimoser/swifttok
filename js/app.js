@@ -701,12 +701,16 @@
         <div><h4>${inline(p.title)}</h4><small>${esc(sec.label)} · ${esc(p.type || "")} · ${esc(prettyDate(p.date, false))}</small></div></button>`;
     };
     const name = getName();
+    const sub = sessionStorage.getItem("swifttok.savedTab") || "posts";
     view.innerHTML = `<div class="scroll"><div class="page">
       <div class="page-head"><h2>Gemerkt</h2><p>Alles gespeichert auf diesem Handy, jederzeit abrufbar.</p></div>
-      <h3 class="saved-h">♥ Beiträge</h3>
-      ${posts.length ? posts.map(postItem).join("") : `<div class="empty small">Tippe bei einem Beitrag auf das Herz, um ihn hier zu speichern.</div>`}
-      <h3 class="saved-h">★ Rezepte</h3>
-      ${list.length ? list.map(recipeItem).join("") : `<div class="empty small">Tippe bei einem Rezept auf den Stern.</div>`}
+      <div class="seg" role="tablist">
+        <button class="seg-btn ${sub === "posts" ? "active" : ""}" data-sub="posts" role="tab">♥ Beiträge <span>${posts.length}</span></button>
+        <button class="seg-btn ${sub === "recipes" ? "active" : ""}" data-sub="recipes" role="tab">★ Rezepte <span>${list.length}</span></button>
+      </div>
+      ${sub === "posts"
+        ? (posts.length ? posts.map(postItem).join("") : `<div class="empty small">Tippe bei einem Beitrag auf das Herz, um ihn hier zu speichern.</div>`)
+        : (list.length ? list.map(recipeItem).join("") : `<div class="empty small">Tippe bei einem Rezept auf den Stern.</div>`)}
       ${CFG.askName !== false ? `<p class="name-change">${name ? `Made with love for ${esc(name)} · ` : ""}<button id="change-name">Name ändern</button></p>` : ""}
     </div></div>`;
     view.querySelectorAll("[data-recipe]").forEach((el) =>
@@ -714,6 +718,9 @@
     );
     view.querySelectorAll("[data-saved-post]").forEach((el) =>
       el.addEventListener("click", () => pushRoute("#saved-post/" + encodeURIComponent(el.dataset.savedPost)))
+    );
+    view.querySelectorAll("[data-sub]").forEach((el) =>
+      el.addEventListener("click", () => { sessionStorage.setItem("swifttok.savedTab", el.dataset.sub); renderSaved(); })
     );
     const cn = $("#change-name");
     if (cn) cn.onclick = () => { localStorage.removeItem(NAME_KEY); sessionStorage.removeItem("swifttok.splash"); location.hash = "#feed"; location.reload(); };
