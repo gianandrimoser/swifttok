@@ -472,6 +472,7 @@
   }
 
   function pickDaily(pool, today) {
+    pool = pool.filter((r) => !r.pinned); // vorab gemerkte Rezepte nicht als Tagesrezept
     const featured = pool.filter((r) => r.featured === today);
     if (featured.length >= 2) return featured.slice(0, 2);
     const n = dayNumber(today);
@@ -486,15 +487,29 @@
     return picks.slice(0, 2);
   }
 
-  const getSaved = () => { try { return JSON.parse(localStorage.getItem(SAVED_KEY)) || {}; } catch (_) { return {}; } };
-  const isSaved = (id) => !!getSaved()[id];
+  // Gemerkte Rezepte: selbst gemerkte (auf dem Gerät gespeichert) plus vorab gemerkte
+  // Rezepte aus recipes.json ("pinned": true). Vorab gemerkte kann man mit dem Stern ausblenden.
+  const UNPINNED_KEY = "swifttok.unpinnedRecipes";
+  const readLS = (k, d) => { try { return JSON.parse(localStorage.getItem(k)) || d; } catch (_) { return d; } };
+  const getSaved = () => readLS(SAVED_KEY, {});
+  const getUnpinned = () => readLS(UNPINNED_KEY, []);
+  const isPinned = (id) => (state.recipes || []).some((r) => r.id === id && r.pinned);
+  const isSaved = (id) => !!getSaved()[id] || (isPinned(id) && !getUnpinned().includes(id));
   function toggleSaved(r) {
+    if (r.pinned) {
+      const u = getUnpinned();
+      const i = u.indexOf(r.id);
+      if (i >= 0) u.splice(i, 1); else u.push(r.id);
+      localStorage.setItem(UNPINNED_KEY, JSON.stringify(u));
+      return i >= 0;
+    }
     const s = getSaved();
     if (s[r.id]) delete s[r.id];
     else s[r.id] = { ...r, savedAt: new Date().toISOString() };
     localStorage.setItem(SAVED_KEY, JSON.stringify(s));
     return !!s[r.id];
   }
+  const servingsLabel = (r, n) => `${n} ${esc(r.servingsLabel || "Portionen")}`;
 
   function hash(str) { let h = 2166136261; for (const c of str) h = Math.imul(h ^ c.charCodeAt(0), 16777619); return h >>> 0; }
   function recipeArt(r) {
@@ -534,7 +549,7 @@
           <div class="recipe-info">
             <h3>${esc(r.title)}</h3>
             <p>${inline(r.intro || "")}</p>
-            <div class="recipe-meta"><span>⏱ ${esc(r.time || "")}</span><span>${esc(r.servings || 2)} Portionen</span>${r.season ? `<span>${esc(r.season)}</span>` : ""}</div>
+            <div class="recipe-meta"><span>⏱ ${esc(r.time || "")}</span><span>${servingsLabel(r, r.servings || 2)}</span>${r.season ? `<span>${esc(r.season)}</span>` : ""}</div>
           </div>
         </button>
         <button class="icon-btn star-btn ${isSaved(r.id) ? "starred" : ""}" data-star="${esc(r.id)}" aria-label="Merken">${ICON.star}</button>
@@ -569,10 +584,15 @@
     wireRecipeCards(view, state.daily);
   }
 
-  function renderSaved() {
+  async function renderSaved() {
     const view = $("#view");
     $("#topbar-info").textContent = "";
-    const list = Object.values(getSaved()).sort((a, b) => (b.savedAt || "").localeCompare(a.savedAt || ""));
+    const pool = await loadRecipes();
+    if (state.tab !== "saved") return;
+    const own = Object.values(getSaved()).sort((a, b) => (b.savedAt || "").localeCompare(a.savedAt || ""));
+    const unpinned = getUnpinned();
+    const pinned = pool.filter((r) => r.pinned && !unpinned.includes(r.id) && !own.some((o) => o.id === r.id));
+    const list = [...own, ...pinned];
     view.innerHTML = `<div class="scroll"><div class="page">
       <div class="page-head"><h2>Gemerkt</h2><p>Deine Lieblingsrezepte, gespeichert auf diesem Gerät.</p></div>
       ${list.length ? list.map((r) => {
@@ -586,13 +606,17 @@
     );
   }
 
-  function fmtQty(q) {
+  // Mengen hübsch runden: Gramm/Milliliter auf ganze bzw. 5er-Zahlen, Löffel & Stück auf Viertel
+  function fmtQty(q, unit) {
     if (q == null) return "";
-    const r = Math.round(q * 100) / 100;
+    let r;
+    if (/^(g|ml|kg|l)$/i.test(unit || "") && q >= 1) r = q >= 30 ? Math.round(q / 5) * 5 : Math.round(q);
+    else r = q >= 10 ? Math.round(q) : Math.round(q * 4) / 4;
+    if (r === 0) r = 0.25;
     const whole = Math.floor(r), frac = r - whole;
-    const fr = [[0.25, "¼"], [0.33, "⅓"], [0.5, "½"], [0.67, "⅔"], [0.75, "¾"]].find(([v]) => Math.abs(frac - v) < 0.04);
-    if (fr) return (whole ? whole : "") + fr[1];
-    return String(r >= 10 ? Math.round(r) : r).replace(".", ",");
+    const fr = { 0.25: "¼", 0.5: "½", 0.75: "¾" }[frac];
+    if (fr) return (whole ? whole : "") + fr;
+    return String(r);
   }
 
   async function openRecipe(id) {
@@ -605,7 +629,7 @@
     const reader = $("#reader");
     reader.style.setProperty("--c", d.color);
     const ingHtml = () => (r.ingredients || []).map((g) =>
-      `<li><span class="amt">${g.qty != null ? fmtQty((g.qty * servings) / base) + (g.unit ? " " + esc(g.unit) : "") : esc(g.unit || "")}</span><span>${inline(g.item)}</span></li>`
+      `<li><span class="amt">${g.qty != null ? fmtQty((g.qty * servings) / base, g.unit) + (g.unit ? " " + esc(g.unit) : "") : esc(g.unit || "")}</span><span>${inline(g.item)}</span></li>`
     ).join("");
     reader.innerHTML = `
       <div class="reader-bar">
@@ -624,7 +648,7 @@
             <div class="fact"><b>Schwierigkeit</b><span>${esc(r.difficulty || "einfach")}</span></div>
           </div>
           <h2>Zutaten</h2>
-          <div class="servings"><button id="s-minus" aria-label="Weniger">−</button><span id="s-val">${servings} Portionen</span><button id="s-plus" aria-label="Mehr">+</button></div>
+          <div class="servings"><button id="s-minus" aria-label="Weniger">−</button><span id="s-val">${servingsLabel(r, servings)}</span><button id="s-plus" aria-label="Mehr">+</button></div>
           <ul class="ingredients" id="ing">${ingHtml()}</ul>
           <h2>Zubereitung</h2>
           <ol class="steps">${(r.steps || []).map((s) => `<li>${inline(s)}</li>`).join("")}</ol>
@@ -636,9 +660,9 @@
     reader.querySelector(".reader-scroll").scrollTop = 0;
     $("#r-back").onclick = goBack;
     $("#r-star").onclick = (e) => e.currentTarget.classList.toggle("starred", toggleSaved(r));
-    const upd = () => { $("#s-val").textContent = `${servings} Portionen`; $("#ing").innerHTML = ingHtml(); };
+    const upd = () => { $("#s-val").innerHTML = servingsLabel(r, servings); $("#ing").innerHTML = ingHtml(); };
     $("#s-minus").onclick = () => { if (servings > 1) { servings--; upd(); } };
-    $("#s-plus").onclick = () => { if (servings < 12) { servings++; upd(); } };
+    $("#s-plus").onclick = () => { if (servings < 24) { servings++; upd(); } };
   }
 
   /* ---------------- Start ---------------- */

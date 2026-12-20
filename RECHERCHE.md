@@ -106,6 +106,7 @@ Jeden Tag **2 neue Rezepte** ans Ende von `content/recipes/recipes.json` anhäng
 - Mengen für 2 Portionen, `qty` als Zahl (die App rechnet beim Ändern der Portionen um).
 - Die `id` ist ein kurzer, eindeutiger Name aus Kleinbuchstaben und Bindestrichen.
 - Keine Rezepte doppeln: vorher die vorhandenen Titel anschauen.
+- Rezepte mit `"pinned": true` sind Gianis vorab gemerkte Lieblingsrezepte. Nicht ändern und nicht löschen.
 
 ## 7. Dateiformat
 
