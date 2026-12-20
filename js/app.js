@@ -320,16 +320,17 @@
   function feedCard(p, i, total) {
     const s = sectionOf(p.section);
     const blocks = p.blocks || [];
-    const yt = blocks.find((b) => b.type === "youtube");
-    const social = blocks.find((b) => b.type === "tiktok" || b.type === "instagram");
-    const img = blocks.find((b) => b.type === "image");
+    // Vorschau: das erste Bild oder Video im Beitrag
+    const first = blocks.find((b) => ["youtube", "image", "gallery", "tiktok", "instagram"].includes(b.type));
+    const fallbackImg = 'onerror="this.closest(\'.card-media\').remove()"';
     let media = "";
-    if (yt) {
-      media = `<div class="card-media"><img loading="lazy" alt="" src="https://i.ytimg.com/vi/${esc(yt.id)}/hqdefault.jpg"><div class="play-badge">${ICON.play}</div></div>`;
-    } else if (img) {
-      media = `<div class="card-media"><img loading="lazy" alt="${esc(img.alt)}" src="${esc(img.src)}"></div>`;
-    } else if (social) {
-      media = `<div class="card-media social">▶ ${social.type === "tiktok" ? "TikTok" : "Instagram"}-Beitrag im Artikel</div>`;
+    if (first && first.type === "youtube") {
+      media = `<div class="card-media"><img loading="lazy" alt="" src="https://i.ytimg.com/vi/${esc(first.id)}/hqdefault.jpg" ${fallbackImg}><div class="play-badge">${ICON.play}</div>${first.short ? '<span class="media-tag">Kurzvideo</span>' : ""}</div>`;
+    } else if (first && (first.type === "image" || first.type === "gallery")) {
+      const im = first.type === "image" ? first : (first.images || [])[0];
+      if (im) media = `<div class="card-media photo-media"><img loading="lazy" alt="${esc(im.alt || "")}" src="${esc(im.src)}" ${fallbackImg}>${first.type === "gallery" && first.images.length > 1 ? `<span class="media-tag">${first.images.length} Bilder</span>` : ""}</div>`;
+    } else if (first) {
+      media = `<div class="card-media social">▶ ${first.type === "tiktok" ? "TikTok" : "Instagram"}-Beitrag im Artikel</div>`;
     }
     return `
       <div class="card-wrap">
@@ -414,6 +415,15 @@
     }, { passive: true });
   }
 
+  // Bild lädt nicht: aus der Galerie entfernen und die Zähler neu setzen
+  window.swiftTokDropImage = (img) => {
+    const item = img.closest(".gallery-item"), fig = img.closest("figure");
+    if (item) item.remove();
+    const items = fig ? fig.querySelectorAll(".gallery-item") : [];
+    if (fig && !items.length) return fig.remove();
+    items.forEach((it, k) => { const c = it.querySelector(".gallery-count"); if (c) c.textContent = items.length > 1 ? `${k + 1} / ${items.length}` : ""; c && !c.textContent && c.remove(); });
+  };
+
   function renderBlock(b, i) {
     switch (b.type) {
       case "p": return `<p>${inline(b.text)}</p>`;
@@ -423,11 +433,20 @@
       case "facts": return `<div class="facts">${(b.items || []).map((f) => `<div class="fact"><b>${esc(f.label)}</b><span>${inline(f.value)}</span></div>`).join("")}</div>`;
       case "callout": return `<div class="callout">${inline(b.text)}</div>`;
       case "youtube":
+        return `<figure class="embed${b.short ? " short" : ""}"><div data-embed="${i}"></div>${b.caption ? `<figcaption>${inline(b.caption)}</figcaption>` : ""}</figure>`;
       case "tiktok":
       case "instagram":
         return `<figure class="embed"><div data-embed="${i}"></div>${b.caption ? `<figcaption>${inline(b.caption)}</figcaption>` : ""}</figure>`;
       case "image":
-        return `<figure class="embed photo"><img loading="lazy" src="${esc(b.src)}" alt="${esc(b.alt)}"><figcaption>${inline(b.caption || "")}${b.credit ? ` · ${inline(b.credit)}` : ""}</figcaption></figure>`;
+        return `<figure class="embed photo"><img loading="lazy" src="${esc(b.src)}" alt="${esc(b.alt || "")}" onerror="this.closest('figure').remove()">${b.caption || b.credit ? `<figcaption>${inline(b.caption || "")}${b.credit ? `<span class="credit">${inline(b.credit)}</span>` : ""}</figcaption>` : ""}</figure>`;
+      case "gallery": {
+        const ims = b.images || [];
+        return `<figure class="embed gallery"><div class="gallery-track">${ims.map((im, k) => `
+          <div class="gallery-item"><img loading="lazy" src="${esc(im.src)}" alt="${esc(im.alt || "")}" onerror="swiftTokDropImage(this)">
+            <span class="gallery-count">${k + 1} / ${ims.length}</span>
+            ${im.caption || im.credit ? `<div class="gallery-cap">${inline(im.caption || "")}${im.credit ? `<span class="credit">${inline(im.credit)}</span>` : ""}</div>` : ""}
+          </div>`).join("")}</div>${b.caption ? `<figcaption>${inline(b.caption)}</figcaption>` : ""}</figure>`;
+      }
       default: return "";
     }
   }
@@ -510,7 +529,7 @@
         });
       }).catch(() => {
         // Ohne API: einfacher eingebetteter Player
-        el.innerHTML = `<iframe src="https://www.youtube-nocookie.com/embed/${encodeURIComponent(b.id)}?autoplay=1&playsinline=1&rel=0&modestbranding=1${b.start ? `&start=${b.start}` : ""}" allow="autoplay; encrypted-media; picture-in-picture; fullscreen" allowfullscreen title="${esc(b.title || "Video")}"></iframe>`;
+        el.innerHTML = `<iframe src="https://www.youtube-nocookie.com/embed/${encodeURIComponent(b.id)}?autoplay=1&playsinline=1&rel=0&modestbranding=1${b.start ? `&start=${b.start}` : ""}${b.end ? `&end=${b.end}` : ""}" allow="autoplay; encrypted-media; picture-in-picture; fullscreen" allowfullscreen title="${esc(b.title || "Video")}"></iframe>`;
       });
     }
     facade("Video abspielen");
