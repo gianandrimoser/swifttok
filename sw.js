@@ -1,10 +1,10 @@
 /* SwiftTok Service Worker: App offline-fähig machen.
    Beim Ändern von App-Dateien die Versionsnummer erhöhen. */
-const VERSION = "swifttok-v3";
+const VERSION = "swifttok-v4";
 const SHELL = [
   "./", "index.html", "config.js", "css/style.css", "js/app.js",
   "manifest.webmanifest", "assets/logo.jpg",
-  "icons/icon-192.png", "icons/icon-512.png", "icons/apple-touch-icon.png"
+  "icons/icon-192.png", "icons/icon-512.png", "icons/apple-touch-icon.png", "assets/fonts/great-vibes-latin.woff2"
 ];
 
 self.addEventListener("install", (e) => {

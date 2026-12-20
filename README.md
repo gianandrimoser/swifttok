@@ -24,6 +24,7 @@ dazu zwei Rezepte. Keine Werbung, kein Tracking, kein Endlos-Scrollen.
 | Liste der vorhandenen Tage | `content/feed/index.json` |
 | Rezepte | `content/recipes/recipes.json` |
 | Anweisungen für die tägliche Recherche | `RECHERCHE.md` |
+| Widmung «Personally made with love for» (Text, ein/aus) | `config.js` (`dedicationText`, `askName`) |
 | Logo / App-Icon | `assets/logo.jpg` und die Bilder in `icons/` (altes Logo: `assets/logo-alt.svg`) |
 
 Am einfachsten: Sag Claude im Projekt, was du ändern möchtest.
