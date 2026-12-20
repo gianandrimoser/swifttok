@@ -1,0 +1,834 @@
+{
+  "recipes": [
+    {
+      "id": "ofenpoulet-wurzelgemuese",
+      "title": "Zitronen-Thymian-Poulet mit Ofen-Wurzelgemüse",
+      "diet": "fleisch",
+      "time": "50 Min.",
+      "difficulty": "einfach",
+      "servings": 2,
+      "season": "Winter",
+      "intro": "Ein Blech, wenig Abwasch, ganz viel Duft in der Küche. Karotten, Pastinaken und rote Zwiebeln werden im Ofen süss und karamellig, das Poulet bleibt saftig.",
+      "ingredients": [
+        {
+          "qty": 2,
+          "unit": "",
+          "item": "Pouletschenkel (mit Haut, ca. 500 g)"
+        },
+        {
+          "qty": 3,
+          "unit": "",
+          "item": "Karotten"
+        },
+        {
+          "qty": 2,
+          "unit": "",
+          "item": "Pastinaken"
+        },
+        {
+          "qty": 1,
+          "unit": "",
+          "item": "rote Zwiebel"
+        },
+        {
+          "qty": 4,
+          "unit": "",
+          "item": "Knoblauchzehen (ungeschält)"
+        },
+        {
+          "qty": 1,
+          "unit": "",
+          "item": "Bio-Zitrone"
+        },
+        {
+          "qty": 4,
+          "unit": "Zweige",
+          "item": "Thymian"
+        },
+        {
+          "qty": 2,
+          "unit": "EL",
+          "item": "Olivenöl"
+        },
+        {
+          "qty": 1,
+          "unit": "TL",
+          "item": "Honig"
+        },
+        {
+          "qty": null,
+          "unit": "",
+          "item": "Salz, Pfeffer"
+        }
+      ],
+      "steps": [
+        "Ofen auf 210 °C Umluft vorheizen.",
+        "Karotten und Pastinaken längs halbieren, Zwiebel in Spalten schneiden. Alles mit 1 EL Öl, Salz und Pfeffer aufs Blech geben.",
+        "Zitronenschale abreiben, Zitrone in Scheiben schneiden. Poulet mit restlichem Öl, Zitronenschale, Honig, Salz und Pfeffer einreiben.",
+        "Poulet mit der Haut nach oben aufs Gemüse legen, Zitronenscheiben, Knoblauch und Thymian dazwischen verteilen.",
+        "35–40 Minuten backen, bis die Haut knusprig ist und beim Einstechen klarer Saft austritt.",
+        "Den weichen Knoblauch aus der Schale drücken und über das Gemüse streichen."
+      ],
+      "tip": "Dazu passt ein Klecks Joghurt mit etwas Zitronensaft.",
+      "why": "Wurzelgemüse liefert im Winter Ballaststoffe und Beta-Carotin, das Poulet mageres Eiweiss."
+    },
+    {
+      "id": "lachs-rosenkohl-senf",
+      "title": "Ofenlachs mit Rosenkohl und Senf-Honig-Glasur",
+      "diet": "fleisch",
+      "time": "30 Min.",
+      "difficulty": "einfach",
+      "servings": 2,
+      "season": "Winter",
+      "intro": "Rosenkohl, der sogar Rosenkohl-Skeptiker überzeugt: halbiert und im Ofen geröstet wird er nussig statt bitter.",
+      "ingredients": [
+        {
+          "qty": 2,
+          "unit": "",
+          "item": "Lachsfilets (à ca. 130 g)"
+        },
+        {
+          "qty": 350,
+          "unit": "g",
+          "item": "Rosenkohl"
+        },
+        {
+          "qty": 250,
+          "unit": "g",
+          "item": "kleine Kartoffeln"
+        },
+        {
+          "qty": 1,
+          "unit": "EL",
+          "item": "körniger Senf"
+        },
+        {
+          "qty": 1,
+          "unit": "EL",
+          "item": "Honig"
+        },
+        {
+          "qty": 1,
+          "unit": "EL",
+          "item": "Zitronensaft"
+        },
+        {
+          "qty": 2,
+          "unit": "EL",
+          "item": "Olivenöl"
+        },
+        {
+          "qty": null,
+          "unit": "",
+          "item": "Salz, Pfeffer, etwas Dill"
+        }
+      ],
+      "steps": [
+        "Ofen auf 200 °C Umluft vorheizen.",
+        "Kartoffeln halbieren, Rosenkohl putzen und halbieren. Mit Öl, Salz und Pfeffer mischen und 15 Minuten backen.",
+        "Senf, Honig und Zitronensaft verrühren.",
+        "Lachs zwischen das Gemüse legen, mit der Glasur bestreichen.",
+        "Weitere 10–12 Minuten backen, bis der Lachs innen gerade noch glasig ist.",
+        "Mit Dill bestreuen und servieren."
+      ],
+      "tip": "Am besten Lachs mit MSC- oder ASC-Label kaufen.",
+      "why": "Lachs bringt Omega-3-Fettsäuren, Rosenkohl ist eines der Vitamin-C-reichsten Wintergemüse."
+    },
+    {
+      "id": "kuerbis-pouletcurry",
+      "title": "Kürbis-Pouletcurry mit Kokos und Limette",
+      "diet": "fleisch",
+      "time": "35 Min.",
+      "difficulty": "einfach",
+      "servings": 2,
+      "season": "Winter",
+      "intro": "Cremig, wärmend und leicht scharf. Der Kürbis zerfällt ein bisschen und macht die Sauce samtig.",
+      "ingredients": [
+        {
+          "qty": 250,
+          "unit": "g",
+          "item": "Pouletbrust"
+        },
+        {
+          "qty": 300,
+          "unit": "g",
+          "item": "Butternut-Kürbis"
+        },
+        {
+          "qty": 1,
+          "unit": "",
+          "item": "Zwiebel"
+        },
+        {
+          "qty": 1,
+          "unit": "Stück",
+          "item": "Ingwer (2 cm)"
+        },
+        {
+          "qty": 1,
+          "unit": "EL",
+          "item": "rote Currypaste"
+        },
+        {
+          "qty": 250,
+          "unit": "ml",
+          "item": "Kokosmilch"
+        },
+        {
+          "qty": 100,
+          "unit": "g",
+          "item": "Blattspinat"
+        },
+        {
+          "qty": 1,
+          "unit": "",
+          "item": "Limette"
+        },
+        {
+          "qty": 120,
+          "unit": "g",
+          "item": "Basmatireis"
+        },
+        {
+          "qty": 1,
+          "unit": "EL",
+          "item": "Öl"
+        }
+      ],
+      "steps": [
+        "Reis nach Packungsangabe kochen.",
+        "Zwiebel und Ingwer fein hacken, Kürbis schälen und in 2-cm-Würfel schneiden, Poulet in Streifen schneiden.",
+        "Poulet im Öl kurz anbraten, herausnehmen.",
+        "Zwiebel, Ingwer und Currypaste 2 Minuten andünsten. Kürbis und Kokosmilch dazugeben, 15 Minuten köcheln.",
+        "Poulet zurück in die Pfanne geben, 5 Minuten ziehen lassen. Spinat unterheben.",
+        "Mit Limettensaft und Salz abschmecken, mit dem Reis servieren."
+      ],
+      "tip": "Für die vegane Version Poulet durch Kichererbsen ersetzen.",
+      "why": null
+    },
+    {
+      "id": "rindsgeschnetzeltes-pilze",
+      "title": "Rindsgeschnetzeltes mit Pilzen und Rösti-Taler",
+      "diet": "fleisch",
+      "time": "40 Min.",
+      "difficulty": "mittel",
+      "servings": 2,
+      "season": "Winter",
+      "intro": "Ein Schweizer Klassiker, etwas leichter: viel Pilz, weniger Rahm, dafür ein Schuss Senf für Tiefe.",
+      "ingredients": [
+        {
+          "qty": 250,
+          "unit": "g",
+          "item": "Rindsgeschnetzeltes (z. B. Huft)"
+        },
+        {
+          "qty": 250,
+          "unit": "g",
+          "item": "Champignons"
+        },
+        {
+          "qty": 1,
+          "unit": "",
+          "item": "Schalotte"
+        },
+        {
+          "qty": 1,
+          "unit": "TL",
+          "item": "Dijon-Senf"
+        },
+        {
+          "qty": 100,
+          "unit": "ml",
+          "item": "Halbrahm"
+        },
+        {
+          "qty": 100,
+          "unit": "ml",
+          "item": "Gemüsebouillon"
+        },
+        {
+          "qty": 2,
+          "unit": "",
+          "item": "grosse festkochende Kartoffeln"
+        },
+        {
+          "qty": 1,
+          "unit": "Bund",
+          "item": "Petersilie"
+        },
+        {
+          "qty": 2,
+          "unit": "EL",
+          "item": "Rapsöl"
+        }
+      ],
+      "steps": [
+        "Kartoffeln roh grob reiben, gut ausdrücken, salzen. 4 flache Taler formen und in 1 EL Öl pro Seite 6–7 Minuten goldbraun braten.",
+        "Fleisch in heisser Pfanne mit wenig Öl portionenweise 1 Minute scharf anbraten, herausnehmen, salzen.",
+        "Schalotte und geviertelte Pilze in derselben Pfanne anbraten, bis sie Farbe haben.",
+        "Mit Bouillon ablöschen, Rahm und Senf einrühren, 3 Minuten einkochen.",
+        "Fleisch zurückgeben, nur noch erwärmen (nicht kochen, sonst wird es zäh).",
+        "Mit Petersilie bestreuen und mit den Rösti-Talern servieren."
+      ],
+      "tip": "Das Fleisch vor dem Anbraten Zimmertemperatur annehmen lassen, dann wird es zarter.",
+      "why": null
+    },
+    {
+      "id": "kuerbis-risotto-salbei",
+      "title": "Kürbis-Risotto mit Salbeibutter",
+      "diet": "vegi",
+      "time": "40 Min.",
+      "difficulty": "mittel",
+      "servings": 2,
+      "season": "Winter",
+      "intro": "Goldgelb, cremig und mit knusprigen Salbeiblättern obendrauf. Ein Risotto für kalte Abende und gute Gespräche.",
+      "ingredients": [
+        {
+          "qty": 160,
+          "unit": "g",
+          "item": "Risottoreis (Carnaroli oder Arborio)"
+        },
+        {
+          "qty": 250,
+          "unit": "g",
+          "item": "Hokkaido-Kürbis"
+        },
+        {
+          "qty": 1,
+          "unit": "",
+          "item": "Schalotte"
+        },
+        {
+          "qty": 80,
+          "unit": "ml",
+          "item": "Weisswein (oder mehr Bouillon)"
+        },
+        {
+          "qty": 700,
+          "unit": "ml",
+          "item": "heisse Gemüsebouillon"
+        },
+        {
+          "qty": 30,
+          "unit": "g",
+          "item": "Parmesan"
+        },
+        {
+          "qty": 20,
+          "unit": "g",
+          "item": "Butter"
+        },
+        {
+          "qty": 8,
+          "unit": "",
+          "item": "Salbeiblätter"
+        },
+        {
+          "qty": 1,
+          "unit": "EL",
+          "item": "Olivenöl"
+        }
+      ],
+      "steps": [
+        "Kürbis waschen (Hokkaido muss nicht geschält werden) und in kleine Würfel schneiden. Schalotte fein hacken.",
+        "Schalotte im Olivenöl glasig dünsten, Reis dazugeben und 1 Minute mitrösten.",
+        "Mit Wein ablöschen. Kürbis dazugeben.",
+        "Nach und nach heisse Bouillon zugeben und unter Rühren ca. 18 Minuten köcheln, bis der Reis cremig und noch leicht bissfest ist.",
+        "Parmesan einrühren, 2 Minuten zugedeckt ruhen lassen.",
+        "Butter in einer kleinen Pfanne schmelzen, Salbei darin knusprig braten und über das Risotto geben."
+      ],
+      "tip": "Parmesan ist traditionell mit tierischem Lab gemacht. Für streng vegetarisch einen Hartkäse mit mikrobiellem Lab nehmen.",
+      "why": null
+    },
+    {
+      "id": "rotkohl-galette-ziegenkaese",
+      "title": "Rotkohl-Apfel-Galette mit Ziegenkäse",
+      "diet": "vegi",
+      "time": "55 Min.",
+      "difficulty": "mittel",
+      "servings": 2,
+      "season": "Winter",
+      "intro": "Rustikal gefaltet, knusprig und so schön violett, dass man sie fotografieren will (aber nicht muss).",
+      "ingredients": [
+        {
+          "qty": 1,
+          "unit": "",
+          "item": "rund ausgewallter Kuchenteig"
+        },
+        {
+          "qty": 250,
+          "unit": "g",
+          "item": "Rotkohl"
+        },
+        {
+          "qty": 1,
+          "unit": "",
+          "item": "säuerlicher Apfel"
+        },
+        {
+          "qty": 1,
+          "unit": "",
+          "item": "rote Zwiebel"
+        },
+        {
+          "qty": 100,
+          "unit": "g",
+          "item": "Ziegenfrischkäse"
+        },
+        {
+          "qty": 1,
+          "unit": "EL",
+          "item": "Balsamico"
+        },
+        {
+          "qty": 1,
+          "unit": "TL",
+          "item": "Honig"
+        },
+        {
+          "qty": 1,
+          "unit": "",
+          "item": "Ei (zum Bestreichen)"
+        },
+        {
+          "qty": 1,
+          "unit": "Handvoll",
+          "item": "Baumnüsse"
+        },
+        {
+          "qty": 1,
+          "unit": "EL",
+          "item": "Olivenöl"
+        }
+      ],
+      "steps": [
+        "Ofen auf 200 °C Ober-/Unterhitze vorheizen.",
+        "Rotkohl fein hobeln, Zwiebel in Ringe schneiden. Beides im Öl 8 Minuten dünsten, mit Balsamico, Honig, Salz und Pfeffer abschmecken.",
+        "Apfel in dünne Spalten schneiden.",
+        "Teig auf dem Blech ausrollen, mit Ziegenkäse bestreichen und einen 4-cm-Rand frei lassen.",
+        "Rotkohl und Apfel darauf verteilen, den Rand nach innen falten und mit verquirltem Ei bestreichen.",
+        "30–35 Minuten backen, mit gehackten Baumnüssen bestreuen."
+      ],
+      "tip": "Schmeckt kalt am nächsten Tag fast noch besser, perfekt als Lunch.",
+      "why": null
+    },
+    {
+      "id": "ofen-gnocchi-rosenkohl",
+      "title": "Knusprige Ofen-Gnocchi mit Rosenkohl, Zitrone und Parmesan",
+      "diet": "vegi",
+      "time": "30 Min.",
+      "difficulty": "einfach",
+      "servings": 2,
+      "season": "Winter",
+      "intro": "Gnocchi direkt aus der Packung aufs Blech, ohne Kochen. Sie werden aussen knusprig und innen weich.",
+      "ingredients": [
+        {
+          "qty": 500,
+          "unit": "g",
+          "item": "Gnocchi (Kühlregal)"
+        },
+        {
+          "qty": 300,
+          "unit": "g",
+          "item": "Rosenkohl"
+        },
+        {
+          "qty": 1,
+          "unit": "",
+          "item": "rote Zwiebel"
+        },
+        {
+          "qty": 2,
+          "unit": "EL",
+          "item": "Olivenöl"
+        },
+        {
+          "qty": 1,
+          "unit": "",
+          "item": "Bio-Zitrone"
+        },
+        {
+          "qty": 30,
+          "unit": "g",
+          "item": "Parmesan"
+        },
+        {
+          "qty": 1,
+          "unit": "Prise",
+          "item": "Chiliflocken"
+        },
+        {
+          "qty": null,
+          "unit": "",
+          "item": "Salz, Pfeffer"
+        }
+      ],
+      "steps": [
+        "Ofen auf 220 °C Umluft vorheizen.",
+        "Rosenkohl halbieren, Zwiebel in Spalten schneiden.",
+        "Gnocchi, Rosenkohl und Zwiebel mit Öl, Salz, Pfeffer und Chili mischen und auf einem Blech verteilen (nicht zu eng).",
+        "20–25 Minuten backen, nach der Hälfte einmal wenden.",
+        "Mit Zitronenschale, einem Spritzer Zitronensaft und gehobeltem Parmesan servieren."
+      ],
+      "tip": null,
+      "why": null
+    },
+    {
+      "id": "shakshuka-spinat-feta",
+      "title": "Grüne Shakshuka mit Spinat, Lauch und Feta",
+      "diet": "vegi",
+      "time": "25 Min.",
+      "difficulty": "einfach",
+      "servings": 2,
+      "season": "Winter",
+      "intro": "Die winterliche Schwester der klassischen Shakshuka: grün statt rot, mit Lauch, Spinat und viel Kreuzkümmel.",
+      "ingredients": [
+        {
+          "qty": 4,
+          "unit": "",
+          "item": "Eier"
+        },
+        {
+          "qty": 1,
+          "unit": "",
+          "item": "Lauchstange"
+        },
+        {
+          "qty": 200,
+          "unit": "g",
+          "item": "Blattspinat"
+        },
+        {
+          "qty": 1,
+          "unit": "",
+          "item": "Knoblauchzehe"
+        },
+        {
+          "qty": 1,
+          "unit": "TL",
+          "item": "Kreuzkümmel"
+        },
+        {
+          "qty": 60,
+          "unit": "g",
+          "item": "Feta"
+        },
+        {
+          "qty": 2,
+          "unit": "EL",
+          "item": "Joghurt"
+        },
+        {
+          "qty": 1,
+          "unit": "EL",
+          "item": "Olivenöl"
+        },
+        {
+          "qty": null,
+          "unit": "",
+          "item": "Brot zum Tunken"
+        }
+      ],
+      "steps": [
+        "Lauch in feine Ringe schneiden, Knoblauch hacken.",
+        "Lauch im Öl in einer Bratpfanne 6 Minuten weich dünsten, Knoblauch und Kreuzkümmel 1 Minute mitdünsten.",
+        "Spinat dazugeben und zusammenfallen lassen. Salzen und pfeffern.",
+        "Vier Mulden formen, Eier hineinschlagen. Zugedeckt bei mittlerer Hitze 5–7 Minuten garen, bis das Eiweiss fest ist.",
+        "Feta darüberbröseln, Joghurt in Klecksen darauf verteilen. Mit Brot direkt aus der Pfanne essen."
+      ],
+      "tip": null,
+      "why": null
+    },
+    {
+      "id": "linsen-dal-kokos",
+      "title": "Rotes Linsen-Dal mit Kokos und Spinat",
+      "diet": "vegan",
+      "time": "30 Min.",
+      "difficulty": "einfach",
+      "servings": 2,
+      "season": "Winter",
+      "intro": "Das Rezept für Tage, an denen man eine Umarmung in Schüsselform braucht. Günstig, schnell und unglaublich wohltuend.",
+      "ingredients": [
+        {
+          "qty": 150,
+          "unit": "g",
+          "item": "rote Linsen"
+        },
+        {
+          "qty": 1,
+          "unit": "",
+          "item": "Zwiebel"
+        },
+        {
+          "qty": 2,
+          "unit": "",
+          "item": "Knoblauchzehen"
+        },
+        {
+          "qty": 1,
+          "unit": "Stück",
+          "item": "Ingwer (2 cm)"
+        },
+        {
+          "qty": 1,
+          "unit": "TL",
+          "item": "Kurkuma"
+        },
+        {
+          "qty": 1,
+          "unit": "TL",
+          "item": "Garam Masala"
+        },
+        {
+          "qty": 400,
+          "unit": "g",
+          "item": "gehackte Tomaten (Dose)"
+        },
+        {
+          "qty": 200,
+          "unit": "ml",
+          "item": "Kokosmilch"
+        },
+        {
+          "qty": 100,
+          "unit": "g",
+          "item": "Blattspinat"
+        },
+        {
+          "qty": 1,
+          "unit": "EL",
+          "item": "Kokosöl"
+        },
+        {
+          "qty": null,
+          "unit": "",
+          "item": "Koriander, Limette"
+        }
+      ],
+      "steps": [
+        "Zwiebel, Knoblauch und Ingwer fein hacken und im Kokosöl 5 Minuten dünsten.",
+        "Gewürze 1 Minute mitrösten, bis es duftet.",
+        "Gespülte Linsen, Tomaten, Kokosmilch und 250 ml Wasser dazugeben. 15–20 Minuten köcheln, bis die Linsen zerfallen.",
+        "Spinat unterrühren, mit Salz und Limettensaft abschmecken.",
+        "Mit Koriander servieren, dazu Reis oder Fladenbrot."
+      ],
+      "tip": null,
+      "why": "Linsen sind eine top Eiweiss- und Eisenquelle. Der Limettensaft (Vitamin C) hilft, das Eisen besser aufzunehmen."
+    },
+    {
+      "id": "suesskartoffel-kichererbsen-tahini",
+      "title": "Ofen-Süsskartoffel mit Knusper-Kichererbsen und Tahini",
+      "diet": "vegan",
+      "time": "45 Min.",
+      "difficulty": "einfach",
+      "servings": 2,
+      "season": "Winter",
+      "intro": "Weich, knusprig, cremig: drei Texturen auf einem Teller. Mit Granatapfelkernen wird es richtig festlich.",
+      "ingredients": [
+        {
+          "qty": 2,
+          "unit": "",
+          "item": "Süsskartoffeln (mittelgross)"
+        },
+        {
+          "qty": 1,
+          "unit": "Dose",
+          "item": "Kichererbsen (240 g abgetropft)"
+        },
+        {
+          "qty": 1,
+          "unit": "TL",
+          "item": "geräuchertes Paprikapulver"
+        },
+        {
+          "qty": 2,
+          "unit": "EL",
+          "item": "Olivenöl"
+        },
+        {
+          "qty": 2,
+          "unit": "EL",
+          "item": "Tahini"
+        },
+        {
+          "qty": 1,
+          "unit": "EL",
+          "item": "Zitronensaft"
+        },
+        {
+          "qty": 1,
+          "unit": "",
+          "item": "kleine Knoblauchzehe"
+        },
+        {
+          "qty": 0.5,
+          "unit": "",
+          "item": "Granatapfel"
+        },
+        {
+          "qty": null,
+          "unit": "",
+          "item": "Petersilie, Salz"
+        }
+      ],
+      "steps": [
+        "Ofen auf 200 °C Umluft vorheizen. Süsskartoffeln längs halbieren, mit etwas Öl einreiben und mit der Schnittfläche nach unten aufs Blech legen.",
+        "Kichererbsen abtropfen, trocken tupfen, mit Öl, Paprika und Salz mischen und daneben verteilen.",
+        "Alles 30–35 Minuten backen, bis die Süsskartoffeln weich und die Kichererbsen knusprig sind.",
+        "Tahini mit Zitronensaft, geriebenem Knoblauch, Salz und 3–4 EL Wasser zu einer cremigen Sauce rühren.",
+        "Süsskartoffeln umdrehen, mit einer Gabel etwas aufdrücken, Kichererbsen darauf geben.",
+        "Mit Tahini-Sauce, Granatapfelkernen und Petersilie servieren."
+      ],
+      "tip": null,
+      "why": null
+    },
+    {
+      "id": "gruenkohl-birnen-salat",
+      "title": "Wintersalat mit Grünkohl, Birne, Quinoa und Baumnüssen",
+      "diet": "vegan",
+      "time": "25 Min.",
+      "difficulty": "einfach",
+      "servings": 2,
+      "season": "Winter",
+      "intro": "Ein Salat, der satt macht. Der Trick: Grünkohl kurz mit den Händen «massieren», dann wird er zart.",
+      "ingredients": [
+        {
+          "qty": 100,
+          "unit": "g",
+          "item": "Quinoa"
+        },
+        {
+          "qty": 150,
+          "unit": "g",
+          "item": "Grünkohl (ohne Stiele)"
+        },
+        {
+          "qty": 1,
+          "unit": "",
+          "item": "reife Birne"
+        },
+        {
+          "qty": 40,
+          "unit": "g",
+          "item": "Baumnüsse"
+        },
+        {
+          "qty": 2,
+          "unit": "EL",
+          "item": "Cranberries (getrocknet)"
+        },
+        {
+          "qty": 2,
+          "unit": "EL",
+          "item": "Olivenöl"
+        },
+        {
+          "qty": 1,
+          "unit": "EL",
+          "item": "Apfelessig"
+        },
+        {
+          "qty": 1,
+          "unit": "TL",
+          "item": "Senf"
+        },
+        {
+          "qty": 1,
+          "unit": "TL",
+          "item": "Ahornsirup"
+        }
+      ],
+      "steps": [
+        "Quinoa gut spülen und in der doppelten Menge Salzwasser 12–15 Minuten garen, abkühlen lassen.",
+        "Baumnüsse in einer trockenen Pfanne rösten.",
+        "Öl, Essig, Senf, Ahornsirup, Salz und Pfeffer zu einer Vinaigrette rühren.",
+        "Grünkohl klein zupfen, mit der Hälfte der Vinaigrette 1–2 Minuten mit den Händen kneten.",
+        "Birne in dünne Scheiben schneiden. Alles mit Quinoa, Nüssen, Cranberries und restlicher Sauce mischen."
+      ],
+      "tip": "Hält sich angemacht sogar bis zum nächsten Tag: ideal fürs Mittagessen an der PH.",
+      "why": null
+    },
+    {
+      "id": "pilz-bourguignon",
+      "title": "Pilz-Bourguignon mit Kartoffelstock",
+      "diet": "vegan",
+      "time": "60 Min.",
+      "difficulty": "mittel",
+      "servings": 2,
+      "season": "Winter",
+      "intro": "Die vegane Version des französischen Schmorgerichts. Rotwein, Thymian und viele Pilze sorgen für ganz viel Tiefe.",
+      "ingredients": [
+        {
+          "qty": 500,
+          "unit": "g",
+          "item": "gemischte Pilze (Champignons, Austernpilze)"
+        },
+        {
+          "qty": 2,
+          "unit": "",
+          "item": "Karotten"
+        },
+        {
+          "qty": 8,
+          "unit": "",
+          "item": "kleine Schalotten"
+        },
+        {
+          "qty": 2,
+          "unit": "",
+          "item": "Knoblauchzehen"
+        },
+        {
+          "qty": 1,
+          "unit": "EL",
+          "item": "Tomatenpüree"
+        },
+        {
+          "qty": 200,
+          "unit": "ml",
+          "item": "Rotwein (oder Traubensaft + 1 EL Essig)"
+        },
+        {
+          "qty": 250,
+          "unit": "ml",
+          "item": "Gemüsebouillon"
+        },
+        {
+          "qty": 3,
+          "unit": "Zweige",
+          "item": "Thymian"
+        },
+        {
+          "qty": 1,
+          "unit": "EL",
+          "item": "Mehl"
+        },
+        {
+          "qty": 500,
+          "unit": "g",
+          "item": "mehligkochende Kartoffeln"
+        },
+        {
+          "qty": 100,
+          "unit": "ml",
+          "item": "Haferdrink"
+        },
+        {
+          "qty": 2,
+          "unit": "EL",
+          "item": "Olivenöl"
+        }
+      ],
+      "steps": [
+        "Pilze grob schneiden und in 1 EL Öl portionenweise kräftig anbraten, herausnehmen.",
+        "Schalotten (ganz), Karotten (in Scheiben) und Knoblauch im restlichen Öl 5 Minuten anbraten.",
+        "Tomatenpüree und Mehl kurz mitrösten, mit Rotwein ablöschen und etwas einkochen lassen.",
+        "Bouillon, Thymian und Pilze dazugeben, zugedeckt 30 Minuten schmoren.",
+        "Inzwischen Kartoffeln schälen, weich kochen, abgiessen und mit warmem Haferdrink, Salz und Muskat stampfen.",
+        "Bourguignon abschmecken und auf dem Kartoffelstock servieren."
+      ],
+      "tip": "Viele Rotweine werden mit tierischen Mitteln geklärt. Für streng vegan einen als vegan gekennzeichneten Wein wählen.",
+      "why": null
+    }
+  ]
+}
