@@ -245,8 +245,8 @@
       view.innerHTML = `
         <div class="locked">
           ${ICON.moon}
-          <h2>Der Feed schläft noch</h2>
-          <p>Die neuen Beiträge erscheinen jeden Tag um ${CFG.unlockHour ?? 12}:00 Uhr.</p>
+          ${CFG.morningMessage ? `<p class="motivation">${inline(CFG.morningMessage)}</p>` : `<h2>Der Feed schläft noch</h2>`}
+          <p class="unlock-note">Neue Beiträge um ${CFG.unlockHour ?? 12}:00 Uhr</p>
           <div class="countdown" id="countdown"></div>
           <p>Die Rezepte sind schon da.</p>
           <p style="margin-top:14px"><button class="btn-outline" id="to-recipes">Zu den Rezepten</button></p>
