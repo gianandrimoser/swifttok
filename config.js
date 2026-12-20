@@ -8,7 +8,7 @@
 window.SWIFTTOK_CONFIG = {
   // Der Satz auf der Startseite
   tagline:
-    "Your daily dose of Taylor, Harry and quality recipes that will lead you in the One right Direction.",
+    "Your daily dose of Taylor, Harry and quality recipes that will guide you in the One right Direction.",
 
   // Widmung auf der Startseite. Beim ersten Öffnen fragt die App nach dem Namen.
   askName: true,
