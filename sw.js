@@ -1,6 +1,6 @@
 /* SwiftTok Service Worker: App offline-fähig machen.
    Beim Ändern von App-Dateien die Versionsnummer erhöhen. */
-const VERSION = "swifttok-v1";
+const VERSION = "swifttok-v2";
 const SHELL = [
   "./", "index.html", "config.js", "css/style.css", "js/app.js",
   "manifest.webmanifest", "assets/logo.svg",

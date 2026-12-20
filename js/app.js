@@ -101,7 +101,8 @@
     sessionStorage.setItem("swifttok.splash", "1");
     splash.addEventListener("click", go);
     splash.addEventListener("keydown", (e) => (e.key === "Enter" || e.key === " ") && go());
-    setTimeout(go, (CFG.splashSeconds ?? 7) * 1000);
+    // Weiter geht es erst mit einem Tipp. Nur wenn splashSeconds > 0 ist, geht es automatisch weiter.
+    if (CFG.splashSeconds > 0) setTimeout(go, CFG.splashSeconds * 1000);
   }
 
   /* ---------------- Navigation ---------------- */
@@ -154,7 +155,7 @@
       if (!day && CFG.showLatestIfTodayMissing !== false && days.length) day = days[days.length - 1];
       if (day) {
         const data = await getJSON(`content/feed/${day}.json`);
-        feed = { date: day, isToday: day === today, posts: orderPosts(data.posts || []) };
+        feed = { date: day, isToday: day === today, posts: orderPosts(data.posts || [], day) };
       }
     } catch (e) {
       console.warn("Feed konnte nicht geladen werden", e);
@@ -164,11 +165,23 @@
     return feed;
   }
 
-  function orderPosts(posts) {
+  // Beiträge pro Rubrik auf die Anzahl aus config.js begrenzen und dann gut durchmischen.
+  // Die Mischung hängt vom Datum ab: Am gleichen Tag bleibt die Reihenfolge gleich.
+  function orderPosts(posts, date) {
+    const pool = [];
+    SECTIONS.forEach((s) => pool.push(...posts.filter((p) => p.section === s.key).slice(0, s.count ?? 99)));
+    if (CFG.shufflePosts === false) return pool;
+    let seed = hash("mix-" + date);
+    const rnd = () => ((seed = Math.imul(seed ^ (seed >>> 15), 2246822507) >>> 0) / 4294967296);
+    for (let i = pool.length - 1; i > 0; i--) { const j = Math.floor(rnd() * (i + 1)); [pool[i], pool[j]] = [pool[j], pool[i]]; }
+    // Möglichst nie zwei Beiträge der gleichen Rubrik direkt hintereinander
     const out = [];
-    SECTIONS.forEach((s) => {
-      out.push(...posts.filter((p) => p.section === s.key).slice(0, s.count ?? 99));
-    });
+    while (pool.length) {
+      const prev = out[out.length - 1];
+      let k = pool.findIndex((p) => !prev || p.section !== prev.section);
+      if (k < 0) k = 0;
+      out.push(pool.splice(k, 1)[0]);
+    }
     return out;
   }
 
