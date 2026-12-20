@@ -14,7 +14,7 @@ vm.runInNewContext(readFileSync("config.js", "utf8"), ctx);
 const CFG = ctx.window.SWIFTTOK_CONFIG;
 const SECTIONS = Object.fromEntries(CFG.sections.map((s) => [s.key, s]));
 
-const BLOCKS = ["p", "h", "quote", "list", "facts", "callout", "youtube", "tiktok", "instagram", "image"];
+const BLOCKS = ["p", "h", "quote", "list", "facts", "callout", "youtube", "tiktok", "instagram", "image", "gallery"];
 const LANGS = ["de", "en", "fr"];
 
 // ---- Feed ----
@@ -48,6 +48,16 @@ for (const day of days) {
       if (b.type === "youtube" && !/^[\w-]{11}$/.test(b.id || "")) errors.push(`${where}, Block ${j + 1}: YouTube-'id' ungültig`);
       if (b.type === "tiktok" && !/^\d{10,25}$/.test(b.id || "")) errors.push(`${where}, Block ${j + 1}: TikTok-'id' muss die Zahlen-ID sein`);
       if (b.type === "instagram" && !/instagram\.com\/(p|reel)\//.test(b.url || "")) errors.push(`${where}, Block ${j + 1}: Instagram-'url' ungültig`);
+      if (b.type === "image" && !/^https:\/\//.test(b.src || "")) errors.push(`${where}, Block ${j + 1}: Bild-'src' muss ein https-Link sein`);
+      if (b.type === "image" && !b.credit) warn.push(`${where}, Block ${j + 1}: Bild ohne 'credit' (Urheber und Lizenz)`);
+      if (b.type === "gallery") {
+        if (!Array.isArray(b.images) || b.images.length < 2) errors.push(`${where}, Block ${j + 1}: Galerie braucht mindestens 2 Bilder in 'images'`);
+        (b.images || []).forEach((im, k) => {
+          if (!/^https:\/\//.test(im.src || "")) errors.push(`${where}, Block ${j + 1}, Bild ${k + 1}: 'src' muss ein https-Link sein`);
+          if (!im.credit) warn.push(`${where}, Block ${j + 1}, Bild ${k + 1}: ohne 'credit'`);
+        });
+      }
+      if (b.type === "youtube" && b.end && b.start && b.end <= b.start) errors.push(`${where}, Block ${j + 1}: 'end' muss grösser als 'start' sein`);
       if (["p", "h", "quote", "callout"].includes(b.type) && !b.text) errors.push(`${where}, Block ${j + 1}: 'text' fehlt`);
     });
     if (!Array.isArray(p.sources) || !p.sources.length) errors.push(`${where}: keine Quellen`);

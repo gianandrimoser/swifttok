@@ -80,15 +80,50 @@ Nie über die Umstände seines Todes spekulieren.
 - Songtexte nur in sehr kurzen Ausschnitten zitieren (wenige Wörter), lieber umschreiben und erklären.
 - Freundlicher, liebevoller Fanpage-Ton, aber faktisch korrekt.
 
-## 5. Videos und Posts einbetten
+## 5. Bilder, Videos und Posts einbetten
 
-Fan-Beiträge sollen wenn möglich ein Video oder einen Post enthalten. YouTube ist am schönsten,
-weil der Player direkt in der App läuft.
+**Inhalt, Schreibstil und Abwechslung der Beiträge bleiben genau so wie bisher.** Giani findet sie
+perfekt. Neu soll es einfach **mehr Bilder** und eine **Mischung aus kurzen und langen Videos** geben.
+
+Ziele pro Ausgabe:
+
+- **Möglichst jeder Beitrag hat mindestens ein Bild oder Video.** Viele Beiträge dürfen beides haben,
+  z. B. ein Foto oben und weiter unten ein Video.
+- **Mindestens 6 der 14 Beiträge enthalten Bilder** (`image` oder `gallery`). Bei Konzerten, Tour-Etappen,
+  Jahrestagen, Erinnerungsbeiträgen und Horizont-Beiträgen (Luzern, Bern, Surfen) passt oft eine Galerie
+  mit 2–5 Bildern.
+- **Videos gemischt:** Längere YouTube-Videos (Interviews, Auftritte, Analysen) bleiben ausdrücklich
+  erwünscht, Giani liebt sie. Zusätzlich pro Ausgabe **3–4 kurze Videos**: YouTube Shorts
+  (`"short": true`), kurze Clips unter ca. 3 Minuten, TikToks, Instagram-Reels, oder aus einem langen
+  Interview nur die beste Stelle mit `start` und `end` (in Sekunden).
+
+### Bilder
+
+- Quellen: **Wikimedia Commons** (echte Konzert-, Event- und Ortsfotos mit freier Lizenz wie CC BY,
+  CC BY-SA, CC0 oder Public Domain), für Horizont-Themen auch **Unsplash**. Bilder werden nur verlinkt
+  (`src` = direkte https-Adresse der Bilddatei, z. B. `https://upload.wikimedia.org/wikipedia/commons/...`),
+  nie kopiert oder hochgeladen.
+- Bei Wikimedia die Bildbreite über die Thumbnail-Adresse auf ca. 1000–1280 px begrenzen
+  (`.../thumb/.../1280px-Dateiname.jpg`), damit es auf dem Handy schnell lädt.
+- **Immer `credit`** mit Urheber und Lizenz, z. B. `"Foto: Paolo V, CC BY-SA 4.0"` (bei Unsplash:
+  `"Foto: Name / Unsplash"`). Die Commons-Dateiseite gehört zusätzlich in die `sources`.
+- Bilder **prüfen**: Die Adresse muss wirklich ein Bild liefern (Dateiseite oder
+  `https://commons.wikimedia.org/w/api.php?action=query&titles=File:NAME&prop=imageinfo&iiprop=url|extmetadata&iiurlwidth=1280&format=json`
+  zeigt `thumburl`, Urheber und Lizenz). Keine geratenen Adressen! Lässt sich ein Bild nicht prüfen,
+  lieber weglassen. Lädt ein Bild trotzdem nicht, blendet die App es automatisch aus.
+- Nur Bilder, die die Person respektvoll zeigen (Bühne, Event, Porträt). Keine Paparazzi-Fotos,
+  keine Fotos von Kindern oder Privatsituationen.
+- Instagram-Posts mit Bildern (offizielle Accounts oder Fanpages) sind ebenfalls gut, besonders für
+  aktuelle Ereignisse.
+
+### Videos und Posts
 
 - **YouTube:** Nur offizielle oder seriöse Kanäle (Künstler, VEVO, Sender, Talkshows, gute Fan-Analysen).
   Die Video-ID (11 Zeichen) **muss geprüft werden**: Die Adresse
   `https://www.youtube.com/oembed?url=https://www.youtube.com/watch?v=VIDEO_ID&format=json`
-  muss Titel und Kanal zurückgeben. Keine erfundenen IDs!
+  muss Titel und Kanal zurückgeben. Keine erfundenen IDs! Das gilt auch für Shorts: die ID steht in
+  `youtube.com/shorts/VIDEO_ID`, in die Datei kommt `{ "type": "youtube", "id": "VIDEO_ID", "short": true }`.
+- **Kurzer Ausschnitt aus einem langen Video:** `"start": 95, "end": 210` spielt nur diese Stelle.
 - **TikTok:** nur mit echter Video-URL; in die Datei kommt die Zahlen-ID aus der URL
   (`tiktok.com/@name/video/1234567890123456789` → `"id": "1234567890123456789"`).
 - **Instagram:** die vollständige Post-URL (`https://www.instagram.com/p/XXXX/` oder `/reel/XXXX/`).
@@ -134,7 +169,13 @@ Jeden Tag **2 neue Rezepte** ans Ende von `content/recipes/recipes.json` anhäng
         { "type": "callout", "text": "**Insider:** Kasten mit Hintergrundfarbe" },
         { "type": "tiktok", "id": "1234567890123456789", "title": "Titel", "author": "@fanpage" },
         { "type": "instagram", "url": "https://www.instagram.com/p/XXXX/", "title": "Titel", "author": "@fanpage" },
-        { "type": "image", "src": "https://upload.wikimedia.org/...", "alt": "Beschreibung", "caption": "…", "credit": "Foto: Name, CC BY-SA 4.0" }
+        { "type": "image", "src": "https://upload.wikimedia.org/...", "alt": "Beschreibung", "caption": "…", "credit": "Foto: Name, CC BY-SA 4.0" },
+        { "type": "gallery", "caption": "Bildunterschrift für die ganze Galerie (optional)", "images": [
+          { "src": "https://upload.wikimedia.org/...", "alt": "Beschreibung", "caption": "…", "credit": "Foto: Name, CC BY 2.0" },
+          { "src": "https://upload.wikimedia.org/...", "alt": "Beschreibung", "credit": "Foto: Name, CC0" }
+        ] },
+        { "type": "youtube", "id": "XXXXXXXXXXX", "short": true, "caption": "YouTube Short (Hochformat)" },
+        { "type": "youtube", "id": "XXXXXXXXXXX", "start": 95, "end": 210, "caption": "Nur die beste Stelle" }
       ],
       "sources": [
         { "title": "Name der Quelle – Titel des Artikels", "url": "https://..." }
@@ -145,7 +186,7 @@ Jeden Tag **2 neue Rezepte** ans Ende von `content/recipes/recipes.json` anhäng
 ```
 
 Ein Beitrag ist ein «One-Pager»: ca. 300–700 Wörter, gegliedert mit Zwischentiteln,
-gut lesbar auf dem Handy. Der erste Block mit Video erscheint auch als Vorschau im Feed.
+gut lesbar auf dem Handy. Das erste Bild oder Video im Beitrag erscheint auch als Vorschau im Feed. Ein Bild weit oben macht die Karte im Feed schöner.
 
 ### Rezept (ein Eintrag in `content/recipes/recipes.json`)
 

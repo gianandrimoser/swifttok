@@ -205,6 +205,18 @@ figure.embed figcaption { font-size: .8rem; color: var(--muted); margin-top: 8px
 .social-facade { display: flex; flex-direction: column; align-items: center; gap: 10px; padding: 28px 20px; text-align: center; width: 100%; color: var(--cream-dim); font-size: .9rem; }
 .social-facade strong { color: var(--cream); font-size: 1rem; }
 figure.photo img { width: 100%; border-radius: 14px; display: block; }
+figcaption .credit { display: block; font-size: .7rem; opacity: .75; margin-top: 3px; }
+figure.short .yt { aspect-ratio: 9/16; max-width: 320px; max-height: 72vh; margin: 0 auto; }
+figure.short figcaption { text-align: center; }
+.gallery-track { display: flex; gap: 10px; overflow-x: auto; scroll-snap-type: x mandatory; -webkit-overflow-scrolling: touch; scrollbar-width: none; margin: 0 -20px; padding: 0 20px; }
+.gallery-track::-webkit-scrollbar { display: none; }
+.gallery-item { position: relative; flex: 0 0 86%; scroll-snap-align: center; border-radius: 14px; overflow: hidden; background: var(--night-2); }
+.gallery-item:only-child { flex-basis: 100%; }
+.gallery-item img { width: 100%; aspect-ratio: 4/5; object-fit: cover; display: block; }
+.gallery-count { position: absolute; top: 10px; right: 10px; background: rgba(11,20,40,.7); color: var(--cream); font-size: .72rem; padding: 3px 9px; border-radius: 999px; }
+.gallery-cap { padding: 9px 12px 11px; font-size: .8rem; color: var(--muted); line-height: 1.4; }
+.media-tag { position: absolute; left: 10px; bottom: 10px; background: rgba(11,20,40,.75); color: var(--cream); font-size: .72rem; padding: 3px 10px; border-radius: 999px; }
+.card-media.photo-media img { opacity: 1; }
 .sources-btn { margin-top: 30px; width: 100%; padding: 14px; border-radius: 14px; border: 1px solid rgba(244,236,216,.16); color: var(--cream-dim); font-size: .92rem; display: flex; align-items: center; justify-content: center; gap: 8px; }
 .next-btn { margin-top: 12px; width: 100%; padding: 16px; border-radius: 14px; background: var(--night-2); text-align: left; display: flex; justify-content: space-between; align-items: center; gap: 12px; }
 .next-btn small { display: block; font-size: .72rem; letter-spacing: .08em; text-transform: uppercase; color: var(--muted); margin-bottom: 4px; }
