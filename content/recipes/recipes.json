@@ -1200,6 +1200,172 @@
         "**Abfüllen:** In ein sauberes Schraubglas füllen. Am besten schmeckt es nach einem Tag, wenn die Aromen durchgezogen sind."
       ],
       "tip": "Im Kühlschrank aufbewahren und innerhalb von 3 bis 4 Wochen aufbrauchen (wegen Knoblauch, Honig und Sojasauce). Vor dem Gebrauch immer umrühren und mit einem sauberen Löffel herausnehmen. Für eine vegane Version Honig durch Ahornsirup ersetzen. Ohne Erdnüsse (Allergie) mit gerösteten Sonnenblumenkernen."
+    },
+    {
+      "id": "zander-lauch-kartoffelstock-zitronenbutter",
+      "title": "Zander mit Lauch-Kartoffelstock und Zitronenbutter",
+      "diet": "fleisch",
+      "time": "40 Min.",
+      "difficulty": "einfach",
+      "servings": 2,
+      "season": "Winter",
+      "featured": "2026-12-21",
+      "intro": "Knusprig gebratener Zander auf einem fluffigen Kartoffelstock mit zartem Lauch, dazu ein Löffel Zitronenbutter. Elegant genug für die Festtage, einfach genug für einen Montagabend.",
+      "ingredients": [
+        {
+          "qty": 2,
+          "unit": "",
+          "item": "Zanderfilets mit Haut (je ca. 140 g), aus nachhaltiger Fischerei"
+        },
+        {
+          "qty": 400,
+          "unit": "g",
+          "item": "mehligkochende Kartoffeln"
+        },
+        {
+          "qty": 1,
+          "unit": "",
+          "item": "Lauchstange (ca. 200 g)"
+        },
+        {
+          "qty": 80,
+          "unit": "ml",
+          "item": "Milch"
+        },
+        {
+          "qty": 30,
+          "unit": "g",
+          "item": "Butter (für den Stock und die Sauce)"
+        },
+        {
+          "qty": 1,
+          "unit": "",
+          "item": "Bio-Zitrone (Schale und Saft)"
+        },
+        {
+          "qty": 1,
+          "unit": "EL",
+          "item": "Rapsöl"
+        },
+        {
+          "qty": 0.5,
+          "unit": "Bund",
+          "item": "Petersilie oder Dill"
+        },
+        {
+          "qty": null,
+          "unit": "",
+          "item": "Salz, Pfeffer, Muskatnuss"
+        }
+      ],
+      "steps": [
+        "Kartoffeln schälen, in Stücke schneiden und in Salzwasser ca. 20 Minuten weich kochen.",
+        "Lauch längs halbieren, gründlich waschen und in feine Streifen schneiden. In 10 g Butter bei mittlerer Hitze 8 Minuten weich dünsten, salzen.",
+        "Kartoffeln abgiessen, kurz ausdampfen lassen und mit der warmen Milch zu Stock stampfen. Lauch unterheben, mit Salz, Pfeffer und Muskat abschmecken.",
+        "Zanderfilets trocken tupfen, die Haut 2–3 Mal leicht einschneiden, salzen. Rapsöl in einer Bratpfanne erhitzen und den Fisch auf der Hautseite 4 Minuten knusprig braten, wenden und 1 Minute fertig garen.",
+        "Restliche Butter in der Pfanne schmelzen, Zitronenschale und 1 EL Zitronensaft dazugeben, kurz schwenken.",
+        "Kartoffelstock anrichten, Zander darauflegen, mit Zitronenbutter beträufeln und mit gehackten Kräutern bestreuen."
+      ],
+      "tip": "Statt Zander passt auch Egli oder Saibling aus Schweizer Seen und Zuchten.",
+      "why": "Zander liefert mageres Eiweiss und Jod, Lauch ist im Winter regional erhältlich und bringt Ballaststoffe und Vitamin C."
+    },
+    {
+      "id": "maroni-pilz-ragout-polenta",
+      "title": "Maroni-Pilz-Ragout mit cremiger Polenta",
+      "diet": "vegi",
+      "time": "35 Min.",
+      "difficulty": "einfach",
+      "servings": 2,
+      "season": "Winter",
+      "featured": "2026-12-21",
+      "intro": "Waldig, nussig und herrlich wärmend: Champignons und Maroni in einer Rotwein-Thymian-Sauce auf goldener Polenta. Schmeckt nach Tessiner Herbst und Schweizer Winterabend zugleich.",
+      "ingredients": [
+        {
+          "qty": 120,
+          "unit": "g",
+          "item": "Bramata-Polenta (Maisgriess)"
+        },
+        {
+          "qty": 600,
+          "unit": "ml",
+          "item": "Gemüsebouillon (für die Polenta)"
+        },
+        {
+          "qty": 30,
+          "unit": "g",
+          "item": "Sbrinz oder Parmesan, gerieben"
+        },
+        {
+          "qty": 300,
+          "unit": "g",
+          "item": "gemischte Pilze (z. B. Champignons, Kräuterseitlinge)"
+        },
+        {
+          "qty": 150,
+          "unit": "g",
+          "item": "Maroni, geschält und vorgegart (vakuumiert)"
+        },
+        {
+          "qty": 1,
+          "unit": "",
+          "item": "Zwiebel"
+        },
+        {
+          "qty": 1,
+          "unit": "",
+          "item": "Knoblauchzehe"
+        },
+        {
+          "qty": 100,
+          "unit": "ml",
+          "item": "Rotwein (oder Traubensaft)"
+        },
+        {
+          "qty": 150,
+          "unit": "ml",
+          "item": "Gemüsebouillon (für das Ragout)"
+        },
+        {
+          "qty": 50,
+          "unit": "ml",
+          "item": "Halbrahm"
+        },
+        {
+          "qty": 1,
+          "unit": "TL",
+          "item": "Tomatenpüree"
+        },
+        {
+          "qty": 3,
+          "unit": "Zweige",
+          "item": "Thymian"
+        },
+        {
+          "qty": 1,
+          "unit": "EL",
+          "item": "Olivenöl"
+        },
+        {
+          "qty": 15,
+          "unit": "g",
+          "item": "Butter"
+        },
+        {
+          "qty": null,
+          "unit": "",
+          "item": "Salz, Pfeffer"
+        }
+      ],
+      "steps": [
+        "Bouillon für die Polenta aufkochen, Polenta unter Rühren einrieseln lassen und bei kleiner Hitze unter gelegentlichem Rühren 25 Minuten quellen lassen.",
+        "Inzwischen Zwiebel und Knoblauch fein hacken, Pilze in Stücke schneiden, Maroni halbieren.",
+        "Olivenöl in einer grossen Pfanne stark erhitzen, Pilze darin portionenweise goldbraun anbraten, herausnehmen.",
+        "Zwiebel, Knoblauch und Maroni in der gleichen Pfanne 3 Minuten andünsten, Tomatenpüree kurz mitrösten.",
+        "Mit Rotwein ablöschen und fast ganz einkochen lassen. Bouillon, Thymianblättchen und Pilze dazugeben und 8 Minuten köcheln. Rahm einrühren, mit Salz und Pfeffer abschmecken.",
+        "Butter und Käse unter die Polenta rühren, nach Bedarf mit etwas Wasser cremiger machen. Polenta in tiefe Teller geben und das Ragout darauf verteilen."
+      ],
+      "tip": "Für eine vegane Variante Butter und Käse durch Olivenöl und 1 EL Hefeflocken ersetzen und Hafer-Cuisine statt Rahm nehmen.",
+      "why": "Maroni sind reich an komplexen Kohlenhydraten und Ballaststoffen, Pilze liefern B-Vitamine. Eine sättigende Mahlzeit, die lange wärmt."
     }
   ]
 }
