@@ -1366,6 +1366,183 @@
       ],
       "tip": "Für eine vegane Variante Butter und Käse durch Olivenöl und 1 EL Hefeflocken ersetzen und Hafer-Cuisine statt Rahm nehmen.",
       "why": "Maroni sind reich an komplexen Kohlenhydraten und Ballaststoffen, Pilze liefern B-Vitamine. Eine sättigende Mahlzeit, die lange wärmt."
+    },
+    {
+      "id": "lauch-birnen-waehe-baumnuesse",
+      "title": "Lauch-Birnen-Wähe mit Gruyère und Baumnüssen",
+      "diet": "vegi",
+      "time": "55 Min.",
+      "difficulty": "einfach",
+      "servings": 2,
+      "season": "Winter",
+      "featured": "2026-12-22",
+      "intro": "Süsslicher Lauch, saftige Birne und würziger Gruyère auf knusprigem Teig. Eine Wähe, die nach Sonntag schmeckt, auch an einem Dienstag.",
+      "ingredients": [
+        {
+          "qty": 180,
+          "unit": "g",
+          "item": "Kuchenteig, rund ausgewallt (für eine Form von ca. 22 cm)"
+        },
+        {
+          "qty": 300,
+          "unit": "g",
+          "item": "Lauch"
+        },
+        {
+          "qty": 1,
+          "unit": "",
+          "item": "kleine, reife, aber feste Birne"
+        },
+        {
+          "qty": 80,
+          "unit": "g",
+          "item": "Gruyère, gerieben"
+        },
+        {
+          "qty": 2,
+          "unit": "",
+          "item": "Eier"
+        },
+        {
+          "qty": 100,
+          "unit": "ml",
+          "item": "Halbrahm"
+        },
+        {
+          "qty": 50,
+          "unit": "ml",
+          "item": "Milch"
+        },
+        {
+          "qty": 30,
+          "unit": "g",
+          "item": "Baumnüsse"
+        },
+        {
+          "qty": 1,
+          "unit": "EL",
+          "item": "Butter"
+        },
+        {
+          "qty": 1,
+          "unit": "TL",
+          "item": "grobkörniger Senf"
+        },
+        {
+          "qty": 3,
+          "unit": "Zweige",
+          "item": "Thymian"
+        },
+        {
+          "qty": null,
+          "unit": "",
+          "item": "Salz, Pfeffer, Muskatnuss"
+        }
+      ],
+      "steps": [
+        "Backofen auf 200 °C Ober-/Unterhitze vorheizen. Lauch längs halbieren, gut waschen und in feine Ringe schneiden.",
+        "Butter in einer Pfanne schmelzen, Lauch mit einer Prise Salz bei mittlerer Hitze 8 Minuten weich dünsten. Etwas auskühlen lassen.",
+        "Teig in die Form legen, Boden mit einer Gabel dicht einstechen und mit Senf bestreichen.",
+        "Birne entkernen und in dünne Schnitze schneiden. Lauch auf dem Teig verteilen, Birnenschnitze darauflegen, mit Gruyère bestreuen.",
+        "Eier, Rahm und Milch verquirlen, mit Salz, Pfeffer und Muskat würzen und darübergiessen.",
+        "Baumnüsse grob hacken, mit den Thymianblättchen darüberstreuen. In der unteren Ofenhälfte 30 bis 35 Minuten backen, bis die Wähe goldbraun ist. 5 Minuten ruhen lassen."
+      ],
+      "tip": "Dazu passt Nüsslisalat mit einer Senf-Honig-Sauce. Reste schmecken am nächsten Tag auch kalt.",
+      "why": "Lauch bringt Ballaststoffe, Baumnüsse liefern wertvolle Omega-3-Fettsäuren, und Eier und Käse machen lange satt."
+    },
+    {
+      "id": "wirz-erdnuss-nudeln-tofu",
+      "title": "Erdnuss-Nudeln mit Wirz und knusprigem Tofu",
+      "diet": "vegan",
+      "time": "30 Min.",
+      "difficulty": "einfach",
+      "servings": 2,
+      "season": "Winter",
+      "featured": "2026-12-22",
+      "intro": "Wirz kann viel mehr als Eintopf: Heiss angebraten wird er nussig und bekommt Biss. Dazu cremige Erdnusssauce mit Limette und goldener Tofu.",
+      "ingredients": [
+        {
+          "qty": 160,
+          "unit": "g",
+          "item": "Weizennudeln ohne Ei (z. B. Udon oder Mie)"
+        },
+        {
+          "qty": 250,
+          "unit": "g",
+          "item": "Wirz"
+        },
+        {
+          "qty": 200,
+          "unit": "g",
+          "item": "Tofu, nature"
+        },
+        {
+          "qty": 1,
+          "unit": "",
+          "item": "Rüebli"
+        },
+        {
+          "qty": 1,
+          "unit": "",
+          "item": "Knoblauchzehe"
+        },
+        {
+          "qty": 15,
+          "unit": "g",
+          "item": "Ingwer"
+        },
+        {
+          "qty": 1,
+          "unit": "EL",
+          "item": "Maisstärke"
+        },
+        {
+          "qty": 2,
+          "unit": "EL",
+          "item": "Rapsöl (HOLL, zum Braten)"
+        },
+        {
+          "qty": 60,
+          "unit": "g",
+          "item": "Erdnussmus, ungesüsst"
+        },
+        {
+          "qty": 3,
+          "unit": "EL",
+          "item": "Sojasauce"
+        },
+        {
+          "qty": 1,
+          "unit": "",
+          "item": "Limette"
+        },
+        {
+          "qty": 1,
+          "unit": "TL",
+          "item": "Ahornsirup"
+        },
+        {
+          "qty": 0.5,
+          "unit": "TL",
+          "item": "Chiliflocken"
+        },
+        {
+          "qty": 2,
+          "unit": "EL",
+          "item": "geröstete Erdnüsse, gehackt"
+        }
+      ],
+      "steps": [
+        "Tofu mit Küchenpapier gut trocken drücken, in 2 cm grosse Würfel schneiden, mit 1 EL Sojasauce und der Maisstärke mischen.",
+        "Wirz in 1 cm breite Streifen schneiden, den dicken Strunk entfernen. Rüebli in feine Stifte schneiden, Knoblauch und Ingwer reiben.",
+        "Für die Sauce Erdnussmus, restliche Sojasauce, Saft der Limette, Ahornsirup, Chiliflocken und 6 EL heisses Wasser glatt rühren.",
+        "Nudeln nach Packungsangabe kochen, etwas Kochwasser auffangen, Nudeln abgiessen.",
+        "Die Hälfte des Öls in einer grossen Pfanne erhitzen, Tofu rundum 6 bis 8 Minuten knusprig braten, herausnehmen.",
+        "Restliches Öl sehr heiss werden lassen, Wirz und Rüebli 5 Minuten kräftig anbraten, bis die Ränder bräunen. Knoblauch und Ingwer 1 Minute mitbraten.",
+        "Nudeln und Sauce dazugeben, alles gut mischen und mit Kochwasser cremig machen. Mit Tofu und gehackten Erdnüssen servieren."
+      ],
+      "tip": "Kein Wirz da? Federkohl oder Chinakohl funktionieren genauso. Für mehr Frische am Schluss etwas Koriander oder Frühlingszwiebel darübergeben.",
+      "why": "Tofu und Erdnüsse liefern pflanzliches Eiweiss, Wirz bringt viel Vitamin C in den Winter."
     }
   ]
 }
