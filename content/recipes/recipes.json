@@ -1543,6 +1543,193 @@
       ],
       "tip": "Kein Wirz da? Federkohl oder Chinakohl funktionieren genauso. Für mehr Frische am Schluss etwas Koriander oder Frühlingszwiebel darübergeben.",
       "why": "Tofu und Erdnüsse liefern pflanzliches Eiweiss, Wirz bringt viel Vitamin C in den Winter."
+    },
+    {
+      "id": "randen-belugalinsen-orange-dukkah",
+      "title": "Ofen-Randen auf Belugalinsen mit Orange und Haselnuss-Dukkah",
+      "diet": "vegan",
+      "time": "50 Min.",
+      "difficulty": "einfach",
+      "servings": 2,
+      "season": "Winter",
+      "featured": "2026-12-23",
+      "intro": "Süsse Randen aus dem Ofen, würzige Linsen und saftige Orange. Das Knusper-Topping aus Haselnüssen macht daraus ein kleines Festessen.",
+      "ingredients": [
+        {
+          "qty": 500,
+          "unit": "g",
+          "item": "Randen, roh"
+        },
+        {
+          "qty": 150,
+          "unit": "g",
+          "item": "Belugalinsen"
+        },
+        {
+          "qty": 1,
+          "unit": "",
+          "item": "Orange"
+        },
+        {
+          "qty": 1,
+          "unit": "",
+          "item": "Schalotte"
+        },
+        {
+          "qty": 40,
+          "unit": "g",
+          "item": "Haselnüsse"
+        },
+        {
+          "qty": 1,
+          "unit": "EL",
+          "item": "Sesam"
+        },
+        {
+          "qty": 1,
+          "unit": "TL",
+          "item": "Koriandersamen"
+        },
+        {
+          "qty": 1,
+          "unit": "TL",
+          "item": "Kreuzkümmelsamen"
+        },
+        {
+          "qty": 3,
+          "unit": "EL",
+          "item": "Olivenöl"
+        },
+        {
+          "qty": 1,
+          "unit": "EL",
+          "item": "Apfelessig"
+        },
+        {
+          "qty": 1,
+          "unit": "TL",
+          "item": "Senf"
+        },
+        {
+          "qty": 100,
+          "unit": "g",
+          "item": "Sojajoghurt, ungesüsst"
+        },
+        {
+          "qty": 50,
+          "unit": "g",
+          "item": "Nüsslisalat"
+        },
+        {
+          "qty": null,
+          "unit": "",
+          "item": "Salz, Pfeffer"
+        }
+      ],
+      "steps": [
+        "Ofen auf 200 Grad Umluft vorheizen. Randen schälen, in 2 cm dicke Schnitze schneiden, mit 1 EL Olivenöl und Salz mischen und auf einem Blech 35 bis 40 Minuten backen, bis sie weich sind.",
+        "Linsen abspülen und in ungesalzenem Wasser 20 bis 25 Minuten knapp weich kochen, abgiessen.",
+        "Für das Dukkah Haselnüsse in einer Pfanne ohne Fett rösten, bis sie duften. Sesam, Koriander und Kreuzkümmel 1 Minute mitrösten. Alles mit einer Prise Salz im Mörser grob zerstossen.",
+        "Orange heiss waschen, etwas Schale abreiben. Orange schälen, in Scheiben schneiden und den Saft auffangen.",
+        "Schalotte fein hacken. Mit Orangensaft, Orangenschale, Essig, Senf und restlichem Öl verrühren, salzen, pfeffern und unter die warmen Linsen mischen.",
+        "Sojajoghurt mit etwas Salz glatt rühren und auf zwei Teller streichen. Linsen, Randen, Orangen und Nüsslisalat darauf verteilen und mit Dukkah bestreuen."
+      ],
+      "tip": "Wenn es schnell gehen muss: Vorgekochte Randen brauchen im Ofen nur etwa 15 Minuten. Vom Dukkah gleich die doppelte Menge machen, es hält im Glas gut zwei Wochen.",
+      "why": "Linsen liefern Eiweiss und Eisen, und das Vitamin C der Orange hilft dem Körper, dieses Eisen aufzunehmen."
+    },
+    {
+      "id": "schweinsfilet-kraeuterkruste-apfel-rotkraut",
+      "title": "Schweinsfilet mit Kräuterkruste und Apfel-Rotkraut",
+      "diet": "fleisch",
+      "time": "60 Min.",
+      "difficulty": "mittel",
+      "servings": 2,
+      "season": "Winter",
+      "featured": "2026-12-23",
+      "intro": "Zart, knusprig und festlich, aber ohne Stress: Das Filet gart im Ofen, während das Rotkraut mit Apfel und Zimt vor sich hin schmort.",
+      "ingredients": [
+        {
+          "qty": 350,
+          "unit": "g",
+          "item": "Schweinsfilet am Stück"
+        },
+        {
+          "qty": 400,
+          "unit": "g",
+          "item": "Rotkraut"
+        },
+        {
+          "qty": 1,
+          "unit": "",
+          "item": "Apfel, säuerlich"
+        },
+        {
+          "qty": 1,
+          "unit": "",
+          "item": "Zwiebel"
+        },
+        {
+          "qty": 150,
+          "unit": "ml",
+          "item": "Apfelsaft"
+        },
+        {
+          "qty": 2,
+          "unit": "EL",
+          "item": "Rotweinessig"
+        },
+        {
+          "qty": 0.5,
+          "unit": "",
+          "item": "Zimtstange"
+        },
+        {
+          "qty": 400,
+          "unit": "g",
+          "item": "kleine Kartoffeln, festkochend"
+        },
+        {
+          "qty": 30,
+          "unit": "g",
+          "item": "Paniermehl"
+        },
+        {
+          "qty": 4,
+          "unit": "EL",
+          "item": "gehackte Kräuter (Petersilie, Thymian, Rosmarin)"
+        },
+        {
+          "qty": 25,
+          "unit": "g",
+          "item": "weiche Butter"
+        },
+        {
+          "qty": 1,
+          "unit": "EL",
+          "item": "Senf, grobkörnig"
+        },
+        {
+          "qty": 2,
+          "unit": "EL",
+          "item": "Rapsöl (HOLL)"
+        },
+        {
+          "qty": null,
+          "unit": "",
+          "item": "Salz, Pfeffer"
+        }
+      ],
+      "steps": [
+        "Zwiebel in Streifen, Rotkraut in feine Streifen, Apfel in Würfel schneiden. Zwiebel in 1 EL Öl andünsten, Rotkraut und Apfel 3 Minuten mitdünsten.",
+        "Apfelsaft, Essig, Zimtstange und Salz dazugeben und zugedeckt bei kleiner Hitze 40 bis 45 Minuten schmoren. Ab und zu rühren und bei Bedarf etwas Wasser nachgiessen.",
+        "Ofen auf 180 Grad Ober- und Unterhitze vorheizen. Kartoffeln in Salzwasser etwa 20 Minuten weich kochen.",
+        "Paniermehl, Kräuter und Butter mit etwas Salz und Pfeffer zu einer krümeligen Masse verkneten.",
+        "Filet trocken tupfen, salzen und pfeffern. Im restlichen Öl rundum 4 bis 5 Minuten kräftig anbraten. In eine ofenfeste Form legen, oben mit Senf bestreichen und die Kräutermasse andrücken.",
+        "In der Ofenmitte 15 bis 20 Minuten garen, bis die Kerntemperatur 63 bis 65 Grad beträgt. 5 Minuten ruhen lassen.",
+        "Zimtstange entfernen, Rotkraut abschmecken. Filet in dicke Scheiben schneiden und mit Rotkraut und Kartoffeln anrichten."
+      ],
+      "tip": "Rotkraut schmeckt aufgewärmt noch besser. Koch es am Vortag, dann bleibt am Festtag nur das Filet.",
+      "why": "Schweinsfilet ist mager und eiweissreich, Rotkraut bringt Ballaststoffe und viel Vitamin C auf den Teller."
     }
   ]
 }
