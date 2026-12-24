@@ -1730,6 +1730,214 @@
       ],
       "tip": "Rotkraut schmeckt aufgewärmt noch besser. Koch es am Vortag, dann bleibt am Festtag nur das Filet.",
       "why": "Schweinsfilet ist mager und eiweissreich, Rotkraut bringt Ballaststoffe und viel Vitamin C auf den Teller."
+    },
+    {
+      "id": "poulet-pastetli-champignons-marroni",
+      "title": "Festliche Poulet-Pastetli mit Champignons und Marroni",
+      "diet": "fleisch",
+      "time": "45 Min.",
+      "difficulty": "mittel",
+      "servings": 2,
+      "season": "Winter",
+      "featured": "2026-12-24",
+      "intro": "Eine unkomplizierte Verwandte der Luzerner Chügelipastete: zartes Poulet in einer cremigen Weissweinsauce, dazu Marroni und knuspriger Blätterteig. Festlich, aber ohne Küchenstress.",
+      "ingredients": [
+        {
+          "qty": 4,
+          "unit": "",
+          "item": "Pastetli aus Blätterteig (vom Beck oder Grossverteiler)"
+        },
+        {
+          "qty": 300,
+          "unit": "g",
+          "item": "Pouletbrust"
+        },
+        {
+          "qty": 200,
+          "unit": "g",
+          "item": "Champignons"
+        },
+        {
+          "qty": 80,
+          "unit": "g",
+          "item": "gekochte Marroni"
+        },
+        {
+          "qty": 1,
+          "unit": "",
+          "item": "Schalotte"
+        },
+        {
+          "qty": 1,
+          "unit": "",
+          "item": "Rüebli"
+        },
+        {
+          "qty": 100,
+          "unit": "g",
+          "item": "Erbsen, tiefgekühlt"
+        },
+        {
+          "qty": 1,
+          "unit": "EL",
+          "item": "Butter"
+        },
+        {
+          "qty": 1,
+          "unit": "EL",
+          "item": "Mehl"
+        },
+        {
+          "qty": 80,
+          "unit": "ml",
+          "item": "trockener Weisswein (oder Bouillon mit etwas Zitronensaft)"
+        },
+        {
+          "qty": 250,
+          "unit": "ml",
+          "item": "Hühnerbouillon"
+        },
+        {
+          "qty": 60,
+          "unit": "ml",
+          "item": "Halbrahm"
+        },
+        {
+          "qty": 1,
+          "unit": "TL",
+          "item": "Zitronensaft"
+        },
+        {
+          "qty": 1,
+          "unit": "Prise",
+          "item": "Muskatnuss"
+        },
+        {
+          "qty": 2,
+          "unit": "EL",
+          "item": "gehackte Petersilie"
+        },
+        {
+          "qty": null,
+          "unit": "",
+          "item": "Salz, Pfeffer"
+        }
+      ],
+      "steps": [
+        "Bouillon aufkochen, Hitze klein stellen. Pouletbrust hineinlegen und zugedeckt knapp unter dem Siedepunkt 12 bis 15 Minuten ziehen lassen, bis sie durchgegart ist. Herausnehmen, in mundgerechte Stücke schneiden. Bouillon aufheben.",
+        "Ofen auf 180 Grad Ober- und Unterhitze vorheizen. Schalotte fein hacken, Rüebli in kleine Würfel und Champignons in Scheiben schneiden.",
+        "Champignons in der Butter bei starker Hitze goldbraun braten. Schalotte und Rüebli zugeben und 3 Minuten mitdünsten.",
+        "Mehl darüberstäuben und kurz mitrühren. Mit Weisswein ablöschen, dann die Bouillon nach und nach einrühren. 8 bis 10 Minuten köcheln, bis die Sauce sämig ist.",
+        "Inzwischen die Pastetli im Ofen etwa 5 bis 8 Minuten knusprig aufbacken.",
+        "Rahm, Poulet, Marroni und Erbsen in die Sauce geben und 3 Minuten heiss werden lassen. Mit Zitronensaft, Muskat, Salz und Pfeffer abschmecken.",
+        "Pastetli füllen, den Rest der Sauce danebengeben und mit Petersilie bestreuen."
+      ],
+      "tip": "Die Füllung lässt sich am Vortag kochen. Erst kurz vor dem Essen erwärmen und einfüllen, damit der Teig knusprig bleibt. Dazu passt Nüsslisalat.",
+      "why": "Poulet und Erbsen liefern Eiweiss, das Pochieren in Bouillon macht das Fleisch besonders zart."
+    },
+    {
+      "id": "spinat-brotknoedel-nussbutter-randen",
+      "title": "Spinat-Brotknödel mit Nussbutter und lauwarmem Randensalat",
+      "diet": "vegi",
+      "time": "50 Min.",
+      "difficulty": "mittel",
+      "servings": 2,
+      "season": "Winter",
+      "featured": "2026-12-24",
+      "intro": "Aus altem Brot wird ein kleines Festessen: grüne Knödel mit Bergkäse, duftende Nussbutter und dazu leuchtend rote Randen.",
+      "ingredients": [
+        {
+          "qty": 180,
+          "unit": "g",
+          "item": "altbackenes Ruchbrot oder Weissbrot"
+        },
+        {
+          "qty": 150,
+          "unit": "ml",
+          "item": "Milch"
+        },
+        {
+          "qty": 200,
+          "unit": "g",
+          "item": "Blattspinat, tiefgekühlt und aufgetaut"
+        },
+        {
+          "qty": 1,
+          "unit": "",
+          "item": "Zwiebel, klein"
+        },
+        {
+          "qty": 1,
+          "unit": "",
+          "item": "Knoblauchzehe"
+        },
+        {
+          "qty": 1,
+          "unit": "",
+          "item": "Ei"
+        },
+        {
+          "qty": 60,
+          "unit": "g",
+          "item": "Bergkäse, gerieben"
+        },
+        {
+          "qty": 2,
+          "unit": "EL",
+          "item": "Mehl"
+        },
+        {
+          "qty": 1,
+          "unit": "Prise",
+          "item": "Muskatnuss"
+        },
+        {
+          "qty": 40,
+          "unit": "g",
+          "item": "Butter"
+        },
+        {
+          "qty": 250,
+          "unit": "g",
+          "item": "gekochte Randen"
+        },
+        {
+          "qty": 1,
+          "unit": "EL",
+          "item": "Apfelessig"
+        },
+        {
+          "qty": 1,
+          "unit": "EL",
+          "item": "Rapsöl"
+        },
+        {
+          "qty": 1,
+          "unit": "TL",
+          "item": "grobkörniger Senf"
+        },
+        {
+          "qty": 2,
+          "unit": "EL",
+          "item": "Baumnüsse, gehackt"
+        },
+        {
+          "qty": null,
+          "unit": "",
+          "item": "Salz, Pfeffer"
+        }
+      ],
+      "steps": [
+        "Brot in kleine Würfel schneiden. Milch erwärmen, darübergiessen und 15 Minuten ziehen lassen.",
+        "Spinat sehr gut ausdrücken und fein hacken. Zwiebel und Knoblauch fein hacken und in 1 TL der Butter weich dünsten. Spinat 2 Minuten mitdünsten, etwas abkühlen lassen.",
+        "Spinat, Ei, Käse und Mehl zum Brot geben. Mit Muskat, Salz und Pfeffer würzen, gut verkneten und 10 Minuten ruhen lassen. Mit nassen Händen 6 Knödel formen.",
+        "Einen grossen Topf mit Salzwasser aufkochen, dann die Hitze reduzieren. Knödel hineingeben und knapp unter dem Siedepunkt 12 bis 15 Minuten ziehen lassen.",
+        "Randen in Schnitze schneiden und in einer Pfanne sanft erwärmen. Essig, Öl und Senf verrühren und darübergeben.",
+        "Restliche Butter in einem Pfännchen erhitzen, bis sie hellbraun ist und nussig duftet. Baumnüsse kurz darin rösten.",
+        "Knödel abtropfen lassen, mit Nussbutter und Nüssen übergiessen und mit den Randen servieren."
+      ],
+      "tip": "Mach zuerst einen Probeknödel. Zerfällt er, hilft ein weiterer Löffel Mehl. Übrige Knödel schmecken am nächsten Tag in Scheiben gebraten fast noch besser. Für streng vegetarische Gäste einen Käse mit mikrobiellem Lab wählen.",
+      "why": "Altes Brot wird gerettet, und Spinat und Randen bringen viel Gemüse und Farbe auf den Festtagsteller."
     }
   ]
 }
