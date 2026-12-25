@@ -1,0 +1,1582 @@
+{
+  "date": "2026-12-25",
+  "posts": [
+    {
+      "id": "2026-12-25-taylor-1",
+      "section": "taylor",
+      "type": "News",
+      "lang": "de",
+      "title": "«I'm zero for eight»: Taylor und der Grammy, der ihr fehlt",
+      "teaser": "14 Grammys stehen schon im Regal, aber eine wichtige Kategorie hat sie noch nie gewonnen. Am 7. Februar kommt der neunte Versuch.",
+      "readingMinutes": 3,
+      "blocks": [
+        {
+          "type": "image",
+          "src": "https://upload.wikimedia.org/wikipedia/commons/thumb/d/db/Taylor_Swift_during_Fearless_Tour_concert_in_Portland.jpg/1280px-Taylor_Swift_during_Fearless_Tour_concert_in_Portland.jpg",
+          "alt": "Taylor Swift bei einem Konzert der Fearless-Ära",
+          "caption": "Die Fearless-Ära: Mit diesem Album gewann Taylor zum ersten Mal das «Album des Jahres»",
+          "credit": "Foto: calmdownlove, CC BY 2.0"
+        },
+        {
+          "type": "p",
+          "text": "Als die Recording Academy am **16. November** die Nominationen für die Grammys 2027 verkündete, tauchte im Livestream plötzlich Taylor auf. Sie durfte zwei der grössten Kategorien vorlesen: Album des Jahres und **Song des Jahres**. Bei der zweiten konnte sie sich einen kleinen Seitenhieb nicht verkneifen, und zwar gegen sich selbst."
+        },
+        {
+          "type": "quote",
+          "text": "I'm zero for eight.",
+          "by": "Taylor über ihre Bilanz beim «Song des Jahres»"
+        },
+        {
+          "type": "youtube",
+          "id": "J1naNGcT3Gw",
+          "caption": "Taylor liest die Nominierten vor (ABC News, 2 Minuten)"
+        },
+        {
+          "type": "h",
+          "text": "Null von acht, ausgerechnet"
+        },
+        {
+          "type": "p",
+          "text": "Der «Song des Jahres» zeichnet nicht die Aufnahme aus, sondern das **Songwriting**. Also genau das, wofür Taylor berühmt ist. Achtmal war sie nominiert, unter anderem 2020 mit «Lover» (dazu heute noch ein eigener Beitrag). Achtmal ging der Preis an jemand anderen."
+        },
+        {
+          "type": "p",
+          "text": "Jetzt folgt Nomination Nummer neun, mit **«I Knew It, I Knew You»** aus «Toy Story 5». Die Konkurrenz ist stark: Olivia Dean, Rosalía, RAYE, Olivia Rodrigo, Bruno Mars, Ella Langley und Ariana Grande."
+        },
+        {
+          "type": "h",
+          "text": "Die fünf Nominationen"
+        },
+        {
+          "type": "list",
+          "items": [
+            "**Album des Jahres:** The Life of a Showgirl",
+            "**Aufnahme des Jahres:** The Fate of Ophelia",
+            "**Song des Jahres:** I Knew It, I Knew You",
+            "**Bester Song für visuelle Medien:** I Knew It, I Knew You",
+            "**Beste Pop-Performance Duo/Gruppe:** The Life of a Showgirl, mit Sabrina Carpenter"
+          ],
+          "ordered": false
+        },
+        {
+          "type": "h",
+          "text": "Und noch ein Rekord"
+        },
+        {
+          "type": "p",
+          "text": "Beim Album des Jahres sieht es ganz anders aus. Viermal hat sie dort schon gewonnen: mit *Fearless*, *1989*, *folklore* und *Midnights*. Nun ist sie zum **fünften Mal in Folge** mit einem neuen Album nominiert. Damit zieht sie mit Kendrick Lamar gleich."
+        },
+        {
+          "type": "callout",
+          "text": "**Für den Kalender:** Die Grammys finden am **Sonntag, 7. Februar 2027** in Los Angeles statt. Bei uns ist es dann schon Montag, 1 Uhr früh."
+        },
+        {
+          "type": "p",
+          "text": "Vielleicht heisst es danach «one for nine». Und falls nicht: Wer so entspannt über eine Niederlagenserie lachen kann, hat eigentlich schon gewonnen."
+        }
+      ],
+      "sources": [
+        {
+          "title": "Yahoo – Taylor Swift Jokes She’s ‘0 for 8’ in This Grammys Category",
+          "url": "https://www.yahoo.com/entertainment/music/articles/taylor-swift-jokes-she-0-175257885.html"
+        },
+        {
+          "title": "Yahoo – Taylor Swift earns five 2027 Grammy nominations",
+          "url": "https://www.yahoo.com/entertainment/music/new-albums/articles/taylor-swift-earns-five-2027-134917226.html"
+        },
+        {
+          "title": "ABC News – Taylor Swift reveals Grammy nominees",
+          "url": "https://www.youtube.com/watch?v=J1naNGcT3Gw"
+        },
+        {
+          "title": "Wikimedia Commons – Taylor Swift during Fearless Tour concert in Portland",
+          "url": "https://commons.wikimedia.org/wiki/File:Taylor_Swift_during_Fearless_Tour_concert_in_Portland.jpg"
+        }
+      ]
+    },
+    {
+      "id": "2026-12-25-taylor-2",
+      "section": "taylor",
+      "type": "Interview",
+      "lang": "en",
+      "title": "Thirty minutes inside the songwriting room",
+      "teaser": "No tour gossip, no chart talk. In April, Taylor gave The New York Times half an hour on the only subject she never tires of: how a song gets made.",
+      "readingMinutes": 4,
+      "blocks": [
+        {
+          "type": "youtube",
+          "id": "5B8-TJ8vsKY",
+          "caption": "The full conversation with The New York Times (30 min)"
+        },
+        {
+          "type": "p",
+          "text": "In April 2026, *The New York Times* asked more than 250 music insiders to help choose the **30 greatest living American songwriters**. Taylor made the list, naturally, and then did something rarer: she sat down and explained her craft."
+        },
+        {
+          "type": "p",
+          "text": "If you have half an hour today between lunch and the leftovers, spend it here. These are the moments worth waiting for."
+        },
+        {
+          "type": "h",
+          "text": "The tyranny of a single letter"
+        },
+        {
+          "type": "p",
+          "text": "Taylor has a rule most listeners would never notice. She dislikes it when a word ends with the same letter that begins the next one, because the two blur together when sung. She once altered a word in **\"Our Song\"** for precisely that reason."
+        },
+        {
+          "type": "quote",
+          "text": "I have little phonetic things. I love alliterations.",
+          "by": "Taylor to The New York Times"
+        },
+        {
+          "type": "h",
+          "text": "Seventeen, furious and productive"
+        },
+        {
+          "type": "p",
+          "text": "**\"Love Story\"** did not descend from a balcony in Verona. It began in a teenage bedroom, after a disagreement about a boy she was not allowed to see."
+        },
+        {
+          "type": "quote",
+          "text": "I wrote the song Love Story when I was 17, sitting in my bedroom, mad at my parents.",
+          "by": "Taylor"
+        },
+        {
+          "type": "p",
+          "text": "Her tongue-in-cheek conclusion is that this is why you need to discipline your kids."
+        },
+        {
+          "type": "h",
+          "text": "In praise of the rant bridge"
+        },
+        {
+          "type": "p",
+          "text": "She and Jack Antonoff have a name for those breathless passages where everything spills out at once: the **rant bridge**. The verse paints the picture, the bridge loses its composure. The effect she is after is a crescendo."
+        },
+        {
+          "type": "youtube",
+          "id": "mEt72j-gJKI",
+          "caption": "Taylor on her signature rant bridges (short)",
+          "short": true
+        },
+        {
+          "type": "h",
+          "text": "Restoring a lost painting"
+        },
+        {
+          "type": "p",
+          "text": "The ten-minute **\"All Too Well\"** started as a sound-check improvisation during the *Speak Now* tour. Years later she had to reassemble it from diaries and old notes. She calls it the most extensive restoration process she has ever undertaken on a song."
+        },
+        {
+          "type": "h",
+          "text": "On detective work"
+        },
+        {
+          "type": "p",
+          "text": "Fans adore decoding her lyrics, and she enjoys planting clues. But she draws a line when a song is treated like a paternity test, as though its subject deserved the credit."
+        },
+        {
+          "type": "quote",
+          "text": "That dude didn't write the song. I did.",
+          "by": "Taylor"
+        },
+        {
+          "type": "callout",
+          "text": "**Worth noting:** She was the sole writer on every track of *Speak Now*. It was the album, she says, that taught her to trust her own intuition."
+        },
+        {
+          "type": "p",
+          "text": "Homework for the holidays: put on a favourite song and listen only for the bridge. You may never hear it the same way again."
+        }
+      ],
+      "sources": [
+        {
+          "title": "Deseret News – Taylor Swift reveals secrets to songwriting",
+          "url": "https://www.deseret.com/entertainment/2026/04/30/taylor-swift-reveals-secrets-to-songwriting/"
+        },
+        {
+          "title": "Swiftly Sung Stories – Taylor Swift’s New York Times Interview",
+          "url": "https://swiftlysungstories.com/taylor-swift-new-york-times-interview-analysis/"
+        },
+        {
+          "title": "Pedestrian – 9 Things We Learned From Taylor Swift’s NYT Interview",
+          "url": "https://www.pedestrian.tv/entertainment/taylor-swift-nyt-interview"
+        },
+        {
+          "title": "Popcast / The New York Times – The Stories Behind Her Biggest Songs",
+          "url": "https://www.youtube.com/watch?v=5B8-TJ8vsKY"
+        }
+      ]
+    },
+    {
+      "id": "2026-12-25-taylor-3",
+      "section": "taylor",
+      "type": "Jahrestag",
+      "lang": "fr",
+      "title": "Noël 2007 : une fille de 18 ans chante à la télé",
+      "teaser": "Il y a exactement 19 ans, Taylor Swift chantait à la télévision américaine le jour de Noël. Elle avait déjà son propre disque de Noël !",
+      "readingMinutes": 3,
+      "blocks": [
+        {
+          "type": "image",
+          "src": "https://upload.wikimedia.org/wikipedia/commons/thumb/f/fe/Taylor_Swift_at_Yahoo_2007.jpg/1280px-Taylor_Swift_at_Yahoo_2007.jpg",
+          "alt": "Taylor Swift avec sa guitare en 2007",
+          "caption": "Taylor en mai 2007, l'année de son disque de Noël",
+          "credit": "Foto: Brian Cantoni, CC BY 2.0"
+        },
+        {
+          "type": "p",
+          "text": "Le **25 décembre 2007**, beaucoup d'Américains ouvrent leurs cadeaux devant la télévision. Dans l'émission *Today*, une jeune chanteuse de country chante deux chansons. Elle s'appelle Taylor Swift et elle vient d'avoir **18 ans**."
+        },
+        {
+          "type": "p",
+          "text": "Elle chante « Silent Night » et une chanson qu'elle a écrite avec Liz Rose et Nathan Chapman : **« Christmases When You Were Mine »**."
+        },
+        {
+          "type": "youtube",
+          "id": "I2LBLztkeDc",
+          "caption": "« Christmases When You Were Mine » (audio officiel)"
+        },
+        {
+          "type": "h",
+          "text": "De quoi parle la chanson ?"
+        },
+        {
+          "type": "p",
+          "text": "C'est Noël, tout le monde est content, mais la narratrice est triste. Elle pense à son ancien amour et aux Noëls qu'ils ont passés ensemble. Pour elle, la fête n'est plus la même."
+        },
+        {
+          "type": "p",
+          "text": "C'est déjà du vrai Taylor : une petite scène, des détails simples et une grande émotion."
+        },
+        {
+          "type": "h",
+          "text": "Un petit disque, six chansons"
+        },
+        {
+          "type": "p",
+          "text": "Le disque s'appelle ***The Taylor Swift Holiday Collection***. Il est sorti en **octobre 2007**, un an après son premier album. Il y a quatre reprises et deux chansons originales :"
+        },
+        {
+          "type": "list",
+          "items": [
+            "**Last Christmas** (la chanson de Wham!)",
+            "**Christmases When You Were Mine** (originale)",
+            "**Santa Baby**",
+            "**Silent Night**",
+            "**Christmas Must Be Something More** (originale)",
+            "**White Christmas**"
+          ],
+          "ordered": false
+        },
+        {
+          "type": "youtube",
+          "id": "AbKi_WHS9WA",
+          "caption": "« Last Christmas », version country (audio officiel)"
+        },
+        {
+          "type": "h",
+          "text": "Un cadeau qui dure"
+        },
+        {
+          "type": "p",
+          "text": "Au début, on pouvait acheter le disque seulement dans les magasins Target. Aujourd'hui, il s'est vendu à plus d'**un million d'exemplaires** aux États-Unis. En 2022, le magazine *Billboard* l'a mis à la 17e place des meilleurs disques de Noël du siècle."
+        },
+        {
+          "type": "callout",
+          "text": "**Mot du jour :** *une reprise* = une nouvelle version d'une chanson qui existe déjà. En anglais, on dit *a cover*."
+        },
+        {
+          "type": "p",
+          "text": "Et toi, quelle est ta version préférée de « Last Christmas » ? Joyeux Noël !"
+        }
+      ],
+      "sources": [
+        {
+          "title": "Wikipedia – The Taylor Swift Holiday Collection",
+          "url": "https://en.wikipedia.org/wiki/The_Taylor_Swift_Holiday_Collection"
+        },
+        {
+          "title": "Taylor Swift – Christmases When You Were Mine (Audio)",
+          "url": "https://www.youtube.com/watch?v=I2LBLztkeDc"
+        },
+        {
+          "title": "Wikimedia Commons – Taylor Swift at Yahoo 2007",
+          "url": "https://commons.wikimedia.org/wiki/File:Taylor_Swift_at_Yahoo_2007.jpg"
+        }
+      ]
+    },
+    {
+      "id": "2026-12-25-taylor-4",
+      "section": "taylor",
+      "type": "Lyrics-Analyse",
+      "lang": "en",
+      "title": "\"Lover\", or the case for leaving the lights up",
+      "teaser": "It opens with Christmas lights and ends in a wedding vow. Taylor nearly changed the first line, and it is a good thing she didn't.",
+      "readingMinutes": 4,
+      "blocks": [
+        {
+          "type": "image",
+          "src": "https://upload.wikimedia.org/wikipedia/commons/thumb/d/db/Taylor_Swift_2019_by_Glenn_Francis.jpg/1280px-Taylor_Swift_2019_by_Glenn_Francis.jpg",
+          "alt": "Taylor Swift in 2019",
+          "caption": "Taylor in March 2019, a few months before Lover came out",
+          "credit": "Foto: Toglenn, CC BY-SA 4.0"
+        },
+        {
+          "type": "p",
+          "text": "Today is the one day of the year when nobody will question your fairy lights. By the second week of January, opinions begin to diverge. Taylor built the opening of one of her most beloved songs on that tiny domestic question."
+        },
+        {
+          "type": "h",
+          "text": "The most ordinary rebellion"
+        },
+        {
+          "type": "p",
+          "text": "The narrator of **\"Lover\"** proposes leaving the Christmas lights up \"'til January\". People have teased her for it ever since: plenty of households do exactly that. She knew. She even considered pushing the date to **April** to make it sound more daring."
+        },
+        {
+          "type": "quote",
+          "text": "It's not about that being a crazy thing. It's about how mundane it is.",
+          "by": "Taylor to The New York Times, December 2019"
+        },
+        {
+          "type": "p",
+          "text": "That is the entire thesis of the song. Love here is not a grand gesture but **jurisdiction**: two people deciding, together, what the rules of their own house will be."
+        },
+        {
+          "type": "youtube",
+          "id": "UEeWmItgdxA",
+          "caption": "How \"Lover\" was written: Diary of a Song (10 min)"
+        },
+        {
+          "type": "h",
+          "text": "A waltz at three in the morning"
+        },
+        {
+          "type": "p",
+          "text": "Taylor wrote it alone, at the piano in her Nashville home. The first verse and chorus arrived quickly; the bridge took its time. The following day she was already in a New York studio with **Jack Antonoff**, and recording took about six hours."
+        },
+        {
+          "type": "p",
+          "text": "Listen to the sway of it. The song moves like a slow **waltz**, with upright piano, echoing drums and plucked strings conjured from a Mellotron. She pictured the last two people on a dance floor at 3 a.m."
+        },
+        {
+          "type": "h",
+          "text": "Vows with a wink"
+        },
+        {
+          "type": "p",
+          "text": "The bridge borrows the shape of wedding vows, then personalises them the way newlyweds do. It is ceremonious and silly in the same breath, promising devotion on the one hand and saving seats and dirty jokes on the other. The formal language makes the small promises feel enormous."
+        },
+        {
+          "type": "youtube",
+          "id": "KmT4Y8w1nho",
+          "caption": "The First Dance Remix, strings and all"
+        },
+        {
+          "type": "callout",
+          "text": "**Insider:** \"Lover\" earned Taylor her first Song of the Year nomination for a track she had written **entirely alone**. It lost to Billie Eilish's \"Bad Guy\"."
+        },
+        {
+          "type": "p",
+          "text": "So if somebody asks when your lights are coming down, you have a literary defence. This is your place. You make the rules."
+        }
+      ],
+      "sources": [
+        {
+          "title": "Wikipedia – Lover (Taylor Swift song)",
+          "url": "https://en.wikipedia.org/wiki/Lover_(Taylor_Swift_song)"
+        },
+        {
+          "title": "The Independent via Inkl – Taylor Swift says she almost changed the Christmas lyrics in Lover",
+          "url": "https://www.inkl.com/news/taylor-swift-says-she-almost-changed-the-christmas-lyrics-in-lover"
+        },
+        {
+          "title": "Yahoo – Taylor Swift knows that “Lover” lyric is a little strange",
+          "url": "https://www.yahoo.com/lifestyle/taylor-swift-knows-lover-lyric-144808218.html"
+        },
+        {
+          "title": "The New York Times – Diary of a Song: Lover",
+          "url": "https://www.youtube.com/watch?v=UEeWmItgdxA"
+        },
+        {
+          "title": "Wikimedia Commons – Taylor Swift 2019 by Glenn Francis",
+          "url": "https://commons.wikimedia.org/wiki/File:Taylor_Swift_2019_by_Glenn_Francis.jpg"
+        }
+      ]
+    },
+    {
+      "id": "2026-12-25-onedirection-1",
+      "section": "onedirection",
+      "type": "Interview",
+      "lang": "de",
+      "title": "Louis: «Ich hatte riesige Angst»",
+      "teaser": "Gestern Geburtstag, heute zum Nachhören: In einem australischen Podcast spricht Louis offen über die Zeit nach One Direction und über Mut zum Pop.",
+      "readingMinutes": 3,
+      "blocks": [
+        {
+          "type": "image",
+          "src": "https://upload.wikimedia.org/wikipedia/commons/f/f7/Lt_hard_rock_2023_5.jpg",
+          "alt": "Louis Tomlinson auf der Bühne",
+          "caption": "Louis im Juli 2023 in Florida, auf der Tour zu «Faith in the Future»",
+          "credit": "Foto: Starklinson, CC BY-SA 4.0"
+        },
+        {
+          "type": "p",
+          "text": "Gestern ist Louis 35 geworden. Wer nach dem Geburtstag noch nicht genug hat, findet hier ein Gespräch, das im Oktober fast ein wenig untergegangen ist: zwanzig Minuten im Podcast **«Rolling Stone Uncut»**, erschienen kurz vor seinen Konzerten in Melbourne, Sydney und Brisbane."
+        },
+        {
+          "type": "youtube",
+          "id": "WX_kDr0V0ek",
+          "caption": "Rolling Stone Uncut mit Louis Tomlinson (20 Minuten)"
+        },
+        {
+          "type": "h",
+          "text": "Die Angst danach"
+        },
+        {
+          "type": "p",
+          "text": "Von aussen sah das Ende von One Direction aus wie der Start in fünf Solokarrieren. Von innen fühlte es sich für Louis ganz anders an."
+        },
+        {
+          "type": "quote",
+          "text": "Truthfully, I was terrified coming out of One Direction.",
+          "by": "Louis im Podcast «Rolling Stone Uncut»"
+        },
+        {
+          "type": "p",
+          "text": "Er erzählt, dass er einmal sogar daran dachte, die Musik ganz aufzugeben. Heute, drei Soloalben später, sei er angekommen."
+        },
+        {
+          "type": "h",
+          "text": "Mut heisst manchmal: Pop"
+        },
+        {
+          "type": "p",
+          "text": "Am spannendsten ist, wie er über Stil spricht. Früher fühlte es sich mutig an, der Welt zu zeigen, wer er musikalisch wirklich ist. Bei *How Did I Get Here?*, das im Januar erschien, sieht er es umgekehrt: Das Mutigste und Selbstbewussteste sei gewesen, den **Pop richtig zu umarmen**."
+        },
+        {
+          "type": "p",
+          "text": "«Lemonade» ist ein gutes Beispiel dafür:"
+        },
+        {
+          "type": "youtube",
+          "id": "YiRQQ4i4D5w",
+          "caption": "«Lemonade» (Visualiser)"
+        },
+        {
+          "type": "h",
+          "text": "Zwei Traumbühnen"
+        },
+        {
+          "type": "p",
+          "text": "Lange habe er zwei Namen im Kopf gehabt: den **Madison Square Garden** in New York und das Felsentheater **Red Rocks** in Colorado. Bis er wirklich glaubte, dass er dort als Headliner hingehört, brauchte es Zeit."
+        },
+        {
+          "type": "quote",
+          "text": "That's where I find my purpose, man.",
+          "by": "Louis über das Auftreten"
+        },
+        {
+          "type": "callout",
+          "text": "**Für die Ferientage:** Das Gespräch passt perfekt zu einem Spaziergang. Louis redet schnell, aber mit einem wunderbaren Yorkshire-Akzent, also ist es nebenbei ein kleines Hörtraining."
+        },
+        {
+          "type": "p",
+          "text": "Was hängen bleibt: Angst und Erfolg schliessen sich nicht aus. Manchmal laufen sie jahrelang nebeneinander her."
+        }
+      ],
+      "sources": [
+        {
+          "title": "Rolling Stone Australia – ‘I Was Terrified Coming Out of One Direction’",
+          "url": "https://au.rollingstone.com/music/music-features/louis-tomlinson-rolling-stone-uncut-podcast-101739/"
+        },
+        {
+          "title": "Australia News Beep – Louis Tomlinson on One Direction, New Album and Australia Tour",
+          "url": "https://www.newsbeep.com/au/912845/"
+        },
+        {
+          "title": "Rolling Stone Australia – Rolling Stone Uncut: Louis Tomlinson",
+          "url": "https://www.youtube.com/watch?v=WX_kDr0V0ek"
+        },
+        {
+          "title": "Wikimedia Commons – Lt hard rock 2023 5",
+          "url": "https://commons.wikimedia.org/wiki/File:Lt_hard_rock_2023_5.jpg"
+        }
+      ]
+    },
+    {
+      "id": "2026-12-25-onedirection-2",
+      "section": "onedirection",
+      "type": "Klassiker",
+      "lang": "en",
+      "title": "This Is Us: the perfect film for a lazy Christmas afternoon",
+      "teaser": "In 2013 a camera crew followed five boys around the world in 3D. The concert footage is dazzling, but the quiet scenes are why we keep going back.",
+      "readingMinutes": 4,
+      "blocks": [
+        {
+          "type": "image",
+          "src": "https://upload.wikimedia.org/wikipedia/commons/thumb/1/11/1D_at_the_O2.jpg/1280px-1D_at_the_O2.jpg",
+          "alt": "One Direction on stage at the O2 Arena",
+          "caption": "One Direction at the O2 in London, February 2013",
+          "credit": "Foto: Giulia.Niall13, CC BY 2.0"
+        },
+        {
+          "type": "p",
+          "text": "The presents are unwrapped, the biscuits are dwindling and nobody wishes to move. There is a film for this precise state of being, and it is **One Direction: This Is Us**."
+        },
+        {
+          "type": "youtube",
+          "id": "MmqeOZXhycg",
+          "caption": "The official trailer (Sony Pictures)"
+        },
+        {
+          "type": "h",
+          "text": "Five boys, one very expensive camera"
+        },
+        {
+          "type": "p",
+          "text": "Filming began in **Tokyo on 17 January 2013** and continued on the Take Me Home Tour, with most of the concert material captured at London's **O2 Arena** in early April. Everything was shot in 3D. For a while the project was even called *1D3D*, until somebody sensible intervened."
+        },
+        {
+          "type": "p",
+          "text": "The premiere on **20 August 2013** took over Leicester Square. Ten days later the film opened in American cinemas and went straight to **number one**."
+        },
+        {
+          "type": "facts",
+          "items": [
+            {
+              "label": "Director",
+              "value": "Morgan Spurlock"
+            },
+            {
+              "label": "Running time",
+              "value": "92 minutes"
+            },
+            {
+              "label": "Budget",
+              "value": "$10 million"
+            },
+            {
+              "label": "Worldwide box office",
+              "value": "about $68 million"
+            }
+          ]
+        },
+        {
+          "type": "h",
+          "text": "The scenes that stay with you"
+        },
+        {
+          "type": "p",
+          "text": "The arena sequences do what they promise. Yet what lingers is smaller. Harry goes back to the **bakery** where he used to work and slips behind the counter as though he had merely been on a long lunch break. The boys go camping and prove gloriously unsuited to it."
+        },
+        {
+          "type": "youtube",
+          "id": "89jw2oiO40c",
+          "caption": "Harry back at the bakery (short)",
+          "short": true
+        },
+        {
+          "type": "p",
+          "text": "There are cameos too, among them **Martin Scorsese**, who turned up with his daughter. It takes a particular kind of band to make one of cinema's great directors queue up as a dad."
+        },
+        {
+          "type": "h",
+          "text": "The critics and the rest of us"
+        },
+        {
+          "type": "p",
+          "text": "Reviewers were divided. Some praised the band's charm, others found it all a touch too polished. Cinema audiences, asked on their way out, awarded it a straight **A**."
+        },
+        {
+          "type": "p",
+          "text": "The film's companion song, **\"Best Song Ever\"**, came with a video in which the five of them play their own dreadful movie executives. It remains the funniest six minutes in the catalogue."
+        },
+        {
+          "type": "youtube",
+          "id": "o_v9MY_FMcw",
+          "caption": "\"Best Song Ever\" (official video)"
+        },
+        {
+          "type": "callout",
+          "text": "**Fan trivia:** Two weeks after the British release, an extended *fan cut* arrived in cinemas with about twenty extra minutes and four additional songs."
+        },
+        {
+          "type": "p",
+          "text": "Watching it now is a tender experience. All five are there, laughing, with no idea how much this will mean to us one day. Keep a blanket close. A tissue, too."
+        }
+      ],
+      "sources": [
+        {
+          "title": "Wikipedia – One Direction: This Is Us",
+          "url": "https://en.wikipedia.org/wiki/One_Direction:_This_Is_Us"
+        },
+        {
+          "title": "Sony Pictures Entertainment – Official Trailer",
+          "url": "https://www.youtube.com/watch?v=MmqeOZXhycg"
+        },
+        {
+          "title": "Netflix Philippines – Harry at the bakery",
+          "url": "https://www.youtube.com/watch?v=89jw2oiO40c"
+        },
+        {
+          "title": "Wikimedia Commons – 1D at the O2",
+          "url": "https://commons.wikimedia.org/wiki/File:1D_at_the_O2.jpg"
+        }
+      ]
+    },
+    {
+      "id": "2026-12-25-onedirection-3",
+      "section": "onedirection",
+      "type": "Klassiker",
+      "lang": "fr",
+      "title": "Niall, un conte de Noël et sept accents",
+      "teaser": "Une cloche sonne, et Niall doit changer d'accent. Le résultat ? Trois minutes de pur bonheur, parfaites pour aujourd'hui.",
+      "readingMinutes": 3,
+      "blocks": [
+        {
+          "type": "youtube",
+          "id": "h_cY0yohFo4",
+          "caption": "Niall lit le conte avec sept accents (3 min)"
+        },
+        {
+          "type": "p",
+          "text": "Nous sommes le **12 décembre 2019**, à New York. Niall Horan est l'invité de Jimmy Fallon dans le *Tonight Show*. Jimmy lui donne un livre : c'est **« 'Twas the Night Before Christmas »**, un poème que presque tous les enfants américains connaissent."
+        },
+        {
+          "type": "h",
+          "text": "La règle du jeu"
+        },
+        {
+          "type": "p",
+          "text": "Niall doit lire le poème à haute voix. Facile ? Non ! Chaque fois que Jimmy fait sonner une **cloche**, Niall doit changer d'accent. Il n'a pas le temps de réfléchir."
+        },
+        {
+          "type": "list",
+          "items": [
+            "écossais",
+            "russe",
+            "espagnol",
+            "du sud des États-Unis",
+            "français",
+            "de Brooklyn",
+            "australien"
+          ],
+          "ordered": false
+        },
+        {
+          "type": "p",
+          "text": "Avec l'accent de Brooklyn, il invente même quelques mots. Et à la fin, le Père Noël australien dit « g'day, mate ! »."
+        },
+        {
+          "type": "youtube",
+          "id": "wF_0UJKDViI",
+          "caption": "Le meilleur moment en version courte",
+          "short": true
+        },
+        {
+          "type": "h",
+          "text": "Pourquoi c'est si drôle"
+        },
+        {
+          "type": "p",
+          "text": "Niall est irlandais. Son propre accent est déjà très connu. Quand il imite les autres, il essaie de rester sérieux… et il n'y arrive pas. On voit qu'il s'amuse vraiment."
+        },
+        {
+          "type": "image",
+          "src": "https://upload.wikimedia.org/wikipedia/commons/thumb/d/d8/Niall_Horan_2_%2840115398725%29.jpg/1280px-Niall_Horan_2_%2840115398725%29.jpg",
+          "alt": "Niall Horan en concert",
+          "caption": "Niall en concert en mars 2018",
+          "credit": "Foto: marcen27, CC BY 2.0"
+        },
+        {
+          "type": "h",
+          "text": "Le poème, en bref"
+        },
+        {
+          "type": "p",
+          "text": "C'est la nuit avant Noël. Toute la maison dort, même les souris. Soudain, il y a du bruit dehors : c'est le Père Noël avec ses rennes ! Le vrai titre du poème est « A Visit from St. Nicholas »."
+        },
+        {
+          "type": "callout",
+          "text": "**Mots du jour :** *une cloche* = eine Glocke. *Un renne* = ein Rentier. *À haute voix* = laut (vorlesen)."
+        },
+        {
+          "type": "p",
+          "text": "**Un jeu pour ce soir :** prends un livre et une petite cloche, et joue avec ta famille. Tu verras, l'accent français des autres est souvent le plus drôle !"
+        }
+      ],
+      "sources": [
+        {
+          "title": "NBC Insider – Niall Horan reads a Christmas poem in seven accents",
+          "url": "https://www.nbc.com/nbc-insider/niall-horan-accents-reading-christmas-poem-fallon"
+        },
+        {
+          "title": "IrishCentral – Niall Horan on Jimmy Fallon",
+          "url": "https://www.irishcentral.com/culture/entertainment/niall-horan-jimmy-fallon"
+        },
+        {
+          "title": "The Tonight Show – Niall Horan Reads ’Twas the Night Before Christmas",
+          "url": "https://www.youtube.com/watch?v=h_cY0yohFo4"
+        },
+        {
+          "title": "Wikimedia Commons – Niall Horan 2 (40115398725)",
+          "url": "https://commons.wikimedia.org/wiki/File:Niall_Horan_2_%2840115398725%29.jpg"
+        }
+      ]
+    },
+    {
+      "id": "2026-12-25-onedirection-4",
+      "section": "onedirection",
+      "type": "Insider",
+      "lang": "de",
+      "title": "Das gestohlene Handy und die Nummer eins: wie «Little Things» überlebte",
+      "teaser": "Ein Lied entsteht an einem Tag, verschwindet mit einem Telefon und taucht ein Jahr später bei One Direction wieder auf.",
+      "readingMinutes": 4,
+      "blocks": [
+        {
+          "type": "gallery",
+          "caption": "Ed Sheeran und One Direction: eine Freundschaft in Liedern",
+          "images": [
+            {
+              "src": "https://upload.wikimedia.org/wikipedia/commons/0/07/One_Direction_Sydney_2.jpg",
+              "alt": "One Direction auf der Bühne in Sydney 2012",
+              "caption": "One Direction in Sydney, April 2012",
+              "credit": "Foto: Eva Rinaldi, CC BY-SA 2.0"
+            },
+            {
+              "src": "https://upload.wikimedia.org/wikipedia/commons/b/b8/Ed_Sheeran_%288508825110%29.jpg",
+              "alt": "Ed Sheeran mit Gitarre 2013",
+              "caption": "Ed Sheeran in Sydney, Februar 2013",
+              "credit": "Foto: Eva Rinaldi, CC BY-SA 2.0"
+            }
+          ]
+        },
+        {
+          "type": "p",
+          "text": "Manche Hits werden am Reissbrett geplant. **«Little Things»** wurde fast vergessen. Die Geschichte beginnt in einer Wohnung im Londoner Stadtteil Dalston, mit einem jungen Ed Sheeran an der Gitarre und der Songwriterin **Fiona Bevan** am Klavier."
+        },
+        {
+          "type": "h",
+          "text": "Eine Idee, ein Tag"
+        },
+        {
+          "type": "p",
+          "text": "Fiona wollte ein Lied über die kleinen Dinge schreiben, die in Wahrheit riesig sind. Text, Melodie und Akkorde machten die beiden gemeinsam, ungefähr an einem Tag. Nur beim Refrain gab es Diskussionen: Fiona wollte dunklere Moll-Akkorde, Ed zögerte. Zum Glück setzte sie sich durch."
+        },
+        {
+          "type": "quote",
+          "text": "I really wanted to take the chorus to those darker more minor chords.",
+          "by": "Fiona Bevan im Songwriting Magazine"
+        },
+        {
+          "type": "h",
+          "text": "Weg war es"
+        },
+        {
+          "type": "p",
+          "text": "Eigentlich war das Lied für Eds erstes Album gedacht, aber es war zu sehr Ballade. Die einzige Aufnahme lag auf seinem Handy, und das wurde **gestohlen**. Etwa ein Jahr lang war «Little Things» schlicht weg."
+        },
+        {
+          "type": "p",
+          "text": "Dann fand Fiona den Text wieder und schickte ihn Ed. Der nahm das Lied neu auf und schlug es One Direction vor, zusammen mit anderen Liedern, rund zehn insgesamt. Die Band wählte genau dieses."
+        },
+        {
+          "type": "youtube",
+          "id": "xGPeNN9S0Fg",
+          "caption": "«Little Things» (offizielles Video)"
+        },
+        {
+          "type": "h",
+          "text": "Vom Handy an die Spitze"
+        },
+        {
+          "type": "p",
+          "text": "Am **12. November 2012** erschien der Song als zweite Single aus *Take Me Home*. Kurz darauf stand er in Grossbritannien auf **Platz 1**. Für Fiona Bevan war es das erste Lied überhaupt, das jemand anderes von ihr veröffentlichte. Kein schlechter Anfang."
+        },
+        {
+          "type": "youtube",
+          "id": "Cqs9K2yCD24",
+          "caption": "Live im TV-Special: fünf Stimmen, eine Gitarre"
+        },
+        {
+          "type": "h",
+          "text": "Eds vier Geschenke"
+        },
+        {
+          "type": "list",
+          "items": [
+            "**Moments** (Up All Night, 2011)",
+            "**Little Things** (Take Me Home, 2012)",
+            "**Over Again** (Take Me Home, 2012)",
+            "**18** (Four, 2014)"
+          ],
+          "ordered": false
+        },
+        {
+          "type": "callout",
+          "text": "**Schöner Nachklang:** Im August 2024 holte Niall seinen Freund Ed in Dublin auf die Bühne. Was sangen sie zusammen? Natürlich «Little Things»."
+        },
+        {
+          "type": "p",
+          "text": "Die Moral zum Weihnachtstag: Macht Sicherungskopien. Und hört auf die Person, die im Refrain mutig sein will."
+        }
+      ],
+      "sources": [
+        {
+          "title": "Songwriting Magazine – How I wrote One Direction’s ‘Little Things’ by Fiona Bevan",
+          "url": "https://www.songwritingmagazine.co.uk/?p=46184"
+        },
+        {
+          "title": "Wikipedia – Little Things (One Direction song)",
+          "url": "https://en.wikipedia.org/wiki/Little_Things_(One_Direction_song)"
+        },
+        {
+          "title": "AOL – Revisiting Ed Sheeran’s History With One Direction",
+          "url": "https://www.aol.com/entertainment/revisiting-ed-sheeran-history-one-115840699.html"
+        },
+        {
+          "title": "Wikimedia Commons – One Direction Sydney 2",
+          "url": "https://commons.wikimedia.org/wiki/File:One_Direction_Sydney_2.jpg"
+        },
+        {
+          "title": "Wikimedia Commons – Ed Sheeran (8508825110)",
+          "url": "https://commons.wikimedia.org/wiki/File:Ed_Sheeran_%288508825110%29.jpg"
+        }
+      ]
+    },
+    {
+      "id": "2026-12-25-harry-1",
+      "section": "harry",
+      "type": "Interview",
+      "lang": "en",
+      "title": "Lord Harry, elf ears and an unreasonable amount of yoghurt",
+      "teaser": "Most album campaigns involve a sober armchair. Harry's involved a crown, a cape and Brittany Broski. It is the funniest interview he has ever given.",
+      "readingMinutes": 4,
+      "blocks": [
+        {
+          "type": "youtube",
+          "id": "oVVkmPxGtz8",
+          "caption": "Harry at Brittany Broski's Royal Court (26 min)"
+        },
+        {
+          "type": "p",
+          "text": "On **25 February 2026**, nine days before *Kiss All the Time. Disco, Occasionally.* came out, Harry presented himself at court. The court belongs to the comedian **Brittany Broski**, whose web series *Royal Court* interviews celebrities as though they were petitioning a mildly unhinged monarch."
+        },
+        {
+          "type": "p",
+          "text": "He arrived as **Lord Harry Styles**, in elf ears, a crown and an embroidered cape, and proceeded to answer everything with complete sincerity. That is what makes it so good."
+        },
+        {
+          "type": "h",
+          "text": "Matters of state"
+        },
+        {
+          "type": "list",
+          "items": [
+            "**Talent:** Were he to audition for *The X Factor* again, he proposed eating a massive quantity of yoghurt.",
+            "**House rules:** Precisely one. No shoes.",
+            "**Bedtime viewing:** Mike Tyson knockout compilations and reruns of *Supernanny*.",
+            "**Interior design:** A Jesus statue wearing boxing gloves, bought when he was eighteen."
+          ],
+          "ordered": false
+        },
+        {
+          "type": "h",
+          "text": "Then, quite suddenly, honesty"
+        },
+        {
+          "type": "p",
+          "text": "Between the jokes he speaks about his long break with disarming plainness. He had struggled to separate his work from himself, and felt it was time to \"pay some attention to other parts of my life\". He does not want to be defined by fame, and keeps friendships well outside the industry."
+        },
+        {
+          "type": "p",
+          "text": "Looking back at his first solo album, he compared the feeling to **bowling with bumpers**: safe, enjoyable, and not quite as daring as it might have been. He doesn't regret it. He simply bowls differently now."
+        },
+        {
+          "type": "h",
+          "text": "The song nobody could hear"
+        },
+        {
+          "type": "p",
+          "text": "The most famous minute is almost silent. Harry hands Brittany a pair of headphones and plays her an unreleased track, **\"Pop\"**. We hear nothing. We merely watch her face pass through every stage of delight before she delivers her verdict."
+        },
+        {
+          "type": "quote",
+          "text": "You need to go to jail.",
+          "by": "Brittany Broski, upon hearing \"Pop\""
+        },
+        {
+          "type": "youtube",
+          "id": "XS-Z4okSfNg",
+          "caption": "The headphone moment (short)",
+          "short": true
+        },
+        {
+          "type": "p",
+          "text": "Here, for comparison, is what she was listening to:"
+        },
+        {
+          "type": "youtube",
+          "id": "T7LtL1tyomU",
+          "caption": "\"Pop\" (official lyric video)"
+        },
+        {
+          "type": "image",
+          "src": "https://upload.wikimedia.org/wikipedia/commons/thumb/d/d1/Harry_Styles_Together%2C_Together_Amsterdam.jpg/1280px-Harry_Styles_Together%2C_Together_Amsterdam.jpg",
+          "alt": "Harry Styles on stage in Amsterdam",
+          "caption": "A few months later: Harry in Amsterdam, 17 May 2026",
+          "credit": "Foto: GYSZ, CC BY-SA 4.0"
+        },
+        {
+          "type": "callout",
+          "text": "**Vocabulary for the ambitious:** *unhinged* = wildly, often charmingly, out of control. *Disarming* = so open that one's guard drops."
+        },
+        {
+          "type": "p",
+          "text": "Family gathering getting heavy? Suggest elf ears. It evidently improves the conversation."
+        }
+      ],
+      "sources": [
+        {
+          "title": "Her Campus – Harry Styles Joins Brittany Broski’s Royal Court (UCF)",
+          "url": "https://www.hercampus.com/school/ucf/harry-styles-joins-brittany-broskis-royal-court/"
+        },
+        {
+          "title": "Her Campus – Harry Styles Joins ‘Royal Court’ (UConn)",
+          "url": "https://www.hercampus.com/school/u-conn/harry-styles-joins-royal-court/"
+        },
+        {
+          "title": "Royal Court – Harry Styles",
+          "url": "https://www.youtube.com/watch?v=oVVkmPxGtz8"
+        },
+        {
+          "title": "Wikimedia Commons – Harry Styles Together, Together Amsterdam",
+          "url": "https://commons.wikimedia.org/wiki/File:Harry_Styles_Together%2C_Together_Amsterdam.jpg"
+        }
+      ]
+    },
+    {
+      "id": "2026-12-25-harry-2",
+      "section": "harry",
+      "type": "Lesetext",
+      "lang": "de",
+      "title": "Ein Rüeblikuchen für Stevie: Harrys schönste Freundschaft",
+      "teaser": "Er kam mit einem selbst beschrifteten Kuchen, sie nannte ihn später den Sohn, den sie nie hatte. Die Geschichte von Harry Styles und Stevie Nicks.",
+      "readingMinutes": 4,
+      "blocks": [
+        {
+          "type": "image",
+          "src": "https://upload.wikimedia.org/wikipedia/commons/thumb/2/2e/Guests_at_the_2026_Met_Gala_079.jpg/1280px-Guests_at_the_2026_Met_Gala_079.jpg",
+          "alt": "Stevie Nicks an der Met Gala 2026",
+          "caption": "Stevie Nicks an der Met Gala im Mai 2026",
+          "credit": "Foto: SWinxy, CC BY 4.0"
+        },
+        {
+          "type": "p",
+          "text": "London, **2015**. Fleetwood Mac haben gerade gespielt, und Harry steht mit seiner Schwester Gemma im Backstage-Bereich. Er hat einen **Rüeblikuchen** dabei, denn Stevie Nicks hat Geburtstag."
+        },
+        {
+          "type": "quote",
+          "text": "Piped her name onto it. She loved it. Glad she liked carrot cake.",
+          "by": "Harry zu Rolling Stone"
+        },
+        {
+          "type": "p",
+          "text": "Ob Glück oder gute Recherche: Laut einem Medienbericht gehört Rüeblikuchen seit den Siebzigern zu ihren Favoriten. So beginnt eine der herzlichsten Freundschaften der Popmusik."
+        },
+        {
+          "type": "h",
+          "text": "2017: der Abend im Troubadour"
+        },
+        {
+          "type": "p",
+          "text": "Harry stellt in einem kleinen Club in Los Angeles sein erstes Soloalbum vor. Plötzlich bittet er Stevie auf die Bühne. Er sagt, das werde wohl einer der besten Abende seines Lebens. Man sieht ihm an, dass er es ernst meint."
+        },
+        {
+          "type": "h",
+          "text": "2019: die grosse Rede"
+        },
+        {
+          "type": "p",
+          "text": "Am **29. März 2019** wird Stevie als erste Frau zum zweiten Mal in die Rock and Roll Hall of Fame aufgenommen: zuerst mit Fleetwood Mac, nun allein. Die Laudatio hält Harry."
+        },
+        {
+          "type": "quote",
+          "text": "She is forever current. She is forever Stevie.",
+          "by": "Harry in seiner Rede"
+        },
+        {
+          "type": "youtube",
+          "id": "LaDC9d8LIt4",
+          "caption": "Harrys ganze Rede (8 Minuten)"
+        },
+        {
+          "type": "p",
+          "text": "Danach singen sie zusammen «Stop Draggin' My Heart Around», ein Duett, das Stevie einst mit Tom Petty aufgenommen hatte."
+        },
+        {
+          "type": "youtube",
+          "id": "dY8EgGMafbw",
+          "caption": "Das Duett an der Hall-of-Fame-Feier (5 Minuten)"
+        },
+        {
+          "type": "p",
+          "text": "Hinter der Bühne passiert ihr dann ein legendärer Versprecher: Sie lobt Harrys Weg weg von… *NSYNC. Falsche Boyband! Sie korrigiert sich sofort, und das Internet lacht bis heute."
+        },
+        {
+          "type": "h",
+          "text": "2024: ein Lied für Christine"
+        },
+        {
+          "type": "p",
+          "text": "Am **12. Juli 2024** spielt Stevie im Londoner Hyde Park. Es wäre der Geburtstag ihrer verstorbenen Bandkollegin **Christine McVie** gewesen. Harry kommt auf die Bühne, und sie singen «Landslide». Es sei immer schwer, jemanden um dieses Lied zu bitten, sagt Stevie, denn es handle nun von einer Freundin, die viel zu plötzlich gegangen ist."
+        },
+        {
+          "type": "callout",
+          "text": "**Kleines Detail:** Im Video zu «Falling» trägt Harry einen Ring, den Stevie ihm geschenkt hat. Sie sagte ihm, der Stein sei ein rosa Diamant. Ist er nicht, wie sie später fröhlich zugab."
+        },
+        {
+          "type": "p",
+          "text": "Zwischen den beiden liegen mehr als 45 Jahre. Vielleicht sitzt heute auch an deinem Tisch jemand aus einer anderen Generation, mit den besseren Geschichten. Fragen lohnt sich, mit oder ohne Kuchen."
+        }
+      ],
+      "sources": [
+        {
+          "title": "Capital FM – Harry Styles & Stevie Nicks: friendship timeline",
+          "url": "https://www.capitalfm.com/artists/harry-styles/stevie-nicks-friendship-timeline-fleetwood-mac/"
+        },
+        {
+          "title": "Cheatsheet – Harry Styles gave Stevie Nicks a thoughtful gift",
+          "url": "https://www.cheatsheet.com/entertainment/harry-styles-gave-stevie-nicks-thoughtful-gift-first-met.html/"
+        },
+        {
+          "title": "Rolling Stone – Read Harry Styles’ Heartwarming Rock Hall Tribute to Stevie Nicks",
+          "url": "https://www.rollingstone.com/music/music-news/harry-styles-stevie-nicks-rock-and-roll-hall-of-fame-2019-813901/"
+        },
+        {
+          "title": "Bustle – Harry Styles & Stevie Nicks’ friendship",
+          "url": "https://www.bustle.com/p/harry-styles-stevie-nicks-friendship-goes-way-beyond-that-rock-hall-performance-mixup-16998858"
+        },
+        {
+          "title": "Louder – Harry Styles joins Stevie Nicks onstage in London",
+          "url": "https://www.loudersound.com/news/harry-styles-stevie-nicks-onstage-in-london"
+        },
+        {
+          "title": "Wikimedia Commons – Guests at the 2026 Met Gala 079",
+          "url": "https://commons.wikimedia.org/wiki/File:Guests_at_the_2026_Met_Gala_079.jpg"
+        }
+      ]
+    },
+    {
+      "id": "2026-12-25-horizont-1",
+      "section": "horizont",
+      "type": "Surf",
+      "lang": "en",
+      "title": "Yesterday in Florida: several hundred Santas went surfing",
+      "teaser": "Some families go to church, some go to the cinema. In Cocoa Beach, they put on a red suit and paddle out.",
+      "readingMinutes": 4,
+      "blocks": [
+        {
+          "type": "image",
+          "src": "https://upload.wikimedia.org/wikipedia/commons/thumb/f/ff/Surfer_running_for_the_waves_%28Unsplash%29.jpg/1280px-Surfer_running_for_the_waves_%28Unsplash%29.jpg",
+          "alt": "A surfer running into the sea at Cocoa Beach",
+          "caption": "Cocoa Beach on an ordinary day, without a single Santa",
+          "credit": "Foto: Annie Spratt / Unsplash, CC0"
+        },
+        {
+          "type": "p",
+          "text": "While we were lighting candles yesterday, thousands of people stood on a beach in Florida cheering for Father Christmas. All of him. The **Surfing Santas** of Cocoa Beach had paddled out again, joined by elves and the odd Grinch."
+        },
+        {
+          "type": "youtube",
+          "id": "UmJczbwD70k",
+          "caption": "Christmas Eve 2026 in Cocoa Beach (WESH 2 News, 2 min)"
+        },
+        {
+          "type": "h",
+          "text": "It began with one man and an advert"
+        },
+        {
+          "type": "p",
+          "text": "In **2009**, George Trosset saw a car commercial featuring surfers in Santa hats. He found a costume, talked his children into joining him and went surfing on Christmas Eve. A newspaper photographer happened to be there. The picture appeared, and the following year others turned up."
+        },
+        {
+          "type": "p",
+          "text": "By 2013 the crowd had outgrown the stretch of sand near the family's house, and the whole affair moved downtown. Seventeen years on, organisers were expecting some **300 to 350 surfers**, with a local broadcaster putting the crowd at around 10,000."
+        },
+        {
+          "type": "youtube",
+          "id": "DyT5AqrQ0hM",
+          "caption": "The Santas hit the coast (NBC News, short)",
+          "short": true
+        },
+        {
+          "type": "h",
+          "text": "It very nearly didn't happen"
+        },
+        {
+          "type": "p",
+          "text": "Only three days ago the city called a **special meeting**, because the forecast looked worrying. Santa in a rip current is nobody's idea of a tradition. After weighing the risks, Cocoa Beach gave the green light."
+        },
+        {
+          "type": "h",
+          "text": "One giant leap for Santa"
+        },
+        {
+          "type": "p",
+          "text": "New this year was the **Race to the Moon**: surfers dressed as astronauts paddled to a marker offshore and back. It makes sense if you know the neighbourhood. The Kennedy Space Center is just up the coast."
+        },
+        {
+          "type": "facts",
+          "items": [
+            {
+              "label": "Where",
+              "value": "Cocoa Beach, Florida"
+            },
+            {
+              "label": "When",
+              "value": "Every 24 December since 2009"
+            },
+            {
+              "label": "Raised over the years",
+              "value": "about $560,000"
+            },
+            {
+              "label": "For",
+              "value": "Florida Surf Museum, local sports teams, Grind for Life"
+            }
+          ]
+        },
+        {
+          "type": "p",
+          "text": "Behind the silliness sits something serious. **Grind for Life** offers financial help to people with cancer and their families."
+        },
+        {
+          "type": "callout",
+          "text": "**Surf note:** Cocoa Beach is Kelly Slater's home town. The gentle, sandy-bottomed waves there have taught generations to surf, and evidently a good number of elves."
+        },
+        {
+          "type": "p",
+          "text": "Lake Lucerne has no swell to offer today, sadly. But a brisk walk by the water in a Santa hat would be entirely in the spirit of things."
+        }
+      ],
+      "sources": [
+        {
+          "title": "Spectrum News 13 – Surfing Santas brings thousands to Cocoa Beach",
+          "url": "https://mynews13.com/fl/orlando/news/2026/12/24/surfing-santas-brings-thousands-to-cocoa-beach-for-christmas-eve-tradition"
+        },
+        {
+          "title": "Space Coast Daily – Surfing Santas Gets Green Light",
+          "url": "https://spacecoastdaily.com/2026/12/surfing-santas-gets-green-light-from-city-of-cocoa-beach-annual-christmas-eve-event-to-proceed-as-scheduled/"
+        },
+        {
+          "title": "Wikipedia – Surfing Santas",
+          "url": "https://en.wikipedia.org/wiki/Surfing_Santas"
+        },
+        {
+          "title": "WESH 2 News – Florida Christmas Eve tradition",
+          "url": "https://www.youtube.com/watch?v=UmJczbwD70k"
+        },
+        {
+          "title": "Wikimedia Commons – Surfer running for the waves (Unsplash)",
+          "url": "https://commons.wikimedia.org/wiki/File:Surfer_running_for_the_waves_%28Unsplash%29.jpg"
+        }
+      ]
+    },
+    {
+      "id": "2026-12-25-horizont-2",
+      "section": "horizont",
+      "type": "Pädagogik",
+      "lang": "de",
+      "title": "Wenn die Belohnung den Spass klaut",
+      "teaser": "Kinder, die gerne malen, bekommen dafür eine Urkunde. Zwei Wochen später malen sie nur noch halb so viel. Was ist da passiert?",
+      "readingMinutes": 4,
+      "blocks": [
+        {
+          "type": "image",
+          "src": "https://upload.wikimedia.org/wikipedia/commons/thumb/4/4b/Crayola_crayons.jpg/1280px-Crayola_crayons.jpg",
+          "alt": "Viele bunte Wachsmalstifte",
+          "caption": "Eigentlich brauchen Kinder keinen Grund, um loszumalen",
+          "credit": "Foto: Conrad 7, CC0"
+        },
+        {
+          "type": "p",
+          "text": "Heute liegen vielerorts neue Farbstifte unter dem Baum. Die meisten Kinder brauchen keine Aufforderung, um loszulegen. Genau diese Freude haben Forschende der Universität Stanford 1973 untersucht, mit einem Ergebnis, das bis heute in vielen Lehrbüchern steht."
+        },
+        {
+          "type": "h",
+          "text": "Das Experiment"
+        },
+        {
+          "type": "p",
+          "text": "Mark Lepper, David Greene und Richard Nisbett wählten in einem Kindergarten Kinder aus, die **von sich aus gerne** mit Filzstiften malten. 51 Kinder kamen in drei Gruppen:"
+        },
+        {
+          "type": "list",
+          "items": [
+            "**Angekündigt:** Wer malt, bekommt eine «Good Player»-Urkunde.",
+            "**Überraschung:** Die Urkunde kommt unerwartet am Schluss.",
+            "**Nichts:** Einfach malen."
+          ],
+          "ordered": false
+        },
+        {
+          "type": "p",
+          "text": "Rund zwei Wochen später lagen die Stifte wieder da, ohne jede Belohnung. Wie viel ihrer freien Zeit verbrachten die Kinder damit?"
+        },
+        {
+          "type": "facts",
+          "items": [
+            {
+              "label": "Angekündigte Belohnung",
+              "value": "8,6 %"
+            },
+            {
+              "label": "Keine Belohnung",
+              "value": "16,7 %"
+            },
+            {
+              "label": "Überraschung",
+              "value": "18,1 %"
+            }
+          ]
+        },
+        {
+          "type": "p",
+          "text": "Die Kinder mit der versprochenen Urkunde malten nur noch **etwa halb so viel**. Auch ihre Bilder während des Experiments wurden im Schnitt etwas schwächer bewertet. Aus «Ich male, weil es Spass macht» war offenbar «Ich male für die Urkunde» geworden. Fachleute nennen das **Korrumpierungseffekt**."
+        },
+        {
+          "type": "youtube",
+          "id": "gvfu5T9_igk",
+          "caption": "Der Korrumpierungseffekt im Unterricht (9 Minuten)"
+        },
+        {
+          "type": "h",
+          "text": "Heisst das: nie mehr Sternchen?"
+        },
+        {
+          "type": "p",
+          "text": "Nein, und hier wird es interessant. Über diese Frage wird seit Jahrzehnten gestritten. Eine grosse Auswertung von Deci, Koestner und Ryan (1999) stützt den Effekt. Cameron, Banko und Pierce kamen 2001 zu einem milderen Schluss: Problematisch seien vor allem Belohnungen, die **materiell, angekündigt und nur lose an die Leistung geknüpft** sind, und zwar bei Tätigkeiten, die ohnehin Freude machen. Bei langweiligen Aufgaben könnten Belohnungen sogar helfen."
+        },
+        {
+          "type": "callout",
+          "text": "**Ehrlich eingeordnet:** 51 Kinder in einem einzigen Kindergarten sind wenig. Stark ist der Befund, weil er seither oft geprüft wurde, nicht weil diese eine Studie alles beweist."
+        },
+        {
+          "type": "h",
+          "text": "Für deinen Unterricht"
+        },
+        {
+          "type": "list",
+          "items": [
+            "**Zuerst fragen:** Machen es die Kinder schon gern? Dann braucht es keinen Köder.",
+            "**Überraschen statt versprechen:** Ein unerwartetes Lob oder ein gemeinsames Spiel am Schluss schadet kaum.",
+            "**Können zeigen:** «Du hast den Schatten richtig hinbekommen» sagt mehr als ein Kleber.",
+            "**Wahl lassen:** Schon kleine Entscheidungen, etwa Farbe oder Reihenfolge, stärken die Motivation."
+          ],
+          "ordered": false
+        },
+        {
+          "type": "p",
+          "text": "Zum Weiterschauen passt der Klassiker von Dan Pink, der die gleiche Frage für die Arbeitswelt stellt:"
+        },
+        {
+          "type": "youtube",
+          "id": "u6XAPnuFjJc",
+          "caption": "RSA Animate: Was uns wirklich motiviert (11 Minuten, Englisch)"
+        },
+        {
+          "type": "p",
+          "text": "Und Geschenke? Keine Sorge. Ein Geschenk ohne Bedingung ist keine Belohnung. Genau das macht es so schön."
+        }
+      ],
+      "sources": [
+        {
+          "title": "Lepper, Greene & Nisbett (1973) – Undermining children’s intrinsic interest with extrinsic reward",
+          "url": "https://scispace.com/pdf/undermining-children-s-intrinsic-interest-with-extrinsic-3qn44yqiou.pdf"
+        },
+        {
+          "title": "Bing Nursery School, Stanford – Mark Lepper on motivation",
+          "url": "https://bingschool.stanford.edu/news/mark-lepper-intrinsic-motivation-extrinsic-motivation-and-process-learning"
+        },
+        {
+          "title": "Cameron, Banko & Pierce (2001) – Pervasive negative effects of rewards: The myth continues",
+          "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC2731358"
+        },
+        {
+          "title": "Deci, Koestner & Ryan (1999) – Meta-Analyse",
+          "url": "https://depts.washington.edu/techdocs/papers/deciExtrinsicRewardsAndIntrinsicMotivation99.pdf"
+        },
+        {
+          "title": "Wikimedia Commons – Crayola crayons",
+          "url": "https://commons.wikimedia.org/wiki/File:Crayola_crayons.jpg"
+        }
+      ]
+    },
+    {
+      "id": "2026-12-25-horizont-3",
+      "section": "horizont",
+      "type": "Bern · Ausflug",
+      "lang": "de",
+      "title": "Bern bis Neujahr: Fondue im Park, Altjahresmarkt und Silvester auf dem Gurten",
+      "teaser": "Was in Bern zwischen morgen und dem 1. Januar läuft, mit Zeiten, Preisen und einer kleinen Warnung für alle mit Raketen im Rucksack.",
+      "readingMinutes": 3,
+      "blocks": [
+        {
+          "type": "image",
+          "src": "https://upload.wikimedia.org/wikipedia/commons/thumb/3/3e/Ausblick_vom_Gurtenturm_%28K%C3%B6niz%29_auf_den_Park_im_Gr%C3%BCnen.jpg/1280px-Ausblick_vom_Gurtenturm_%28K%C3%B6niz%29_auf_den_Park_im_Gr%C3%BCnen.jpg",
+          "alt": "Aussicht vom Gurtenturm auf den Park und die Alpen",
+          "caption": "Aussicht vom Gurtenturm Richtung Alpen",
+          "credit": "Foto: August Geyler, CC BY-SA 4.0"
+        },
+        {
+          "type": "p",
+          "text": "Heute ist es in Bern ruhig: Der Sternenmarkt macht Pause, die Läden sind zu. Ab morgen kommt wieder Leben in die Stadt. Hier ist ein kleiner Fahrplan bis Neujahr."
+        },
+        {
+          "type": "h",
+          "text": "26. und 27. Dezember: Sternenmarkt"
+        },
+        {
+          "type": "p",
+          "text": "Auf der **Kleinen Schanze**, wenige Schritte vom Bahnhof, stehen die Holzhäuschen noch zwei Tage. Es gibt Foodtrucks und ein Fondue-Chalet mit rund 200 Plätzen. Der Eintritt ist frei, bezahlt wird nur mit Karte oder Twint."
+        },
+        {
+          "type": "facts",
+          "items": [
+            {
+              "label": "Samstag, 26.12.",
+              "value": "11 bis 22 Uhr"
+            },
+            {
+              "label": "Sonntag, 27.12.",
+              "value": "11 bis 20 Uhr"
+            }
+          ]
+        },
+        {
+          "type": "h",
+          "text": "28. bis 31. Dezember: Altjahresmarkt"
+        },
+        {
+          "type": "p",
+          "text": "Auf dem **Waisenhausplatz** wechselt der Weihnachtsmarkt den Namen und macht weiter: täglich von **10 bis 17 Uhr**. Vom 4. bis 9. Januar folgt am gleichen Ort der Neujahresmarkt."
+        },
+        {
+          "type": "youtube",
+          "id": "dQrIRxksSMY",
+          "caption": "Winter in Bern (1 Minute)"
+        },
+        {
+          "type": "h",
+          "text": "31. Dezember: hoch hinaus"
+        },
+        {
+          "type": "p",
+          "text": "Auf dem **Gurten**, dem Berner Hausberg, gibt es ab 17.30 Uhr Glühwein bei der Bergstation und ab 18 Uhr verschiedene Znacht-Angebote. Ab 22 Uhr wird in der Schüür getanzt. Die letzte Bahn fährt um **3.45 Uhr** hinunter. Einige Angebote sind bereits ausgebucht, also zuerst auf der Website nachschauen."
+        },
+        {
+          "type": "p",
+          "text": "Für Familien gibt es im «Huusbüffe» einen eigenen Silvester mit Kinderdisco und Spielzimmer. Er kostet 103 Franken für Erwachsene und je nach Alter 25 oder 42 Franken für Kinder."
+        },
+        {
+          "type": "callout",
+          "text": "**Achtung, Feuerwerk:** In der Berner Altstadt ist privates Feuerwerk **das ganze Jahr verboten**, auch an Silvester. Ein offizielles Feuerwerk der Stadt war bis Anfang November nicht angekündigt."
+        },
+        {
+          "type": "h",
+          "text": "Drinnen: die Ausstellung «Stress»"
+        },
+        {
+          "type": "image",
+          "src": "https://upload.wikimedia.org/wikipedia/commons/thumb/2/24/Bern_Generationenhaus_und_Baldachin_von_oben.jpg/1280px-Bern_Generationenhaus_und_Baldachin_von_oben.jpg",
+          "alt": "Das Berner Generationenhaus von oben",
+          "caption": "Das Generationenhaus direkt beim Bahnhof Bern",
+          "credit": "Foto: Hadi, CC0"
+        },
+        {
+          "type": "p",
+          "text": "Nach den Festtagen klingt der Titel fast wie ein Witz. Im **Berner Generationenhaus** am Bahnhofplatz geht es darum, wie Stress in Familie, Schule und Beruf entsteht und was Gemeinschaft dagegen ausrichtet. Für angehende Lehrpersonen besonders spannend."
+        },
+        {
+          "type": "facts",
+          "items": [
+            {
+              "label": "Geöffnet",
+              "value": "Di bis Fr 10–18 Uhr, Sa und So 10–17 Uhr"
+            },
+            {
+              "label": "Eintritt",
+              "value": "15 Franken, unter 16 gratis"
+            },
+            {
+              "label": "Dauer",
+              "value": "bis 6. Februar 2028"
+            }
+          ]
+        },
+        {
+          "type": "p",
+          "text": "Rund um die Feiertage gelten teilweise andere Zeiten. Ein kurzer Blick auf begh.ch vor der Abfahrt erspart dir den Stress vor der Ausstellung."
+        }
+      ],
+      "sources": [
+        {
+          "title": "Stadt Bern – Weihnachtsmarkt, Altjahresmarkt, Neujahresmarkt",
+          "url": "https://www.bern.ch/themen/freizeit-und-sport/markte/weihnachtsmarkt/"
+        },
+        {
+          "title": "bernonline.ch – Weihnachtsmärkte Bern 2026",
+          "url": "https://bernonline.ch/weihnachtsmaerkte-bern-2026/"
+        },
+        {
+          "title": "Gurten – Silvester auf dem Gurten",
+          "url": "https://www.gurtenpark.ch/en/events/new-years-eve"
+        },
+        {
+          "title": "freizeit.ch – Kindersilvester auf dem Gurten",
+          "url": "https://www.freizeit.ch/kalender/kindersilvester-auf-dem-gurten/"
+        },
+        {
+          "title": "Bärn Kit – New Year’s Eve Bern 2026",
+          "url": "https://www.uebrig.ch/blog/en/tipps/silvester-bern/"
+        },
+        {
+          "title": "Burgergemeinde Bern – Ausstellung «Stress»",
+          "url": "https://www.bgbern.ch/veranstaltungen/detail/stress-eine-ausstellung-die-mut-macht"
+        },
+        {
+          "title": "Wikimedia Commons – Ausblick vom Gurtenturm (Köniz) auf den Park im Grünen",
+          "url": "https://commons.wikimedia.org/wiki/File:Ausblick_vom_Gurtenturm_%28K%C3%B6niz%29_auf_den_Park_im_Gr%C3%BCnen.jpg"
+        },
+        {
+          "title": "Wikimedia Commons – Bern Generationenhaus und Baldachin von oben",
+          "url": "https://commons.wikimedia.org/wiki/File:Bern_Generationenhaus_und_Baldachin_von_oben.jpg"
+        }
+      ]
+    },
+    {
+      "id": "2026-12-25-horizont-4",
+      "section": "horizont",
+      "type": "Curiosité",
+      "lang": "fr",
+      "title": "Un cadeau de Noël dans l'espace : le télescope Webb a cinq ans",
+      "teaser": "Le 25 décembre 2021, une fusée part de Guyane. À bord : un télescope géant, plié comme un origami. Il regarde le début de l'Univers.",
+      "readingMinutes": 3,
+      "blocks": [
+        {
+          "type": "gallery",
+          "caption": "Trois images du télescope James Webb, publiées en juillet 2022",
+          "images": [
+            {
+              "src": "https://upload.wikimedia.org/wikipedia/commons/thumb/4/44/NASA%E2%80%99s_Webb_Reveals_Cosmic_Cliffs%2C_Glittering_Landscape_of_Star_Birth.jpg/1280px-NASA%E2%80%99s_Webb_Reveals_Cosmic_Cliffs%2C_Glittering_Landscape_of_Star_Birth.jpg",
+              "alt": "Les falaises cosmiques de la nébuleuse de la Carène",
+              "caption": "Les « falaises cosmiques » : ici naissent des étoiles",
+              "credit": "Foto: NASA, ESA, CSA, STScI, Public Domain"
+            },
+            {
+              "src": "https://upload.wikimedia.org/wikipedia/commons/thumb/b/bf/Webb%27s_First_Deep_Field.jpg/1280px-Webb%27s_First_Deep_Field.jpg",
+              "alt": "Des milliers de galaxies",
+              "caption": "Presque chaque point est une galaxie",
+              "credit": "Foto: NASA, ESA, CSA, STScI, Public Domain"
+            },
+            {
+              "src": "https://upload.wikimedia.org/wikipedia/commons/thumb/7/7d/JWST_SouthernRingNebula.png/1280px-JWST_SouthernRingNebula.png",
+              "alt": "La nébuleuse de l'Anneau austral",
+              "caption": "La nébuleuse de l'Anneau austral",
+              "credit": "Foto: NASA, ESA, CSA, STScI, Public Domain"
+            }
+          ]
+        },
+        {
+          "type": "p",
+          "text": "Il y a exactement **cinq ans**, le jour de Noël, beaucoup de scientifiques n'ont pas regardé leurs cadeaux. Ils ont regardé une fusée. À **13 h 20** (heure suisse), Ariane 5 a quitté la Guyane française avec le télescope **James Webb**."
+        },
+        {
+          "type": "youtube",
+          "id": "9tXlqWldVVk",
+          "caption": "Le départ de la fusée, le 25 décembre 2021 (1 min 30)"
+        },
+        {
+          "type": "h",
+          "text": "Un origami géant"
+        },
+        {
+          "type": "p",
+          "text": "Le télescope était trop grand pour la fusée. Alors, les ingénieurs l'ont **plié**. Dans l'espace, il s'est ouvert lentement, pièce par pièce. Son bouclier contre le soleil est grand comme un terrain de tennis. Son miroir mesure 6,5 mètres et a **18 parties**."
+        },
+        {
+          "type": "p",
+          "text": "Après un mois de voyage, Webb est arrivé à sa place, à environ 1,5 million de kilomètres de la Terre. C'est loin : personne ne peut aller le réparer !"
+        },
+        {
+          "type": "h",
+          "text": "Pourquoi c'est important"
+        },
+        {
+          "type": "p",
+          "text": "La lumière a besoin de temps pour voyager. Quand Webb regarde très loin, il voit donc **le passé**. En 2026, la NASA a confirmé une galaxie appelée MoM-z14. Nous la voyons comme elle était seulement **280 millions d'années** après le Big Bang."
+        },
+        {
+          "type": "list",
+          "items": [
+            "Webb voit des étoiles cachées derrière la poussière.",
+            "Il étudie l'air de planètes très lointaines.",
+            "En 2022, il a trouvé du CO₂ autour d'une planète géante, WASP-39 b. Attention : ce n'est pas un signe de vie."
+          ],
+          "ordered": false
+        },
+        {
+          "type": "youtube",
+          "id": "CuwuafNJ-A4",
+          "caption": "Cinq ans de Webb, racontés par la NASA (en anglais, 2 min 30)"
+        },
+        {
+          "type": "h",
+          "text": "Et maintenant ?"
+        },
+        {
+          "type": "p",
+          "text": "Bonne nouvelle : le départ était si précis que le télescope a économisé du carburant. Il peut peut-être travailler pendant **vingt ans** au total."
+        },
+        {
+          "type": "callout",
+          "text": "**Mot du jour :** *plier* = falten. *Une étoile* = ein Stern. *La poussière* = der Staub."
+        },
+        {
+          "type": "p",
+          "text": "Ce soir, si le ciel est clair, regarde les étoiles une minute. Leur lumière est partie il y a très longtemps, juste pour arriver chez toi. C'est un joli cadeau, non ?"
+        }
+      ],
+      "sources": [
+        {
+          "title": "NASA Science – Webb: 5 Years Since Launch",
+          "url": "https://science.nasa.gov/asset/webb/webb-5-years-since-launch/"
+        },
+        {
+          "title": "Wikipedia – Launch and commissioning of the James Webb Space Telescope",
+          "url": "https://en.wikipedia.org/wiki/Launch_and_commissioning_of_the_James_Webb_Space_Telescope"
+        },
+        {
+          "title": "Reporteri – James Webb at Five: Three Ways It Changed Astronomy",
+          "url": "https://reporteri.net/science-tech/james-webb-five-years-discoveries/"
+        },
+        {
+          "title": "Wikimedia Commons – NASA’s Webb Reveals Cosmic Cliffs, Glittering Landscape of Star Birth",
+          "url": "https://commons.wikimedia.org/wiki/File:NASA%E2%80%99s_Webb_Reveals_Cosmic_Cliffs%2C_Glittering_Landscape_of_Star_Birth.jpg"
+        },
+        {
+          "title": "Wikimedia Commons – Webb's First Deep Field",
+          "url": "https://commons.wikimedia.org/wiki/File:Webb%27s_First_Deep_Field.jpg"
+        },
+        {
+          "title": "Wikimedia Commons – JWST SouthernRingNebula",
+          "url": "https://commons.wikimedia.org/wiki/File:JWST_SouthernRingNebula.png"
+        }
+      ]
+    }
+  ]
+}

@@ -1938,6 +1938,199 @@
       ],
       "tip": "Mach zuerst einen Probeknödel. Zerfällt er, hilft ein weiterer Löffel Mehl. Übrige Knödel schmecken am nächsten Tag in Scheiben gebraten fast noch besser. Für streng vegetarische Gäste einen Käse mit mikrobiellem Lab wählen.",
       "why": "Altes Brot wird gerettet, und Spinat und Randen bringen viel Gemüse und Farbe auf den Festtagsteller."
+    },
+    {
+      "id": "pastinaken-flammkuchen-apfel-thymian",
+      "title": "Pastinaken-Flammkuchen mit Apfel, roten Zwiebeln und Thymian",
+      "diet": "vegi",
+      "time": "40 Min.",
+      "difficulty": "einfach",
+      "servings": 2,
+      "season": "Winter",
+      "featured": "2026-12-25",
+      "intro": "Hauchdünn, knusprig und in vierzig Minuten fertig: süssliche Pastinake, säuerlicher Apfel und ein Klecks Sauerrahm. Genau richtig, wenn nach den Festtagen niemand mehr lange kochen mag.",
+      "ingredients": [
+        {
+          "qty": 200,
+          "unit": "g",
+          "item": "Mehl"
+        },
+        {
+          "qty": 100,
+          "unit": "ml",
+          "item": "lauwarmes Wasser"
+        },
+        {
+          "qty": 2,
+          "unit": "EL",
+          "item": "Rapsöl"
+        },
+        {
+          "qty": 0.5,
+          "unit": "TL",
+          "item": "Salz"
+        },
+        {
+          "qty": 150,
+          "unit": "g",
+          "item": "Sauerrahm"
+        },
+        {
+          "qty": 1,
+          "unit": "TL",
+          "item": "grobkörniger Senf"
+        },
+        {
+          "qty": 200,
+          "unit": "g",
+          "item": "Pastinaken"
+        },
+        {
+          "qty": 1,
+          "unit": "",
+          "item": "kleiner säuerlicher Apfel, z. B. Boskoop"
+        },
+        {
+          "qty": 1,
+          "unit": "",
+          "item": "rote Zwiebel"
+        },
+        {
+          "qty": 60,
+          "unit": "g",
+          "item": "Bergkäse, gerieben"
+        },
+        {
+          "qty": 4,
+          "unit": "Zweige",
+          "item": "Thymian"
+        },
+        {
+          "qty": 2,
+          "unit": "EL",
+          "item": "Baumnüsse, gehackt"
+        },
+        {
+          "qty": 1,
+          "unit": "TL",
+          "item": "flüssiger Honig"
+        },
+        {
+          "qty": 2,
+          "unit": "Handvoll",
+          "item": "Nüsslisalat"
+        },
+        {
+          "qty": null,
+          "unit": "",
+          "item": "Pfeffer"
+        }
+      ],
+      "steps": [
+        "Mehl, Wasser, Öl und Salz zu einem glatten Teig kneten. Zugedeckt 15 Minuten ruhen lassen.",
+        "Ofen mit einem Blech darin auf 240 Grad Ober- und Unterhitze vorheizen.",
+        "Pastinaken schälen und mit dem Sparschäler in feine Streifen hobeln. Apfel in dünne Scheiben, Zwiebel in feine Ringe schneiden.",
+        "Sauerrahm mit Senf und Pfeffer verrühren.",
+        "Teig halbieren und auf zwei Backpapieren sehr dünn auswallen. Mit Sauerrahm bestreichen und mit Pastinake, Apfel, Zwiebel, Käse und Thymian belegen.",
+        "Die Flammkuchen nacheinander mit dem Backpapier auf das heisse Blech ziehen und je 10 bis 12 Minuten backen, bis der Rand braun und knusprig ist. Baumnüsse in den letzten 3 Minuten darüberstreuen.",
+        "Mit wenig Honig beträufeln, Nüsslisalat darauf verteilen und sofort essen."
+      ],
+      "tip": "Je dünner die Pastinakenstreifen, desto besser: Dicke Scheiben werden in der kurzen Zeit nicht weich. Für streng vegetarische Gäste einen Käse mit mikrobiellem Lab wählen.",
+      "why": "Pastinaken und Apfel bringen Nahrungsfasern und eine natürliche Süsse, die Baumnüsse wertvolle Fette."
+    },
+    {
+      "id": "weisse-bohnen-eintopf-federkohl-zitrone",
+      "title": "Weisse-Bohnen-Eintopf mit Federkohl, Zitrone und Knoblauchbrot",
+      "diet": "vegan",
+      "time": "35 Min.",
+      "difficulty": "einfach",
+      "servings": 2,
+      "season": "Winter",
+      "featured": "2026-12-25",
+      "intro": "Cremig ganz ohne Rahm: Ein Teil der Bohnen wird zerdrückt und macht die Suppe sämig. Dazu viel Grün, ein Spritzer Zitrone und knuspriges Brot zum Tunken.",
+      "ingredients": [
+        {
+          "qty": 480,
+          "unit": "g",
+          "item": "weisse Bohnen aus der Dose, abgetropft"
+        },
+        {
+          "qty": 150,
+          "unit": "g",
+          "item": "Federkohl"
+        },
+        {
+          "qty": 1,
+          "unit": "",
+          "item": "Zwiebel"
+        },
+        {
+          "qty": 1,
+          "unit": "",
+          "item": "Rüebli"
+        },
+        {
+          "qty": 1,
+          "unit": "Stange",
+          "item": "Stangensellerie"
+        },
+        {
+          "qty": 3,
+          "unit": "",
+          "item": "Knoblauchzehen"
+        },
+        {
+          "qty": 3,
+          "unit": "EL",
+          "item": "Olivenöl"
+        },
+        {
+          "qty": 1,
+          "unit": "EL",
+          "item": "Tomatenpüree"
+        },
+        {
+          "qty": 1,
+          "unit": "TL",
+          "item": "getrockneter Rosmarin"
+        },
+        {
+          "qty": 1,
+          "unit": "Prise",
+          "item": "Chiliflocken"
+        },
+        {
+          "qty": 600,
+          "unit": "ml",
+          "item": "Gemüsebouillon"
+        },
+        {
+          "qty": 0.5,
+          "unit": "",
+          "item": "Bio-Zitrone, Schale und Saft"
+        },
+        {
+          "qty": 4,
+          "unit": "Scheiben",
+          "item": "Ruchbrot"
+        },
+        {
+          "qty": null,
+          "unit": "",
+          "item": "Salz, Pfeffer"
+        }
+      ],
+      "steps": [
+        "Zwiebel, Rüebli und Stangensellerie klein würfeln. Zwei Knoblauchzehen fein hacken. Federkohl von den harten Rippen zupfen und in Streifen schneiden.",
+        "2 EL Olivenöl in einem Topf erhitzen. Zwiebel, Rüebli und Sellerie 6 bis 8 Minuten sanft dünsten.",
+        "Gehackten Knoblauch, Tomatenpüree, Rosmarin und Chiliflocken zugeben und 1 Minute mitrösten.",
+        "Etwa ein Drittel der Bohnen mit einer Gabel zerdrücken. Alle Bohnen und die Bouillon in den Topf geben und 10 Minuten köcheln lassen.",
+        "Federkohl unterrühren und 5 bis 7 Minuten weich garen.",
+        "Inzwischen das Brot toasten, noch heiss mit der dritten Knoblauchzehe einreiben und mit dem restlichen Olivenöl beträufeln.",
+        "Eintopf mit Zitronenschale, Zitronensaft, Salz und Pfeffer abschmecken und mit dem Knoblauchbrot servieren."
+      ],
+      "tip": "Am nächsten Tag schmeckt der Eintopf noch besser. Er dickt über Nacht ein, also beim Aufwärmen einen Schluck Wasser zugeben.",
+      "why": "Bohnen liefern pflanzliches Eiweiss und viele Nahrungsfasern, Federkohl und Zitrone bringen Vitamin C."
     }
   ]
 }
