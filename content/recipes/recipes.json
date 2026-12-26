@@ -2131,6 +2131,173 @@
       ],
       "tip": "Am nächsten Tag schmeckt der Eintopf noch besser. Er dickt über Nacht ein, also beim Aufwärmen einen Schluck Wasser zugeben.",
       "why": "Bohnen liefern pflanzliches Eiweiss und viele Nahrungsfasern, Federkohl und Zitrone bringen Vitamin C."
+    },
+    {
+      "id": "poulet-nudelsuppe-ingwer-lauch",
+      "title": "Poulet-Nudelsuppe mit Ingwer, Rüebli und Lauch",
+      "diet": "fleisch",
+      "time": "40 Min.",
+      "difficulty": "einfach",
+      "servings": 2,
+      "season": "Winter",
+      "featured": "2026-12-26",
+      "intro": "Nach den Festtagen tut eine Schüssel heisse Suppe einfach gut. Der Ingwer wärmt, die Nudeln machen satt, und das Poulet bleibt schön saftig.",
+      "ingredients": [
+        {
+          "qty": 250,
+          "unit": "g",
+          "item": "Pouletbrust"
+        },
+        {
+          "qty": 1,
+          "unit": "l",
+          "item": "Hühnerbouillon"
+        },
+        {
+          "qty": 1,
+          "unit": "Stück",
+          "item": "Ingwer, ca. 3 cm"
+        },
+        {
+          "qty": 2,
+          "unit": "",
+          "item": "Knoblauchzehen"
+        },
+        {
+          "qty": 2,
+          "unit": "",
+          "item": "Rüebli"
+        },
+        {
+          "qty": 1,
+          "unit": "",
+          "item": "kleiner Lauch"
+        },
+        {
+          "qty": 120,
+          "unit": "g",
+          "item": "Eiernudeln oder Mie-Nudeln"
+        },
+        {
+          "qty": 1,
+          "unit": "EL",
+          "item": "Rapsöl"
+        },
+        {
+          "qty": 1.5,
+          "unit": "EL",
+          "item": "Sojasauce"
+        },
+        {
+          "qty": 0.5,
+          "unit": "",
+          "item": "Limette, Saft"
+        },
+        {
+          "qty": 1,
+          "unit": "TL",
+          "item": "geröstetes Sesamöl"
+        },
+        {
+          "qty": null,
+          "unit": "",
+          "item": "etwas Koriander oder Petersilie, Chili nach Lust"
+        }
+      ],
+      "steps": [
+        "Ingwer schälen und in feine Streifen schneiden, Knoblauch in Scheiben. Rüebli in dünne Stifte, Lauch gut waschen und in feine Ringe schneiden.",
+        "Rapsöl in einem Topf erhitzen. Ingwer und Knoblauch 1 bis 2 Minuten andünsten, bis es duftet. Bouillon dazugiessen und aufkochen.",
+        "Hitze reduzieren, die Pouletbrust hineinlegen und zugedeckt 12 bis 15 Minuten knapp unter dem Siedepunkt ziehen lassen, bis sie innen nicht mehr rosa ist.",
+        "Poulet herausnehmen, kurz ruhen lassen und mit zwei Gabeln zerzupfen.",
+        "Rüebli und Nudeln in die Bouillon geben und nach Packungsangabe garen. Den Lauch für die letzten 3 Minuten zugeben.",
+        "Poulet zurück in die Suppe geben. Mit Sojasauce, Limettensaft und Sesamöl abschmecken und mit Kräutern und Chili servieren."
+      ],
+      "tip": "Hast du noch gekochtes Poulet vom Fest? Dann einfach zupfen, Schritt 3 und 4 weglassen und das Fleisch am Schluss in der Suppe gut heiss werden lassen.",
+      "why": "Viel Flüssigkeit, Gemüse und Eiweiss in einer Schüssel, dazu die wohlige Wärme vom Ingwer."
+    },
+    {
+      "id": "topinambur-suppe-rosmarin-croutons",
+      "title": "Samtige Topinambur-Suppe mit Rosmarin-Croûtons und Haselnüssen",
+      "diet": "vegan",
+      "time": "40 Min.",
+      "difficulty": "einfach",
+      "servings": 2,
+      "season": "Winter",
+      "featured": "2026-12-26",
+      "intro": "Topinambur schmeckt nussig, leicht süss und ein bisschen nach Artischocke. Mit knusprigen Croûtons und gerösteten Haselnüssen wird daraus eine kleine Festtagssuppe ohne Aufwand.",
+      "ingredients": [
+        {
+          "qty": 400,
+          "unit": "g",
+          "item": "Topinambur"
+        },
+        {
+          "qty": 150,
+          "unit": "g",
+          "item": "mehlig kochende Kartoffeln"
+        },
+        {
+          "qty": 1,
+          "unit": "",
+          "item": "Zwiebel"
+        },
+        {
+          "qty": 1,
+          "unit": "",
+          "item": "Knoblauchzehe"
+        },
+        {
+          "qty": 3,
+          "unit": "EL",
+          "item": "Olivenöl"
+        },
+        {
+          "qty": 600,
+          "unit": "ml",
+          "item": "Gemüsebouillon"
+        },
+        {
+          "qty": 100,
+          "unit": "ml",
+          "item": "Haferrahm"
+        },
+        {
+          "qty": 2,
+          "unit": "Scheiben",
+          "item": "Ruchbrot vom Vortag"
+        },
+        {
+          "qty": 1,
+          "unit": "Zweig",
+          "item": "Rosmarin"
+        },
+        {
+          "qty": 30,
+          "unit": "g",
+          "item": "Haselnüsse"
+        },
+        {
+          "qty": 1,
+          "unit": "TL",
+          "item": "Zitronensaft"
+        },
+        {
+          "qty": null,
+          "unit": "",
+          "item": "Salz, Pfeffer, Muskatnuss"
+        }
+      ],
+      "steps": [
+        "Topinambur gut bürsten oder dünn schälen und in Stücke schneiden. Kartoffeln schälen und würfeln. Zwiebel und Knoblauch hacken.",
+        "1 EL Olivenöl in einem Topf erhitzen, Zwiebel und Knoblauch 4 Minuten sanft dünsten. Topinambur und Kartoffeln zugeben und 2 Minuten mitdünsten.",
+        "Bouillon dazugiessen und zugedeckt etwa 20 Minuten köcheln, bis alles weich ist.",
+        "Inzwischen die Haselnüsse grob hacken und in einer Pfanne ohne Fett rösten, bis sie duften. Herausnehmen.",
+        "Brot würfeln. Restliches Olivenöl in derselben Pfanne erhitzen und die Würfel mit den Rosmarinnadeln 4 bis 5 Minuten goldbraun braten. Leicht salzen.",
+        "Haferrahm zur Suppe geben und alles sehr fein pürieren. Mit Zitronensaft, Salz, Pfeffer und Muskatnuss abschmecken.",
+        "In Schalen anrichten und mit Croûtons und Haselnüssen bestreuen."
+      ],
+      "tip": "Geschälte Topinambur werden schnell braun. Leg sie bis zum Kochen in Wasser mit einem Spritzer Zitronensaft. Wer die Knolle nicht gewohnt ist, startet am besten mit einer kleinen Portion, sie kann etwas blähen.",
+      "why": "Topinambur ist reich an Nahrungsfasern, die Haselnüsse liefern wertvolle Fette und Biss."
     }
   ]
 }
