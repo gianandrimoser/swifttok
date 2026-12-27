@@ -2298,6 +2298,177 @@
       ],
       "tip": "Geschälte Topinambur werden schnell braun. Leg sie bis zum Kochen in Wasser mit einem Spritzer Zitronensaft. Wer die Knolle nicht gewohnt ist, startet am besten mit einer kleinen Portion, sie kann etwas blähen.",
       "why": "Topinambur ist reich an Nahrungsfasern, die Haselnüsse liefern wertvolle Fette und Biss."
+    },
+    {
+      "id": "lachsforelle-fenchel-orange",
+      "title": "Lachsforelle aus dem Ofen mit Fenchel, Orange und Kartoffeln",
+      "diet": "fleisch",
+      "time": "50 Min.",
+      "difficulty": "einfach",
+      "servings": 2,
+      "season": "Winter",
+      "featured": "2026-12-27",
+      "intro": "Nach den üppigen Festtagen etwas Frisches: zarter Fisch, süsslich gerösteter Fenchel und saftige Orangen. Alles kommt auf ein einziges Blech.",
+      "ingredients": [
+        {
+          "qty": 400,
+          "unit": "g",
+          "item": "festkochende Kartoffeln"
+        },
+        {
+          "qty": 1,
+          "unit": "",
+          "item": "grosser Fenchel (ca. 350 g)"
+        },
+        {
+          "qty": 1,
+          "unit": "",
+          "item": "rote Zwiebel"
+        },
+        {
+          "qty": 3,
+          "unit": "EL",
+          "item": "Olivenöl"
+        },
+        {
+          "qty": 2,
+          "unit": "",
+          "item": "Bio-Orangen"
+        },
+        {
+          "qty": 2,
+          "unit": "",
+          "item": "Lachsforellenfilets mit Haut (je ca. 150 g)"
+        },
+        {
+          "qty": 1,
+          "unit": "EL",
+          "item": "Kapern"
+        },
+        {
+          "qty": 1,
+          "unit": "TL",
+          "item": "Dijon-Senf"
+        },
+        {
+          "qty": 1,
+          "unit": "TL",
+          "item": "flüssiger Honig"
+        },
+        {
+          "qty": 0.5,
+          "unit": "Bund",
+          "item": "Dill"
+        },
+        {
+          "qty": null,
+          "unit": "",
+          "item": "Salz, Pfeffer"
+        }
+      ],
+      "steps": [
+        "Ofen auf 200 °C Ober-/Unterhitze vorheizen, ein Blech mit Backpapier belegen. Kartoffeln waschen und in ca. 1 cm dünne Scheiben schneiden. Fenchel in schmale Spalten schneiden, das Grün beiseitelegen. Zwiebel in Schnitze schneiden.",
+        "Gemüse mit 2 EL Olivenöl, Salz und Pfeffer mischen und flach auf dem Blech verteilen. 25 Minuten backen, nach der Hälfte wenden.",
+        "Von einer Orange etwas Schale fein abreiben, dann die Orange auspressen. Die zweite Orange schälen und in Scheiben schneiden.",
+        "Für die Sauce 3 EL Orangensaft, Orangenschale, Senf, Honig, 1 EL Olivenöl und die Kapern verrühren. Mit wenig Salz und Pfeffer abschmecken.",
+        "Fischfilets trocken tupfen und salzen. Mit der Hautseite nach unten auf das Gemüse legen, die Orangenscheiben dazwischen verteilen. 10 bis 12 Minuten weiterbacken, bis sich der Fisch leicht zerteilen lässt.",
+        "Dill und Fenchelgrün hacken. Fisch und Gemüse mit der Sauce beträufeln, mit den Kräutern bestreuen und sofort servieren."
+      ],
+      "tip": "Frag nach Lachsforelle aus Schweizer Zucht. Saibling oder Lachs passen genauso gut.",
+      "why": "Fetter Fisch liefert Omega-3-Fettsäuren, Fenchel und Orange bringen Vitamin C und viel Frische."
+    },
+    {
+      "id": "wurzel-roesti-spiegelei-nuesslisalat",
+      "title": "Rüebli-Sellerie-Rösti mit Spiegelei, Kräuterquark und Nüsslisalat",
+      "diet": "vegi",
+      "time": "45 Min.",
+      "difficulty": "einfach",
+      "servings": 2,
+      "season": "Winter",
+      "featured": "2026-12-27",
+      "intro": "Aussen knusprig, innen weich und mit Wintergemüse aufgepeppt. Dazu ein flüssiges Eigelb und knackiger Nüsslisalat: Sonntagsessen ohne Aufwand.",
+      "ingredients": [
+        {
+          "qty": 400,
+          "unit": "g",
+          "item": "festkochende Kartoffeln"
+        },
+        {
+          "qty": 1,
+          "unit": "",
+          "item": "grosses Rüebli (ca. 120 g)"
+        },
+        {
+          "qty": 100,
+          "unit": "g",
+          "item": "Knollensellerie"
+        },
+        {
+          "qty": 2,
+          "unit": "EL",
+          "item": "Bratbutter"
+        },
+        {
+          "qty": 150,
+          "unit": "g",
+          "item": "Halbfettquark"
+        },
+        {
+          "qty": 3,
+          "unit": "EL",
+          "item": "gehackte Kräuter, z. B. Schnittlauch und Peterli"
+        },
+        {
+          "qty": 1,
+          "unit": "TL",
+          "item": "Zitronensaft"
+        },
+        {
+          "qty": 80,
+          "unit": "g",
+          "item": "Nüsslisalat"
+        },
+        {
+          "qty": 1,
+          "unit": "EL",
+          "item": "Apfelessig"
+        },
+        {
+          "qty": 2,
+          "unit": "EL",
+          "item": "Baumnussöl oder Rapsöl"
+        },
+        {
+          "qty": 0.5,
+          "unit": "TL",
+          "item": "Senf"
+        },
+        {
+          "qty": 2,
+          "unit": "EL",
+          "item": "Baumnüsse"
+        },
+        {
+          "qty": 2,
+          "unit": "",
+          "item": "Eier"
+        },
+        {
+          "qty": null,
+          "unit": "",
+          "item": "Salz, Pfeffer, Muskatnuss"
+        }
+      ],
+      "steps": [
+        "Kartoffeln, Rüebli und Sellerie schälen und an der Röstiraffel reiben. Mit 1/2 TL Salz mischen, 5 Minuten stehen lassen und in einem sauberen Küchentuch gut ausdrücken. Mit Pfeffer und Muskatnuss würzen.",
+        "1 EL Bratbutter in einer beschichteten Bratpfanne (ca. 24 cm) erhitzen. Die Masse hineingeben, 2 Minuten unter Rühren anbraten, dann zu einem flachen Kuchen formen.",
+        "Bei mittlerer Hitze ca. 12 Minuten braten, bis die Unterseite goldbraun ist. Mit Hilfe eines Tellers wenden, wenig Bratbutter dazugeben und die zweite Seite nochmals 10 bis 12 Minuten braten.",
+        "Quark mit Kräutern, Zitronensaft, Salz und Pfeffer verrühren.",
+        "Essig, Öl, Senf, Salz und Pfeffer zu einer Sauce rühren. Nüsslisalat waschen und gut trocknen. Baumnüsse grob hacken.",
+        "Eier in der restlichen Bratbutter zu Spiegeleiern braten. Rösti halbieren, je ein Ei daraufgeben und mit Kräuterquark servieren. Salat mit Sauce und Nüssen mischen und dazu reichen."
+      ],
+      "tip": "Gut ausdrücken ist das ganze Geheimnis: Je trockener die Masse, desto knuspriger die Rösti.",
+      "why": "Wurzelgemüse liefert Nahrungsfasern, Ei und Quark geben Eiweiss, das lange satt macht."
     }
   ]
 }
