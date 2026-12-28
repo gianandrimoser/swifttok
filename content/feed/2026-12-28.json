@@ -1,0 +1,1945 @@
+{
+  "date": "2026-12-28",
+  "posts": [
+    {
+      "id": "2026-12-28-taylor-1",
+      "section": "taylor",
+      "type": "News",
+      "lang": "de",
+      "title": "«Taylor’s Version» 2027? Was wir wissen und was nur ein Gerücht ist",
+      "teaser": "Ein Branchenblatt behauptet, Anfang Jahr komme eine weitere Neuaufnahme. Zwei Alben stehen noch aus. Zeit, Fakten und Hoffnung sauber zu trennen.",
+      "readingMinutes": 4,
+      "blocks": [
+        {
+          "type": "image",
+          "src": "https://upload.wikimedia.org/wikipedia/commons/thumb/2/2a/Taylor-Swift-London.jpg/1280px-Taylor-Swift-London.jpg",
+          "alt": "Taylor Swift mit Tänzerinnen und Tänzern unter einer riesigen Schlange auf der Reputation Stadium Tour",
+          "caption": "Unter Schlange Karyn: die «Reputation Stadium Tour» in London, 22. Juni 2018",
+          "credit": "Foto: SaffaGuy, CC BY-SA 4.0"
+        },
+        {
+          "type": "p",
+          "text": "Vier Alben hat Taylor zwischen 2021 und 2023 neu aufgenommen. Zwei fehlen: ihr **Debüt** von 2006 und **«reputation»** von 2017. Seit Mitte Dezember macht nun ein Bericht die Runde, dass sich das bald ändern könnte."
+        },
+        {
+          "type": "h",
+          "text": "Das Gerücht"
+        },
+        {
+          "type": "p",
+          "text": "Das Musikbranchenblatt **HITS Daily Double** schreibt unter Berufung auf ungenannte Insider, Taylor bringe **Anfang 2027** ein neu aufgenommenes Album heraus und plane für 2028 eine Tour. Welches Album es sein soll, steht dort nicht. Bestätigt ist davon **nichts**, weder von Taylor noch von ihrem Label."
+        },
+        {
+          "type": "h",
+          "text": "Was sie selbst gesagt hat"
+        },
+        {
+          "type": "p",
+          "text": "Verlässlicher ist Taylors eigener Brief vom **30. Mai 2025**. Damals gab sie bekannt, dass sie die Rechte an ihren ersten sechs Alben zurückgekauft hat. Über das Debüt schrieb sie, es sei bereits fertig:"
+        },
+        {
+          "type": "quote",
+          "text": "I’ve already completely re-recorded my entire debut album, and I really love how it sounds now.",
+          "by": "Taylor Swift in ihrem Brief, Mai 2025"
+        },
+        {
+          "type": "p",
+          "text": "Bei «reputation» klang es ganz anders. Sie habe **nicht einmal ein Viertel** davon neu aufgenommen. Aber für die unveröffentlichten Lieder aus jener Zeit, die Vault Tracks, werde es einen Moment geben, falls die Fans Lust darauf hätten."
+        },
+        {
+          "type": "youtube",
+          "id": "0mgv-NqX2K4",
+          "caption": "Taylor erzählt, wie sie ihre Musik zurückbekam (New Heights, 9 Minuten)"
+        },
+        {
+          "type": "h",
+          "text": "Unsere vorsichtige Rechnung"
+        },
+        {
+          "type": "list",
+          "items": [
+            "**Für das Debüt spricht:** Es ist laut Taylor fertig aufgenommen. Und es wurde im Oktober 20 Jahre alt.",
+            "**Für «reputation» spricht:** Die Fans wünschen es sich seit Jahren, und die Vault Tracks sind versprochen, aber ohne Datum.",
+            "**Dagegen spricht:** Seit ihr die Originale gehören, muss sie gar nichts mehr neu aufnehmen. Wenn sie es tut, dann aus Freude."
+          ],
+          "ordered": false
+        },
+        {
+          "type": "facts",
+          "items": [
+            {
+              "label": "Fearless (TV)",
+              "value": "April 2021"
+            },
+            {
+              "label": "Red (TV)",
+              "value": "November 2021"
+            },
+            {
+              "label": "Speak Now (TV)",
+              "value": "Juli 2023"
+            },
+            {
+              "label": "1989 (TV)",
+              "value": "Oktober 2023"
+            },
+            {
+              "label": "Debüt",
+              "value": "aufgenommen, nicht veröffentlicht"
+            },
+            {
+              "label": "reputation",
+              "value": "unvollständig"
+            }
+          ]
+        },
+        {
+          "type": "youtube",
+          "id": "wx2oSZ_JTew",
+          "caption": "Der Rückkauf und «reputation», kurz erklärt (Entertainment Tonight, 3 Minuten)"
+        },
+        {
+          "type": "callout",
+          "text": "**Und die Tour?** Auf eine Nachfolge der Eras Tour angesprochen, sagte Taylor Anfang Dezember, sie habe dazu noch keine Ideen. Also: Freundschaftsbändeli bereitlegen, aber noch keine Ferien eintragen."
+        }
+      ],
+      "sources": [
+        {
+          "title": "Mandatory – Taylor Swift’s Next Taylor’s Version Album",
+          "url": "https://www.mandatory.com/news/1916725-taylor-swift-taylors-version-album-2027-rumors"
+        },
+        {
+          "title": "The Blast – Taylor Swift reportedly has two major music plans (12. Dez. 2026)",
+          "url": "https://theblast.com/899621/taylor-swift-reported-album-tour-plans/"
+        },
+        {
+          "title": "ABS-CBN – Future of «Reputation» and debut re-recordings (31. Mai 2025)",
+          "url": "https://www.abs-cbn.com/entertainment/showbiz/music/2025/5/31/taylor-swift-discusses-future-of-reputation-and-debut-album-re-recordings-after-reclaiming-masters-1121"
+        },
+        {
+          "title": "Billboard via Yahoo – Taylor Swift talks to Julia Roberts",
+          "url": "https://www.yahoo.com/entertainment/celebrity/interviews/articles/taylor-swift-talks-julia-roberts-172302586.html"
+        },
+        {
+          "title": "New Heights – Taylor Swift’s emotional journey to reclaiming her masters",
+          "url": "https://www.youtube.com/watch?v=0mgv-NqX2K4"
+        },
+        {
+          "title": "Entertainment Tonight – Taylor Swift buys back her masters",
+          "url": "https://www.youtube.com/watch?v=wx2oSZ_JTew"
+        },
+        {
+          "title": "Wikimedia Commons – Taylor-Swift-London",
+          "url": "https://commons.wikimedia.org/wiki/File:Taylor-Swift-London.jpg"
+        }
+      ]
+    },
+    {
+      "id": "2026-12-28-taylor-2",
+      "section": "taylor",
+      "type": "Interview",
+      "lang": "en",
+      "title": "At home in Tribeca: when Julia Roberts asked the questions",
+      "teaser": "Her first cover story in three years was conducted not by a journalist but by a film star. The result is part masterclass, part gossip over the garden fence.",
+      "readingMinutes": 4,
+      "blocks": [
+        {
+          "type": "image",
+          "src": "https://upload.wikimedia.org/wikipedia/commons/a/ad/Julia_Roberts_2025_%28cropped%29.jpg",
+          "alt": "Julia Roberts at the Venice Film Festival",
+          "caption": "The interviewer: Julia Roberts at the Venice Film Festival, August 2025",
+          "credit": "Photo: Colleen Sturtevant, CC BY-SA 4.0"
+        },
+        {
+          "type": "p",
+          "text": "We have already covered the prize Taylor collected in Beverly Hills on 2 December. The conversation that accompanied it deserves a post of its own. In early November, **Julia Roberts** came to Taylor’s townhouse in Tribeca on behalf of *The Hollywood Reporter*, and the two of them simply talked. It was Taylor’s first cover story since *Time* named her Person of the Year in 2023."
+        },
+        {
+          "type": "p",
+          "text": "They are not strangers. They met in 2015, when Roberts made a surprise appearance on stage during the *1989* tour, in the unlikely company of Joan Baez."
+        },
+        {
+          "type": "h",
+          "text": "Rewriting Disney"
+        },
+        {
+          "type": "p",
+          "text": "Long before the guitar arrived at twelve, there was a small girl who found Disney songs perfectly pleasant but insufficiently about her. So she altered the words, and then the tunes, until they were. One could argue that the job description has not changed since."
+        },
+        {
+          "type": "h",
+          "text": "On being misjudged"
+        },
+        {
+          "type": "p",
+          "text": "Taylor singled out ***Speak Now***, which she wrote entirely alone and which, she recalled, was not exactly showered with praise at the time. Records that fail to connect at first, she has learnt, may later be counted among the best. It is a consoling thought for anyone whose finest work has yet to be noticed."
+        },
+        {
+          "type": "h",
+          "text": "The old-fashioned way"
+        },
+        {
+          "type": "p",
+          "text": "After a bruising stretch in her mid-twenties, she took social media off her phone. News of herself now reaches her as it would have reached a Victorian: somebody tells her. Living by the comments, she warned, can persuade you that you are “the world’s greatest victim”."
+        },
+        {
+          "type": "quote",
+          "text": "I can love the moment I’m in without anxiety.",
+          "by": "Taylor Swift to Julia Roberts"
+        },
+        {
+          "type": "youtube",
+          "id": "L_UGr7KaZzk",
+          "caption": "Behind the cover: the Hollywood Reporter team on how the interview came about (33 min)"
+        },
+        {
+          "type": "h",
+          "text": "Two mentors and an escape artist"
+        },
+        {
+          "type": "list",
+          "items": [
+            "**Paul McCartney**, because he never loses sight of what an audience actually came to hear.",
+            "**Stevie Nicks**, whom she called a “healer of all female artists”. Nicks reportedly does not text: she writes letters by hand, and an assistant photographs them and sends the picture.",
+            "**Bruce Springsteen**, who once told her that a great artist must be an escape artist, forever building new boxes in order to climb out of them."
+          ],
+          "ordered": false
+        },
+        {
+          "type": "facts",
+          "items": [
+            {
+              "label": "Favourite album",
+              "value": "folklore"
+            },
+            {
+              "label": "Proudest of",
+              "value": "“All Too Well” (10 Minute Version)"
+            },
+            {
+              "label": "Creative director",
+              "value": "none; she does it herself"
+            },
+            {
+              "label": "In a drawer",
+              "value": "film scripts, waiting for time"
+            },
+            {
+              "label": "Next tour",
+              "value": "“I have no ideas about that”"
+            }
+          ]
+        },
+        {
+          "type": "callout",
+          "text": "**Worth stealing:** she no longer worries that each album might be her last. She has not run out of ambition, merely out of dread. Those are very different things."
+        }
+      ],
+      "sources": [
+        {
+          "title": "Deseret News – 5 things we learned from the Hollywood Reporter cover story (3 Dec 2026)",
+          "url": "https://www.deseret.com/entertainment/2026/12/03/5-things-we-learned-about-taylor-swift-from-the-hollywood-reporter-cover-story/"
+        },
+        {
+          "title": "Billboard via Yahoo – Taylor Swift talks to Julia Roberts (2 Dec 2026)",
+          "url": "https://www.yahoo.com/entertainment/celebrity/interviews/articles/taylor-swift-talks-julia-roberts-172302586.html"
+        },
+        {
+          "title": "The Hollywood Reporter – Behind the Cover",
+          "url": "https://www.youtube.com/watch?v=L_UGr7KaZzk"
+        },
+        {
+          "title": "Wikimedia Commons – Julia Roberts 2025 (cropped)",
+          "url": "https://commons.wikimedia.org/wiki/File:Julia_Roberts_2025_(cropped).jpg"
+        }
+      ]
+    },
+    {
+      "id": "2026-12-28-taylor-3",
+      "section": "taylor",
+      "type": "Lyrics-Analyse",
+      "lang": "de",
+      "title": "«Babylon»: Das Paradies war die ganze Zeit zu Hause",
+      "teaser": "Kein Glitzer, keine Pointe, nur eine leise Ballade und ein Mann, der zu spät merkt, was er hatte. Der stillste Song auf «The Encore» unter der Lupe.",
+      "readingMinutes": 4,
+      "blocks": [
+        {
+          "type": "youtube",
+          "id": "tZnNLoPKriU",
+          "caption": "«Babylon», das offizielle Lyric-Video (4 Minuten)"
+        },
+        {
+          "type": "p",
+          "text": "Als im September vier neue Lieder zu *The Life of a Showgirl* erschienen, redeten alle über «Patient Zero». Ganz am Schluss aber, als Nummer 16, steht eine akustische Ballade, die sich anfühlt wie eine **Kurzgeschichte**. *Billboard* setzte sie auf Platz eins der vier Neuen."
+        },
+        {
+          "type": "h",
+          "text": "Die Geschichte"
+        },
+        {
+          "type": "p",
+          "text": "Taylor singt nicht «ich», sondern **«du»**. Dieses Du stammt aus einer kleinen Stadt, fühlt sich dort nicht genug und zieht los, dem grossen Leben entgegen. Es kommt Geld, es kommen teure Uhren, es kommt eine Frau, die ihn wirklich sieht. Er hält sich alle Türen offen. Am Ende schaut er von aussen auf das Leben, das er hätte haben können."
+        },
+        {
+          "type": "h",
+          "text": "Warum ausgerechnet Babylon?"
+        },
+        {
+          "type": "p",
+          "text": "Die antike Stadt steht für zwei Dinge zugleich: für märchenhaften **Reichtum** und für den tiefen **Fall**. Das Raffinierte ist, dass der Titel die Seiten wechselt. Zuerst denkt man, Babylon sei die glitzernde Welt da draussen. Dann versteht man: Das Wunder war das Zuhause, das er verlassen hat."
+        },
+        {
+          "type": "image",
+          "src": "https://upload.wikimedia.org/wikipedia/commons/a/a7/Hanging_Gardens_of_Babylon_%2830309171040%29.jpg",
+          "alt": "Ruinen im Gebiet des antiken Babylon im heutigen Irak",
+          "caption": "Hier könnten die Hängenden Gärten gestanden haben: Ruinen von Babylon im heutigen Irak",
+          "credit": "Foto: David Stanley, CC BY 2.0"
+        },
+        {
+          "type": "h",
+          "text": "Drei Dinge zum Mithören"
+        },
+        {
+          "type": "list",
+          "items": [
+            "**Das Glücksspiel:** Erfolg wird wie eine Runde am Casinotisch erzählt. Man gewinnt und gewinnt, bis man merkt, was der Einsatz war.",
+            "**Die Melodie:** Es geht um ein Lied, das ihn früher nervte und das er am Schluss liebt. Im letzten Refrain verändert sich nur wenig, und genau das trifft.",
+            "**Die kleinen Dinge:** Lichterketten, Alltag, Familie. Taylor zählt keine grossen Gesten auf, sondern das, was man erst vermisst, wenn es fehlt."
+          ],
+          "ordered": false
+        },
+        {
+          "type": "youtube",
+          "id": "f-qYUNCSaEk",
+          "caption": "Eine Fan-Analyse in Kurzform (Short, what i will say)",
+          "short": true
+        },
+        {
+          "type": "h",
+          "text": "Ein Faden zu «evermore»?"
+        },
+        {
+          "type": "p",
+          "text": "Fans haben sofort eine Verbindung gefunden: In **«cowboy like me»** vergleicht Taylor einen geliebten Menschen schon mit den Hängenden Gärten von Babylon. Und die Sehnsucht nach dem Heimatort erinnert an **«’tis the damn season»**. Bestätigt hat sie beides nicht. Passend zu den Tagen, in denen viele von uns wieder im alten Kinderzimmer schlafen, ist es allemal."
+        },
+        {
+          "type": "facts",
+          "items": [
+            {
+              "label": "Album",
+              "value": "The Life of a Showgirl: The Encore"
+            },
+            {
+              "label": "Erschienen",
+              "value": "25. September 2026"
+            },
+            {
+              "label": "Geschrieben von",
+              "value": "Taylor Swift, Max Martin, Shellback"
+            },
+            {
+              "label": "Aufgenommen in",
+              "value": "Stockholm"
+            },
+            {
+              "label": "Höchste Platzierung",
+              "value": "Platz 4 der Billboard Hot 100"
+            }
+          ]
+        },
+        {
+          "type": "callout",
+          "text": "**Ehrlich dazugesagt:** Nicht alle waren begeistert. *Pitchfork* fand die Geschichte zu allgemein. Vielleicht ist gerade das ihre Stärke: Fast jede und jeder kennt so ein Du."
+        }
+      ],
+      "sources": [
+        {
+          "title": "My Swifties – Babylon: meaning, story and references",
+          "url": "https://www.myswifties.com/songs/showgirl/babylon/"
+        },
+        {
+          "title": "Swiftly Sung Stories – «Babylon» Literary Analysis",
+          "url": "https://swiftlysungstories.com/taylor-swift-babylon-lyrics-meaning/"
+        },
+        {
+          "title": "Stay Free Radio – Babylon Meaning and Review",
+          "url": "https://www.stayfreeradioip.com/post/taylor-swift-babylon-meaning-and-review"
+        },
+        {
+          "title": "Wikipedia – The Life of a Showgirl",
+          "url": "https://en.wikipedia.org/wiki/The_Life_of_a_Showgirl"
+        },
+        {
+          "title": "Taylor Swift – Babylon (Official Lyric Video)",
+          "url": "https://www.youtube.com/watch?v=tZnNLoPKriU"
+        },
+        {
+          "title": "what i will say – Babylon",
+          "url": "https://www.youtube.com/watch?v=f-qYUNCSaEk"
+        },
+        {
+          "title": "Wikimedia Commons – Hanging Gardens of Babylon (30309171040)",
+          "url": "https://commons.wikimedia.org/wiki/File:Hanging_Gardens_of_Babylon_(30309171040).jpg"
+        }
+      ]
+    },
+    {
+      "id": "2026-12-28-taylor-4",
+      "section": "taylor",
+      "type": "Klassiker",
+      "lang": "fr",
+      "title": "« Shake It Off » : trois jours, des ballerines et un grand secret",
+      "teaser": "En juin 2014, Taylor tourne un clip où elle danse mal exprès. Personne ne doit le savoir. Voici comment l’équipe a gardé le secret.",
+      "readingMinutes": 3,
+      "blocks": [
+        {
+          "type": "youtube",
+          "id": "nfWlot6h_JM",
+          "caption": "« Shake It Off », le clip officiel (4 minutes)"
+        },
+        {
+          "type": "p",
+          "text": "Tu connais ce clip par cœur, c’est sûr. Taylor est entourée de danseurs extraordinaires : ballerines, breakdancers, cheerleaders, gymnastes. Et elle ? Elle essaie de suivre. **Elle n’y arrive pas, et c’est drôle.**"
+        },
+        {
+          "type": "h",
+          "text": "L’idée"
+        },
+        {
+          "type": "p",
+          "text": "Le message de la chanson est simple : les gens vont toujours parler. Toi, tu peux continuer à danser. Taylor voulait une musique qui fait bouger même les personnes qui ne dansent jamais."
+        },
+        {
+          "type": "p",
+          "text": "Elle a écrit les paroles seule et la mélodie avec Max Martin et Shellback. Écoute le début : ce bruit de pieds et de mains, ce sont les deux producteurs qui **tapent des pieds sur un sol en bois**."
+        },
+        {
+          "type": "h",
+          "text": "Un tournage très secret"
+        },
+        {
+          "type": "p",
+          "text": "Le réalisateur s’appelle Mark Romanek. Le clip a été tourné en **trois jours**, à Los Angeles. Pour éviter les fuites, il y avait des règles strictes :"
+        },
+        {
+          "type": "list",
+          "items": [
+            "Tout le monde signe un contrat de silence.",
+            "Les téléphones restent à la porte.",
+            "Dehors, des haut-parleurs jouent du **heavy metal** très fort. Comme ça, personne n’entend la vraie chanson !"
+          ],
+          "ordered": false
+        },
+        {
+          "type": "youtube",
+          "id": "kY-_D-IptZE",
+          "caption": "Les coulisses avec les ballerines (4 minutes)"
+        },
+        {
+          "type": "h",
+          "text": "Les personnes à la fin du clip"
+        },
+        {
+          "type": "p",
+          "text": "Regarde bien la dernière scène. Ces gens qui dansent ne sont pas des professionnels : ce sont **de vrais fans**. Taylor les a choisis sur les réseaux sociaux. Ils sont venus sans savoir pourquoi, et ils ont promis de ne rien dire."
+        },
+        {
+          "type": "youtube",
+          "id": "s8h0tZy0HqA",
+          "caption": "Les coulisses avec les fans (4 minutes)"
+        },
+        {
+          "type": "image",
+          "src": "https://upload.wikimedia.org/wikipedia/commons/thumb/5/55/Taylor_Swift_AAMI_Park_20151212_01.jpg/1280px-Taylor_Swift_AAMI_Park_20151212_01.jpg",
+          "alt": "Taylor Swift sur scène pendant le 1989 World Tour à Melbourne",
+          "caption": "Le dernier soir du « 1989 World Tour », Melbourne, 12 décembre 2015",
+          "credit": "Photo : AussieLegend, CC BY-SA 4.0"
+        },
+        {
+          "type": "h",
+          "text": "Le résultat"
+        },
+        {
+          "type": "p",
+          "text": "Le 18 août 2014, Taylor présente la chanson, le clip et l’album *1989* le même jour. La chanson entre **directement à la première place** aux États-Unis. Aujourd’hui, le clip a plus de trois milliards de vues."
+        },
+        {
+          "type": "callout",
+          "text": "**Mot du jour : une fuite.** C’est l’eau qui sort d’un tuyau cassé. Mais c’est aussi une information secrète qui sort trop tôt. *Grâce au heavy metal, il n’y a pas eu de fuite.*"
+        }
+      ],
+      "sources": [
+        {
+          "title": "Wikipedia – Shake It Off",
+          "url": "https://en.wikipedia.org/wiki/Shake_It_Off"
+        },
+        {
+          "title": "CinemaBlend – 10 behind-the-scenes facts",
+          "url": "https://cinemablend.com/news/2566381/taylor-swift-shake-it-off--behind-the-scenes-facts-about-music-video-1989-album"
+        },
+        {
+          "title": "Taylor Swift – Shake It Off",
+          "url": "https://www.youtube.com/watch?v=nfWlot6h_JM"
+        },
+        {
+          "title": "Taylor Swift – Outtakes #2, The Ballerinas",
+          "url": "https://www.youtube.com/watch?v=kY-_D-IptZE"
+        },
+        {
+          "title": "Taylor Swift – Outtakes #7, The Fans",
+          "url": "https://www.youtube.com/watch?v=s8h0tZy0HqA"
+        },
+        {
+          "title": "Wikimedia Commons – Taylor Swift AAMI Park 20151212 01",
+          "url": "https://commons.wikimedia.org/wiki/File:Taylor_Swift_AAMI_Park_20151212_01.jpg"
+        }
+      ]
+    },
+    {
+      "id": "2026-12-28-onedirection-1",
+      "section": "onedirection",
+      "type": "In Erinnerung an Liam",
+      "lang": "de",
+      "title": "«Boy band central, baby»: Liam auf der anderen Seite des Tisches",
+      "teaser": "In seiner letzten Fernsehrolle war Liam kein Kandidat mehr, sondern Mentor. Er war witzig, genau und sehr, sehr herzlich.",
+      "readingMinutes": 4,
+      "blocks": [
+        {
+          "type": "youtube",
+          "id": "edWfUP9Cb_Y",
+          "caption": "Liam singt und tanzt «What Makes You Beautiful» mit dem Publikum (Netflix, 2 Minuten)"
+        },
+        {
+          "type": "p",
+          "text": "Es ist ein kurzer Clip, und er macht sofort gute Laune: Liam steht in einem pfirsichrosa Anzug im Studio, «What Makes You Beautiful» läuft, und statt höflich zu winken, tanzt er einfach mit den Fans. Am Schluss sagt er: **«That was so fun.»**"
+        },
+        {
+          "type": "p",
+          "text": "Die Szene stammt aus der Netflix-Serie **«Building the Band»**. Liam hat sie im September 2024 gedreht, gezeigt wurde sie im Juli 2025. Es war seine letzte Arbeit fürs Fernsehen."
+        },
+        {
+          "type": "h",
+          "text": "Worum es ging"
+        },
+        {
+          "type": "p",
+          "text": "Sängerinnen und Sänger finden sich zu Bands zusammen, **ohne einander zu sehen**. Nur die Stimme zählt. Niemand konnte besser verstehen, wie sich das anfühlt, als jemand, der mit 16 Jahren in eine Band mit vier Fremden gesteckt wurde."
+        },
+        {
+          "type": "p",
+          "text": "Neben ihm sassen Kelly Rowland und **Nicole Scherzinger**. Für sie schloss sich ein Kreis: Sie war 2010 bei *The X Factor* dabei, als aus fünf Einzelnen One Direction wurde."
+        },
+        {
+          "type": "image",
+          "src": "https://upload.wikimedia.org/wikipedia/commons/b/b0/Nicole_Scherzinger_2012.jpg",
+          "alt": "Nicole Scherzinger in Hollywood im Jahr 2012",
+          "caption": "Von Anfang an dabei: Nicole Scherzinger, hier 2012",
+          "credit": "Foto: Toglenn (Glenn Francis), CC BY-SA 3.0"
+        },
+        {
+          "type": "h",
+          "text": "Ein Lehrer mit Humor"
+        },
+        {
+          "type": "p",
+          "text": "Die Gruppe **Midnight ’Til Morning** hatte es ihm besonders angetan. Als die vier «Iris» sangen, fehlte ihm der Mut zur grossen Geste. Seine Anweisung ist jetzt schon ein Klassiker:"
+        },
+        {
+          "type": "quote",
+          "text": "We’re looking for air grabs. Boy band central, baby.",
+          "by": "Liam Payne in «Building the Band»"
+        },
+        {
+          "type": "p",
+          "text": "Über die Tanzkünste von One Direction machte er sich dabei gleich selbst lustig. Später besuchte er die Gruppe im Proberaum, erinnerte sie daran, sich auf der Bühne zu verbinden, und gab zu, dass er eine Schwäche für sie habe: «Don’t let me down.»"
+        },
+        {
+          "type": "youtube",
+          "id": "krjyO3_uneo",
+          "caption": "Midnight ’Til Morning singen «Iris» (Netflix, 5 Minuten)"
+        },
+        {
+          "type": "h",
+          "text": "Was bleibt"
+        },
+        {
+          "type": "p",
+          "text": "Moderator AJ McLean von den Backstreet Boys erzählte, sie hätten sich auf Anhieb verstanden, auch wegen Liams trockenem britischem Humor. Er eröffnete die Serie mit einer Widmung an Liam und seine Familie. Liams Schwester Ruth schrieb nach dem Trailer, es breche ihr das Herz, dass er nie habe sehen können, wie grossartig er darin sei. Und dann:"
+        },
+        {
+          "type": "quote",
+          "text": "You’re a star Liam, you always were and always will be.",
+          "by": "Ruth Gibbins, Liams Schwester"
+        },
+        {
+          "type": "callout",
+          "text": "**Danke, Liam.** Dafür, dass du anderen genau das gegeben hast, was du selbst einmal gebraucht hast: jemanden, der an sie glaubt."
+        }
+      ],
+      "sources": [
+        {
+          "title": "Rolling Stone – Watch Liam Payne Dance to One Direction",
+          "url": "https://www.rollingstone.com/music/music-news/liam-payne-one-direction-dances-filming-building-the-band-1235391818"
+        },
+        {
+          "title": "AOL – Liam Payne’s final appearance",
+          "url": "https://www.aol.com/liam-paynes-final-appearance-emotional-193514128.html"
+        },
+        {
+          "title": "People via AOL – «Don’t Let Me Down»",
+          "url": "https://www.aol.com/liam-payne-said-had-soft-180936597.html"
+        },
+        {
+          "title": "AOL – How «Building the Band» honors Liam Payne",
+          "url": "https://www.aol.com/building-band-honors-guest-judge-123000090.html"
+        },
+        {
+          "title": "AOL – Nicole Scherzinger honors Liam Payne",
+          "url": "https://www.aol.com/nicole-scherzinger-honors-building-band-163107572.html"
+        },
+        {
+          "title": "Netflix – Liam Payne sings with fans",
+          "url": "https://www.youtube.com/watch?v=edWfUP9Cb_Y"
+        },
+        {
+          "title": "Netflix – Midnight ’Til Morning, «Iris»",
+          "url": "https://www.youtube.com/watch?v=krjyO3_uneo"
+        },
+        {
+          "title": "Wikimedia Commons – Nicole Scherzinger 2012",
+          "url": "https://commons.wikimedia.org/wiki/File:Nicole_Scherzinger_2012.jpg"
+        }
+      ]
+    },
+    {
+      "id": "2026-12-28-onedirection-2",
+      "section": "onedirection",
+      "type": "Interview",
+      "lang": "en",
+      "title": "Zayn meets a mind reader, and loses the code to his phone",
+      "teaser": "Six digits, one guess, no peeking. A magician interviews the most private member of One Direction, and secrets duly tumble out.",
+      "readingMinutes": 4,
+      "blocks": [
+        {
+          "type": "youtube",
+          "id": "z2XFaniFNzk",
+          "caption": "“Interview With a Magician”: Zayn and Anna DeGuzman (Complex, 10 min)"
+        },
+        {
+          "type": "p",
+          "text": "Zayn has a reputation for giving little away. In April, *Complex* came up with an elegant solution: rather than ask him, they hired somebody who claims to know already. Enter **Anna DeGuzman**, magician and mentalist, with a deck of cards and an unnerving smile."
+        },
+        {
+          "type": "h",
+          "text": "What happens in ten minutes"
+        },
+        {
+          "type": "list",
+          "items": [
+            "A chosen card turns up inside a sheet of laundry detergent, which then dissolves in water.",
+            "His **dream collaborator** appears on a chalkboard before he has said a word.",
+            "His **childhood celebrity crush** is named correctly. We shall leave you the pleasure of finding out who.",
+            "She guesses **all six digits** of his phone code at the first attempt. One hopes he has since changed it."
+          ],
+          "ordered": false
+        },
+        {
+          "type": "p",
+          "text": "Between tricks he explains the title of his fifth album. *Konnakol* is the South Indian art of vocal percussion, in which the voice does the work of the drum."
+        },
+        {
+          "type": "h",
+          "text": "Meanwhile, in print"
+        },
+        {
+          "type": "p",
+          "text": "That same week, *ELLE India* published a longer conversation, and it makes a lovely companion piece. Asked about a decade on his own, he was disarmingly dry:"
+        },
+        {
+          "type": "quote",
+          "text": "Ten years of anything just reminds me how old I am.",
+          "by": "Zayn, ELLE India, April 2026"
+        },
+        {
+          "type": "p",
+          "text": "Then, laughing, he added the more important half: he is still here, and people are still listening."
+        },
+        {
+          "type": "image",
+          "src": "https://upload.wikimedia.org/wikipedia/commons/1/10/Zayn_Wiki_%28cropped%29.jpg",
+          "alt": "Portrait of Zayn Malik from 2015",
+          "caption": "Ten years earlier: Zayn in December 2015, shortly before his first solo album",
+          "credit": "Photo: First Access Entertainment, CC BY-SA 3.0"
+        },
+        {
+          "type": "h",
+          "text": "Three things we did not expect"
+        },
+        {
+          "type": "list",
+          "items": [
+            "For the opening track, “Nusrat”, he booked **fourteen days** in the studio because there was no existing record he could point to and say: like that. He began with a bare click track and no drums at all.",
+            "He is always watching Indian films and would cheerfully have joined the cast of *Main Hoon Na*.",
+            "He has never been to India. He would like to “go back to the motherland and feel the dirt under my feet”."
+          ],
+          "ordered": false
+        },
+        {
+          "type": "youtube",
+          "id": "8LKLgi3L2to",
+          "caption": "Zayn faces a street interview (Short, Are You Okay?)",
+          "short": true
+        },
+        {
+          "type": "h",
+          "text": "The heart on the sleeve"
+        },
+        {
+          "type": "p",
+          "text": "What lingers is how relaxed he sounds. He calls himself “just a creative”, prefers a quiet day with the animals on his farm to a crowded studio, and says he has stopped second-guessing what feels genuine."
+        },
+        {
+          "type": "quote",
+          "text": "I just go with it now and wear my heart on my sleeve.",
+          "by": "Zayn, ELLE India"
+        },
+        {
+          "type": "callout",
+          "text": "**For the diary:** Zayn returns to the stage with five American shows in March 2027."
+        }
+      ],
+      "sources": [
+        {
+          "title": "Complex – Zayn’s Interview With a Magician: the best moments",
+          "url": "https://www.complex.com/pop-culture/a/complexstaff3/zayn-interview-magician-moments"
+        },
+        {
+          "title": "ELLE India – Cover Star Zayn Malik (13 April 2026)",
+          "url": "https://elle.in/cover/elle-cover-star-zayn-malik-we-never-moved-on-11721876"
+        },
+        {
+          "title": "Complex – Interview With a Magician",
+          "url": "https://www.youtube.com/watch?v=z2XFaniFNzk"
+        },
+        {
+          "title": "Are You Okay? – Zayn",
+          "url": "https://www.youtube.com/watch?v=8LKLgi3L2to"
+        },
+        {
+          "title": "Wikimedia Commons – Zayn Wiki (cropped)",
+          "url": "https://commons.wikimedia.org/wiki/File:Zayn_Wiki_(cropped).jpg"
+        }
+      ]
+    },
+    {
+      "id": "2026-12-28-onedirection-3",
+      "section": "onedirection",
+      "type": "Klassiker",
+      "lang": "fr",
+      "title": "« You & I » : cinq garçons, une jetée et des bouillottes",
+      "teaser": "Une longue jetée au-dessus de la mer, un clip plein de magie et beaucoup de froid. Petit voyage à Clevedon, en Angleterre.",
+      "readingMinutes": 3,
+      "blocks": [
+        {
+          "type": "gallery",
+          "caption": "La jetée de Clevedon, dans le Somerset",
+          "images": [
+            {
+              "src": "https://upload.wikimedia.org/wikipedia/commons/thumb/d/dc/Clevedon_Pier_from_beach.jpg/1280px-Clevedon_Pier_from_beach.jpg",
+              "alt": "La jetée de Clevedon vue de la plage",
+              "caption": "La jetée vue de la plage",
+              "credit": "Photo : NotFromUtrecht, CC BY-SA 3.0"
+            },
+            {
+              "src": "https://upload.wikimedia.org/wikipedia/commons/thumb/7/7f/Clevedon_MMB_32_Pier.jpg/1280px-Clevedon_MMB_32_Pier.jpg",
+              "alt": "Des petits bateaux à voile près de la jetée de Clevedon",
+              "caption": "Des voiliers près de la jetée",
+              "credit": "Photo : mattbuck, CC BY-SA 3.0"
+            },
+            {
+              "src": "https://upload.wikimedia.org/wikipedia/commons/3/3a/Approaching_the_end_of_the_pier_-_geograph.org.uk_-_1759097.jpg",
+              "alt": "Le bout de la jetée de Clevedon avec son pavillon",
+              "caption": "Tout au bout, le petit pavillon",
+              "credit": "Photo : Philip Halling, CC BY-SA 2.0"
+            }
+          ]
+        },
+        {
+          "type": "p",
+          "text": "Dans « You & I », il n’y a pas de grande fête et pas de costumes. Il y a seulement une **jetée**, la mer grise et cinq voix. Et pourtant, c’est un des plus beaux clips de One Direction."
+        },
+        {
+          "type": "youtube",
+          "id": "_kqQDCxRCzM",
+          "caption": "« You & I », le clip officiel (4 minutes)"
+        },
+        {
+          "type": "h",
+          "text": "Le petit tour de magie"
+        },
+        {
+          "type": "p",
+          "text": "Un garçon marche et chante. Soudain, il devient un autre garçon, puis encore un autre. On a l’impression de voir **une seule longue image**, sans coupure. Le réalisateur est Ben Winston, un ami du groupe."
+        },
+        {
+          "type": "h",
+          "text": "Le 24 mars 2014"
+        },
+        {
+          "type": "p",
+          "text": "Ce jour-là, il fait très froid au bord de la mer. Entre les scènes, les garçons mettent de gros manteaux et des chapeaux. Ils tiennent des **bouillottes** dans les bras. Pour se réchauffer, ils jouent aussi au foot et ils courent sur la jetée !"
+        },
+        {
+          "type": "youtube",
+          "id": "FpNzAIfKr0k",
+          "caption": "Dans les coulisses, partie 1 (1 minute)"
+        },
+        {
+          "type": "p",
+          "text": "L’équipe de la jetée a dit oui au tournage **sans connaître le nom du groupe**. Elle l’a appris seulement plus tard. Après l’école, une maman a amené ses enfants au bord de la mer, comme surprise. Ils ne pouvaient pas y croire."
+        },
+        {
+          "type": "youtube",
+          "id": "5V4vJHczHpI",
+          "caption": "Dans les coulisses, partie 2 (1 minute 30)"
+        },
+        {
+          "type": "h",
+          "text": "Un banc trop populaire"
+        },
+        {
+          "type": "p",
+          "text": "Après le clip, une petite plaque a été posée sur un banc. Mais des fans ont écrit leurs noms tout autour… Alors, en 2015, il a fallu la **déplacer** près de l’entrée. La responsable de la jetée n’était pas fâchée : il y avait plus de visiteurs qu’avant."
+        },
+        {
+          "type": "p",
+          "text": "Depuis janvier 2025, il y a une autre plaque, **pour Liam**. On peut y lire des mots de la chanson « Walking in the Wind ». C’est un endroit calme pour penser à lui."
+        },
+        {
+          "type": "facts",
+          "items": [
+            {
+              "label": "Chanson",
+              "value": "avril 2014, album Midnight Memories"
+            },
+            {
+              "label": "Lieu",
+              "value": "Clevedon Pier, Somerset"
+            },
+            {
+              "label": "Prix",
+              "value": "Meilleure vidéo aux BRIT Awards 2015"
+            }
+          ]
+        },
+        {
+          "type": "callout",
+          "text": "**Mot du jour : une bouillotte.** C’est un petit sac en caoutchouc avec de l’eau chaude dedans. En Suisse allemande, on dit *Bettfläsche*. Très utile en décembre !"
+        }
+      ],
+      "sources": [
+        {
+          "title": "North Somerset Times – Looking back: One Direction filmed on Clevedon Pier",
+          "url": "https://northsomersettimes.co.uk/news/23724245.looking-back-2014-one-direction-filmed-clevedon-pier"
+        },
+        {
+          "title": "ITV News – One Direction plaque moved because of fans’ graffiti",
+          "url": "https://itv.com/news/westcountry/2015-01-14/one-direction-plaque-moved-due-to-fans-graffiti"
+        },
+        {
+          "title": "Shropshire Star – Liam Payne remembered at UK pier",
+          "url": "https://cdn-www.shropshirestar.mna.arcpublishing.com/news/2025/01/24/one-direction-star-liam-payne-remembered-at-uk-pier-where-he-shot-a-video"
+        },
+        {
+          "title": "Wikipedia – You & I (One Direction song)",
+          "url": "https://en.wikipedia.org/wiki/You_%26_I_(One_Direction_song)"
+        },
+        {
+          "title": "One Direction – You & I",
+          "url": "https://www.youtube.com/watch?v=_kqQDCxRCzM"
+        },
+        {
+          "title": "One Direction – Behind the Scenes 1",
+          "url": "https://www.youtube.com/watch?v=FpNzAIfKr0k"
+        },
+        {
+          "title": "One Direction – Behind the Scenes 2",
+          "url": "https://www.youtube.com/watch?v=5V4vJHczHpI"
+        },
+        {
+          "title": "Wikimedia Commons – Clevedon Pier from beach",
+          "url": "https://commons.wikimedia.org/wiki/File:Clevedon_Pier_from_beach.jpg"
+        },
+        {
+          "title": "Wikimedia Commons – Clevedon MMB 32 Pier",
+          "url": "https://commons.wikimedia.org/wiki/File:Clevedon_MMB_32_Pier.jpg"
+        },
+        {
+          "title": "Wikimedia Commons – Approaching the end of the pier - geograph.org.uk - 1759097",
+          "url": "https://commons.wikimedia.org/wiki/File:Approaching_the_end_of_the_pier_-_geograph.org.uk_-_1759097.jpg"
+        }
+      ]
+    },
+    {
+      "id": "2026-12-28-onedirection-4",
+      "section": "onedirection",
+      "type": "Insider",
+      "lang": "en",
+      "title": "“We’re here in the name of art”: the day Danny DeVito directed One Direction",
+      "teaser": "A desert, a chimpanzee, two sumo wrestlers and a small man with enormous convictions. “Steal My Girl” is the band’s most gloriously unreasonable video.",
+      "readingMinutes": 4,
+      "blocks": [
+        {
+          "type": "youtube",
+          "id": "UpsKGvPjAgw",
+          "caption": "“Steal My Girl”, the official video (5 min)"
+        },
+        {
+          "type": "p",
+          "text": "Most pop videos have a concept. This one has all of them. Five young men turn up in the Californian desert, where a film crew is setting up in the middle of nowhere, and are greeted by **Danny DeVito**, who has a vision and is not about to be talked out of it."
+        },
+        {
+          "type": "quote",
+          "text": "Gentlemen, why are we here? We’re here in the name of art.",
+          "by": "Danny DeVito, in the video"
+        },
+        {
+          "type": "h",
+          "text": "One word each"
+        },
+        {
+          "type": "p",
+          "text": "DeVito’s fictional maestro hands every member of the band a single quality to embody. It is absurd, and also oddly perceptive:"
+        },
+        {
+          "type": "facts",
+          "items": [
+            {
+              "label": "Harry",
+              "value": "love"
+            },
+            {
+              "label": "Niall",
+              "value": "light"
+            },
+            {
+              "label": "Liam",
+              "value": "power"
+            },
+            {
+              "label": "Louis",
+              "value": "danger"
+            },
+            {
+              "label": "Zayn",
+              "value": "mystery"
+            }
+          ]
+        },
+        {
+          "type": "p",
+          "text": "Mystery is flanked by sumo wrestlers. Power conducts a marching band. Love, in a leopard-print coat, is surrounded by masked ballet dancers. Danger is given a chimpanzee, a lion, several flamingos and, for reasons nobody has explained, some sheep."
+        },
+        {
+          "type": "image",
+          "src": "https://upload.wikimedia.org/wikipedia/commons/thumb/8/88/Danny_DeVito_cropped_and_edited_for_brightness.jpg/1280px-Danny_DeVito_cropped_and_edited_for_brightness.jpg",
+          "alt": "Danny DeVito at San Diego Comic-Con in 2013",
+          "caption": "The visionary himself: Danny DeVito in 2013",
+          "credit": "Photo: Gage Skidmore, CC BY-SA 3.0"
+        },
+        {
+          "type": "h",
+          "text": "Who really directed it?"
+        },
+        {
+          "type": "p",
+          "text": "Not DeVito, for all his conviction. The video was made by brothers **Ben and Gabe Turner**. To complicate matters further, BBC Radio 1 dispatched its comedy duo Jack and Dean to the set, where they attempted to direct the man playing the director."
+        },
+        {
+          "type": "youtube",
+          "id": "8rBalJdcr3g",
+          "caption": "Jack & Dean direct Danny DeVito (BBC Radio 1, 2 min)"
+        },
+        {
+          "type": "h",
+          "text": "The curious case of the troll foot"
+        },
+        {
+          "type": "p",
+          "text": "DeVito has long had a habit of photographing his own bare foot in interesting places and posting the result. When the band asked for a group picture, he obliged in kind. Six years later he explained to James Corden how the composition had come about:"
+        },
+        {
+          "type": "quote",
+          "text": "I gave the troll foot the star position.",
+          "by": "Danny DeVito on The Late Late Show, 2020"
+        },
+        {
+          "type": "p",
+          "text": "He also referred to them, with evident fondness, as “the boys”, which sent a sizeable portion of the internet into raptures."
+        },
+        {
+          "type": "youtube",
+          "id": "m2fI68dwiBg",
+          "caption": "Behind the scenes in the desert (3 min)"
+        },
+        {
+          "type": "h",
+          "text": "And beneath all that, a very good song"
+        },
+        {
+          "type": "p",
+          "text": "Louis and Liam both share the writing credit. With its unmistakable piano opening, it was the lead single from *Four*, the last album all five made together. It ends, fittingly, with everybody dancing in artificial rain in a place that hardly ever sees the real thing."
+        },
+        {
+          "type": "youtube",
+          "id": "xvIMy8nZtL4",
+          "caption": "Niall brings it back on his Dinner Party tour (Short, One Directioners)",
+          "short": true
+        },
+        {
+          "type": "callout",
+          "text": "**Next time you watch:** ignore the band entirely and follow DeVito. He never once stops believing in the project."
+        }
+      ],
+      "sources": [
+        {
+          "title": "Wikipedia – Steal My Girl",
+          "url": "https://en.wikipedia.org/wiki/Steal_My_Girl"
+        },
+        {
+          "title": "TheWrap – Danny DeVito Takes One Direction to “New Level”",
+          "url": "https://thewrap.com/danny-devito-takes-one-direction-to-new-level-in-steal-my-girl-music-video"
+        },
+        {
+          "title": "Capital FM – Danny DeVito’s “Troll Foot”",
+          "url": "https://www.capitalfm.com/news/one-direction-danny-devito-troll-foot-steal-my-girl-james-corden/"
+        },
+        {
+          "title": "Entertainment Tonight – One Direction parties with Danny DeVito",
+          "url": "https://www.etonline.com/music/153048_one_direction_parties_with_danny_devito_steal_my_girl_music_video"
+        },
+        {
+          "title": "One Direction – Steal My Girl",
+          "url": "https://www.youtube.com/watch?v=UpsKGvPjAgw"
+        },
+        {
+          "title": "BBC Radio 1 – Jack & Dean direct Danny DeVito",
+          "url": "https://www.youtube.com/watch?v=8rBalJdcr3g"
+        },
+        {
+          "title": "One Direction – Behind the Scenes",
+          "url": "https://www.youtube.com/watch?v=m2fI68dwiBg"
+        },
+        {
+          "title": "One Directioners – Niall sings Steal My Girl",
+          "url": "https://www.youtube.com/watch?v=xvIMy8nZtL4"
+        },
+        {
+          "title": "Wikimedia Commons – Danny DeVito cropped and edited for brightness",
+          "url": "https://commons.wikimedia.org/wiki/File:Danny_DeVito_cropped_and_edited_for_brightness.jpg"
+        }
+      ]
+    },
+    {
+      "id": "2026-12-28-harry-1",
+      "section": "harry",
+      "type": "News",
+      "lang": "de",
+      "title": "«Berlin, Berlin»: Harrys Überraschung vom Sonntag",
+      "teaser": "Gestern, ohne Vorwarnung: zehneinhalb Minuten Film aus den Studios, in denen «Kiss All the Time» entstand. Und wieder war es der 27. Dezember.",
+      "readingMinutes": 4,
+      "blocks": [
+        {
+          "type": "youtube",
+          "id": "Acp5P_5gs-M",
+          "caption": "«Berlin, Berlin», der ganze Film (10½ Minuten, Harry Styles)"
+        },
+        {
+          "type": "p",
+          "text": "Erst gestern haben wir hier an «Forever, Forever» erinnert, den stillen Film, mit dem Harry vor genau einem Jahr sein Comeback einläutete. Ein paar Stunden später machte er es **wieder**. Auf Social Media standen nur vier Wörter: «Berlin, Berlin. Out Now.»"
+        },
+        {
+          "type": "h",
+          "text": "Was man sieht"
+        },
+        {
+          "type": "p",
+          "text": "Kein Musikvideo, kein neues Lied, sondern ein **Blick über die Schulter**. Harry sitzt mit Notizheft im Studio, hört zu, singt, macht Polaroids. Er geht allein durch eine verschneite Berliner Strasse. Man erlebt, wie aus einer kleinen Keyboard-Idee **«Carla’s Song»** wird, das letzte Lied des Albums. Regie führte Stella Blackmon."
+        },
+        {
+          "type": "quote",
+          "text": "This album represents so much more to me than just the 42 minutes of music.",
+          "by": "Harry Styles in «Berlin, Berlin»"
+        },
+        {
+          "type": "p",
+          "text": "Es stehe für die letzten paar Jahre seines Lebens, sagt er. Davor habe er ziemlich abgeschottet gelebt. In Berlin sei er anonym gewesen, ging aus, hörte andere Musik und fühlte sich so frei und sicher wie nie."
+        },
+        {
+          "type": "h",
+          "text": "Zwei besondere Orte"
+        },
+        {
+          "type": "list",
+          "items": [
+            "**Hansa-Studios, Kreuzberg:** Hier nahm David Bowie «Heroes» auf. Ein Teil von Harrys Album entstand im selben Haus.",
+            "**Funkhaus an der Spree:** das alte Rundfunkhaus der DDR mit seinen riesigen Aufnahmesälen. Pianist Nils Frahm hat hier sein Studio, und er ist im Film zu sehen."
+          ],
+          "ordered": false
+        },
+        {
+          "type": "gallery",
+          "caption": "Das Funkhaus Berlin",
+          "images": [
+            {
+              "src": "https://upload.wikimedia.org/wikipedia/commons/thumb/e/e3/Funkhaus_Nalepastra%C3%9Fe_in_Winter_2012.jpg/1280px-Funkhaus_Nalepastra%C3%9Fe_in_Winter_2012.jpg",
+              "alt": "Das Funkhaus Nalepastrasse im Winter",
+              "caption": "Das Funkhaus im Winter 2012",
+              "credit": "Foto: Kazuyanagae, CC BY-SA 4.0"
+            },
+            {
+              "src": "https://upload.wikimedia.org/wikipedia/commons/thumb/e/e1/The_large_studio_at_Funkhaus_Berlin.jpg/1280px-The_large_studio_at_Funkhaus_Berlin.jpg",
+              "alt": "Der grosse Aufnahmesaal im Funkhaus Berlin",
+              "caption": "Der grosse Saal, gebaut für ganze Orchester",
+              "credit": "Foto: Bowbrick, CC BY-SA 4.0"
+            }
+          ]
+        },
+        {
+          "type": "h",
+          "text": "Zum Weiterschauen"
+        },
+        {
+          "type": "p",
+          "text": "Wer danach noch nicht genug hat: Im April erschien ein kleines Konzert aus dem Funkhaus, mit Streichern statt Stadion. Und «Carla’s Song» gibt es auch als zarte Live-Aufnahme der französischen Blogothèque."
+        },
+        {
+          "type": "youtube",
+          "id": "g4R9UCu4gvg",
+          "caption": "«Harry Live from Funkhaus» (13 Minuten)"
+        },
+        {
+          "type": "youtube",
+          "id": "7tIC16OCb0k",
+          "caption": "«Carla’s Song», ein Take Away Show (Blogothèque, 6 Minuten)"
+        },
+        {
+          "type": "h",
+          "text": "Kommt da noch mehr?"
+        },
+        {
+          "type": "p",
+          "text": "Ob der Film ein Einzelstück ist oder Teil eines grösseren Projekts, ist offen. *Billboard* hat nachgefragt und bis Redaktionsschluss nichts gehört. Sicher ist: 2027 geht es weiter, mit Glastonbury im Juni und zwei Konzerten auf dem Tempelhofer Flughafen."
+        },
+        {
+          "type": "facts",
+          "items": [
+            {
+              "label": "Erschienen",
+              "value": "27. Dezember 2026"
+            },
+            {
+              "label": "Album",
+              "value": "Kiss All the Time. Disco, Occasionally. (6. März 2026)"
+            },
+            {
+              "label": "Harry in Berlin",
+              "value": "2. und 3. Juli 2027, Tempelhof"
+            }
+          ]
+        },
+        {
+          "type": "callout",
+          "text": "**Merken fürs nächste Jahr:** Zweimal in Folge kam am 27. Dezember ein Überraschungsfilm. Drei Mal wäre Tradition."
+        }
+      ],
+      "sources": [
+        {
+          "title": "Billboard via Yahoo – Harry Styles Quietly Releases Surprise «Berlin, Berlin» Video",
+          "url": "https://www.yahoo.com/entertainment/music/new-albums/articles/harry-styles-quietly-releases-surprise-030553407.html"
+        },
+        {
+          "title": "Bongorama – Harry Styles in Berlin with Nils Frahm and Jiyoon Lee",
+          "url": "https://bongorama.com/2026/12/27/harry-styles-in-berlin-with-nils-frahm-and-jiyoon-lee/"
+        },
+        {
+          "title": "Stupid Dope – Harry Styles, «Berlin, Berlin»",
+          "url": "https://stupiddope.com/2026/12/harry-styles-berlin-berlin-official-video"
+        },
+        {
+          "title": "Harry Styles – Berlin, Berlin",
+          "url": "https://www.youtube.com/watch?v=Acp5P_5gs-M"
+        },
+        {
+          "title": "Harry Styles – Harry Live from Funkhaus",
+          "url": "https://www.youtube.com/watch?v=g4R9UCu4gvg"
+        },
+        {
+          "title": "Blogothèque – Carla’s Song",
+          "url": "https://www.youtube.com/watch?v=7tIC16OCb0k"
+        },
+        {
+          "title": "Wikimedia Commons – Funkhaus Nalepastraße in Winter 2012",
+          "url": "https://commons.wikimedia.org/wiki/File:Funkhaus_Nalepastra%C3%9Fe_in_Winter_2012.jpg"
+        },
+        {
+          "title": "Wikimedia Commons – The large studio at Funkhaus Berlin",
+          "url": "https://commons.wikimedia.org/wiki/File:The_large_studio_at_Funkhaus_Berlin.jpg"
+        }
+      ]
+    },
+    {
+      "id": "2026-12-28-harry-2",
+      "section": "harry",
+      "type": "Insider",
+      "lang": "en",
+      "title": "Eroda: a holiday on an island that never existed",
+      "teaser": "In November 2019 the internet was offered a trip to a windswept fishing island with strict views on pigs. There was only one snag.",
+      "readingMinutes": 4,
+      "blocks": [
+        {
+          "type": "youtube",
+          "id": "fUM8ym0oQcE",
+          "caption": "The original advertisement: “Visit Eroda” (36 seconds)"
+        },
+        {
+          "type": "p",
+          "text": "The advertisements were charming, if faintly peculiar. **Visit Eroda**, they urged: cliffs, harbours, fishing folk of few words. There was a tidy website listing attractions, accommodation and tours. The trouble began when people tried to book. Nothing could be reserved, and the contact page led politely back to where you had started."
+        },
+        {
+          "type": "h",
+          "text": "Local customs"
+        },
+        {
+          "type": "p",
+          "text": "The website offered helpful guidance for visitors. Do not, on any account, **mention a pig in the pub**. Consider wearing a single gold earring for luck. A woeful curse was said to hang over the place, ever since a boat that had sailed on an odd-numbered day was struck by lightning. The inhabitants’ habitual frown even had a name: the “resting fish face”."
+        },
+        {
+          "type": "h",
+          "text": "The detectives arrive"
+        },
+        {
+          "type": "p",
+          "text": "It took amateur sleuths very little time to unpick the thing:"
+        },
+        {
+          "type": "list",
+          "items": [
+            "The website claimed a copyright of 2004. The domain had been registered on **28 October 2019**.",
+            "The advertisements seemed to pursue people who had recently visited a certain singer’s homepage.",
+            "Two of the island’s streets were called **Cherry** and **Golden**.",
+            "And then somebody read the name backwards."
+          ],
+          "ordered": false
+        },
+        {
+          "type": "callout",
+          "text": "**E-R-O-D-A.** Read it from right to left. There are many ways to announce a single. Few of them involve a tourist board."
+        },
+        {
+          "type": "h",
+          "text": "The boy with the blinding smile"
+        },
+        {
+          "type": "youtube",
+          "id": "yezDEWako8U",
+          "caption": "“Adore You”, the extended version with Rosalía’s narration (8 min)"
+        },
+        {
+          "type": "p",
+          "text": "On **6 December 2019** all was revealed. Rosalía narrates the tale of a boy born with a smile so radiant that the whole gloomy island resents it. He befriends an equally radiant fish. The fish outgrows every container he can find, until the townspeople gather to help return it to the sea. By the end, they are smiling too. Dave Meyers directed."
+        },
+        {
+          "type": "gallery",
+          "caption": "The real Eroda, on the east coast of Scotland",
+          "images": [
+            {
+              "src": "https://upload.wikimedia.org/wikipedia/commons/thumb/1/11/A_view_over_St_Abbs_Harbour_-_geograph.org.uk_-_8168122.jpg/1280px-A_view_over_St_Abbs_Harbour_-_geograph.org.uk_-_8168122.jpg",
+              "alt": "St Abbs harbour seen from above",
+              "caption": "St Abbs, the fishing village at the heart of it all",
+              "credit": "Photo: Jennifer Petrie, CC BY-SA 2.0"
+            },
+            {
+              "src": "https://upload.wikimedia.org/wikipedia/commons/thumb/1/1b/Cockenzie_Harbour_at_high_tide_looking_north_east.jpg/1280px-Cockenzie_Harbour_at_high_tide_looking_north_east.jpg",
+              "alt": "Cockenzie harbour at high tide",
+              "caption": "Cockenzie, where the island’s pub scene was filmed",
+              "credit": "Photo: Adamcoulson, CC BY-SA 4.0"
+            }
+          ]
+        },
+        {
+          "type": "h",
+          "text": "Can one actually go?"
+        },
+        {
+          "type": "p",
+          "text": "One can. The cliffs belong to **St Abb’s Head**, a nature reserve about an hour from Edinburgh, and the harbour scenes were shot around Port Seton and Cockenzie. The pub is the Thorntree Inn. As far as we know, pigs may be discussed there quite freely."
+        },
+        {
+          "type": "p",
+          "text": "The song reached number six in America and number seven in Britain, and the video earned a Grammy nomination. But its real achievement is rarer: for about three weeks, a great many adults were earnestly planning a holiday inside a Harry Styles song."
+        },
+        {
+          "type": "facts",
+          "items": [
+            {
+              "label": "Song",
+              "value": "“Adore You”, from Fine Line"
+            },
+            {
+              "label": "Harry on its subject",
+              "value": "“that initial excitement of meeting someone”"
+            },
+            {
+              "label": "Best time to visit",
+              "value": "even-numbered days"
+            }
+          ]
+        }
+      ],
+      "sources": [
+        {
+          "title": "NZ Herald – Harry Styles link to tourism campaign for mystery island Eroda",
+          "url": "https://nzherald.co.nz/entertainment/harry-styles-link-to-tourism-campaign-for-mystery-island-eroda/F3DK5KBYENFSAELATVAS5GGWUQ"
+        },
+        {
+          "title": "Yahoo News – Mysterious travel ads for a fictional island",
+          "url": "https://news.yahoo.com/mysterious-travel-ads-fictional-island-190934112.html"
+        },
+        {
+          "title": "Diggit Magazine – Eroda: visual art, storytelling and marketing",
+          "url": "https://www.diggitmagazine.com/node/6137"
+        },
+        {
+          "title": "Bustle – A Man & His Fish",
+          "url": "https://www.bustle.com/p/harry-styles-adore-you-video-tells-the-story-of-a-man-his-fish-19431669"
+        },
+        {
+          "title": "Sportskeeda – Where was “Adore You” filmed?",
+          "url": "https://sportskeeda.com/us/music/where-harry-styles-adore-you-music-video-filmed-3-different-scottish-locations-explored"
+        },
+        {
+          "title": "Wikipedia – Adore You (Harry Styles song)",
+          "url": "https://en.wikipedia.org/wiki/Adore_You_(Harry_Styles_song)"
+        },
+        {
+          "title": "VISIT ERODA",
+          "url": "https://www.youtube.com/watch?v=fUM8ym0oQcE"
+        },
+        {
+          "title": "Harry Styles – Adore You (Extended Version)",
+          "url": "https://www.youtube.com/watch?v=yezDEWako8U"
+        },
+        {
+          "title": "Wikimedia Commons – A view over St Abbs Harbour - geograph.org.uk - 8168122",
+          "url": "https://commons.wikimedia.org/wiki/File:A_view_over_St_Abbs_Harbour_-_geograph.org.uk_-_8168122.jpg"
+        },
+        {
+          "title": "Wikimedia Commons – Cockenzie Harbour at high tide looking north east",
+          "url": "https://commons.wikimedia.org/wiki/File:Cockenzie_Harbour_at_high_tide_looking_north_east.jpg"
+        }
+      ]
+    },
+    {
+      "id": "2026-12-28-horizont-1",
+      "section": "horizont",
+      "type": "Luzern · Kultur",
+      "lang": "de",
+      "title": "Luzern im neuen Jahr: Kunst, Feuerwerk und eine Woche voller Klaviere",
+      "teaser": "Der perfekte 1. Januar, eine Ausstellung für 6 Franken und ein Festival mit einer lebenden Legende. Drei Tipps rund ums KKL.",
+      "readingMinutes": 3,
+      "blocks": [
+        {
+          "type": "image",
+          "src": "https://upload.wikimedia.org/wikipedia/commons/thumb/e/e2/Kunstmuseum_Luzern_2013.jpg/1280px-Kunstmuseum_Luzern_2013.jpg",
+          "alt": "Das Kunstmuseum Luzern im KKL",
+          "caption": "Ganz oben im KKL: das Kunstmuseum Luzern",
+          "credit": "Foto: Sputniktilt, CC BY-SA 3.0"
+        },
+        {
+          "type": "p",
+          "text": "Alles in diesem Beitrag spielt sich im Umkreis von ein paar Minuten zu Fuss ab, gleich beim Bahnhof. Praktisch, wenn es kalt ist."
+        },
+        {
+          "type": "h",
+          "text": "1. «zentral!» im Kunstmuseum"
+        },
+        {
+          "type": "p",
+          "text": "24 Künstlerinnen, Künstler und Duos aus der **Zentralschweiz** zeigen, was sie gerade beschäftigt. Eine Jury hat aus der regionalen Szene ausgewählt, was neu, jung oder ungewöhnlich ist. Den Preis der Zentralschweizer Kantone bekam **Christian Herter**. Das Duo **Zellweger Boehm** darf nächstes Jahr eine eigene Ausstellung machen."
+        },
+        {
+          "type": "facts",
+          "items": [
+            {
+              "label": "Bis",
+              "value": "31. Januar 2027"
+            },
+            {
+              "label": "Offen",
+              "value": "Di bis So 11–18 Uhr, Mi bis 19 Uhr, Montag geschlossen"
+            },
+            {
+              "label": "Feiertage",
+              "value": "31. Dezember zu, 1. Januar 11–18 Uhr offen"
+            },
+            {
+              "label": "Eintritt",
+              "value": "CHF 15, Studierende bis 25 Jahre CHF 6"
+            }
+          ]
+        },
+        {
+          "type": "h",
+          "text": "2. Das Feuerwerk am 1. Januar"
+        },
+        {
+          "type": "p",
+          "text": "Luzern feiert später als andere: Das grosse Feuerwerk beginnt am **Neujahrsabend um 20.15 Uhr** über dem See. Am besten sieht man es von der Seebrücke und vom Seeufer aus. Radio Pilatus spielt die passende Musik dazu, also Kopfhörer mitnehmen."
+        },
+        {
+          "type": "youtube",
+          "id": "8VikeOb3Upw",
+          "caption": "So sah das Luzerner Neujahrsfeuerwerk 2019 aus (Emanuel Ammon, 2 Minuten)"
+        },
+        {
+          "type": "callout",
+          "text": "**Unser Plan für den 1. Januar:** ausschlafen, um 15 Uhr ins Kunstmuseum, etwas Warmes trinken und um 20 Uhr auf die Seebrücke."
+        },
+        {
+          "type": "h",
+          "text": "3. Le Piano Symphonique, 11. bis 17. Januar"
+        },
+        {
+          "type": "p",
+          "text": "Eine Woche lang dreht sich im KKL alles ums Klavier. Zur Eröffnung am **11. Januar** spielt **Martha Argerich**, eine der grössten Pianistinnen überhaupt, zusammen mit dem Luzerner Sinfonieorchester. Zum Abschluss am 17. Januar kommt Daniil Trifonov."
+        },
+        {
+          "type": "image",
+          "src": "https://upload.wikimedia.org/wikipedia/commons/thumb/1/12/Martha_Argerich_en_el_Centro_Cultural_Kirchner_-_19788929535.jpg/1280px-Martha_Argerich_en_el_Centro_Cultural_Kirchner_-_19788929535.jpg",
+          "alt": "Martha Argerich am Flügel in Buenos Aires 2015",
+          "caption": "Martha Argerich in Buenos Aires, 2015",
+          "credit": "Foto: Ministerio de Cultura de la Nación, CC BY-SA 2.0"
+        },
+        {
+          "type": "list",
+          "items": [
+            "**Di, 12. Januar, 19 Uhr:** Hayato Sumino mit Chopin und der «Rhapsody in Blue».",
+            "**Fr, 15. Januar, 19 Uhr:** Jazzpianist Brad Mehldau mit einer Uraufführung.",
+            "**Do bis Sa, 14. bis 16. Januar, 12 Uhr:** Lunchkonzerte im Hotel Schweizerhof, ideal für eine lange Mittagspause."
+          ],
+          "ordered": false
+        },
+        {
+          "type": "youtube",
+          "id": "cq5oiDx8e0s",
+          "caption": "Argerich mit dem Luzerner Sinfonieorchester (Short, MEZZO)",
+          "short": true
+        },
+        {
+          "type": "p",
+          "text": "Preise und Studierendentarife stehen je nach Konzert auf der Website des Festivals. Schau früh nach, die grossen Namen sind begehrt. Und ab dem **14. Januar** leuchtet draussen schon das Lichtfestival Lilu."
+        }
+      ],
+      "sources": [
+        {
+          "title": "Kunstmuseum Luzern – zentral! 2026",
+          "url": "https://www.kunstmuseumluzern.ch/en/exhibitions/zentral-2026/"
+        },
+        {
+          "title": "Luzern Tourismus – Kunstmuseum Luzern (Preise)",
+          "url": "https://www.luzern.com/de/poi/kunstmuseum-luzern"
+        },
+        {
+          "title": "Luzern Tourismus – Neujahrszauber in Luzern",
+          "url": "https://www.luzern.com/de/highlights/weihnachten-in-luzern/neujahrszauber-in-luzern"
+        },
+        {
+          "title": "Le Piano Symphonique – Programm 2027",
+          "url": "https://lepianosymphonique.ch/en/"
+        },
+        {
+          "title": "Emanuel Ammon – Neujahrsfeuerwerk Luzern 2019",
+          "url": "https://www.youtube.com/watch?v=8VikeOb3Upw"
+        },
+        {
+          "title": "MEZZO – Martha Argerich, Luzerner Sinfonieorchester",
+          "url": "https://www.youtube.com/watch?v=cq5oiDx8e0s"
+        },
+        {
+          "title": "Wikimedia Commons – Kunstmuseum Luzern 2013",
+          "url": "https://commons.wikimedia.org/wiki/File:Kunstmuseum_Luzern_2013.jpg"
+        },
+        {
+          "title": "Wikimedia Commons – Martha Argerich en el Centro Cultural Kirchner - 19788929535",
+          "url": "https://commons.wikimedia.org/wiki/File:Martha_Argerich_en_el_Centro_Cultural_Kirchner_-_19788929535.jpg"
+        }
+      ]
+    },
+    {
+      "id": "2026-12-28-horizont-2",
+      "section": "horizont",
+      "type": "Pädagogik",
+      "lang": "en",
+      "title": "Pen or keyboard? What the famous studies do and do not show",
+      "teaser": "“Writing by hand is better for the brain” is one of the most shared claims in education. It is partly right, frequently overstated, and more interesting than the headline.",
+      "readingMinutes": 4,
+      "blocks": [
+        {
+          "type": "image",
+          "src": "https://upload.wikimedia.org/wikipedia/commons/thumb/0/0c/Schreiben_mit_Kugelschreiber.jpg/1280px-Schreiben_mit_Kugelschreiber.jpg",
+          "alt": "Close-up of a child’s hand writing with a ballpoint pen",
+          "caption": "A small hand, hard at work",
+          "credit": "Photo: Mummelgrummel, CC BY-SA 3.0"
+        },
+        {
+          "type": "p",
+          "text": "Few findings travel as well as this one. It flatters the nostalgic, it annoys the technophile, and it fits on a tea towel. As so often, the research is rather more nuanced than the tea towel."
+        },
+        {
+          "type": "h",
+          "text": "The study everyone quotes"
+        },
+        {
+          "type": "p",
+          "text": "In 2024 the Norwegian researchers **Ruud van der Weel and Audrey van der Meer** asked 36 students to write or type words while 256 sensors recorded their brain activity. Handwriting lit up connections far and wide. Typing did much less."
+        },
+        {
+          "type": "youtube",
+          "id": "TAQBchbqrIM",
+          "caption": "Audrey van der Meer explains her findings (15 min; note that the channel belongs to a company selling writing tablets)"
+        },
+        {
+          "type": "h",
+          "text": "The fine print"
+        },
+        {
+          "type": "p",
+          "text": "A published commentary by **Svetlana Pinet and Marieke Longcamp** raises some awkward points:"
+        },
+        {
+          "type": "list",
+          "items": [
+            "**Nobody learned anything.** The participants wrote familiar words; memory was never tested.",
+            "**They typed with one finger.** Only the right index finger was allowed, which is not how most students type.",
+            "**They were adults in a laboratory**, not seven-year-olds in a classroom."
+          ],
+          "ordered": false
+        },
+        {
+          "type": "p",
+          "text": "The authors were careful to add that none of this diminishes handwriting itself. It merely means that a colourful picture of a brain is not proof of a better lesson."
+        },
+        {
+          "type": "h",
+          "text": "What about taking notes?"
+        },
+        {
+          "type": "p",
+          "text": "Here, too, there is a celebrated study. In 2014 students who took notes by hand did better on conceptual questions than those with laptops. When a team at Tufts repeated the experiment with 145 students, the advantage **all but vanished**."
+        },
+        {
+          "type": "p",
+          "text": "Yet the story does not end there. A meta-analysis of **24 studies**, published in 2024, did find that writing and then *reviewing* handwritten notes led to somewhat higher achievement. The effect is modest (g ≈ 0.25), but real. Typists, meanwhile, produced far more words."
+        },
+        {
+          "type": "youtube",
+          "id": "pu0PSZ_EwII",
+          "caption": "Typing vs handwriting in under four minutes (Seeker, an earlier overview)"
+        },
+        {
+          "type": "callout",
+          "text": "**A plausible reading:** the pen is slow, and slowness forces you to choose. You cannot transcribe a lecture by hand, so you are obliged to think about it."
+        },
+        {
+          "type": "h",
+          "text": "For the classroom"
+        },
+        {
+          "type": "list",
+          "items": [
+            "**With young children, keep the pencil.** Research on preschoolers suggests that forming letters by hand helps them to recognise those letters later.",
+            "**Teach typing as well**, and properly. A child hunting for the *k* has no attention left for the sentence.",
+            "**Teach the choosing.** Whatever the tool, ask pupils to put the main idea in their own words.",
+            "**Return to the notes.** Unread notes are decoration."
+          ],
+          "ordered": false
+        },
+        {
+          "type": "facts",
+          "items": [
+            {
+              "label": "Firmly supported",
+              "value": "handwriting helps early letter learning"
+            },
+            {
+              "label": "Modestly supported",
+              "value": "handwritten notes plus revision"
+            },
+            {
+              "label": "Not shown",
+              "value": "that typing “switches off” the brain"
+            }
+          ]
+        },
+        {
+          "type": "p",
+          "text": "A happy thought for the new year, then: that beautiful paper diary will not make anyone cleverer by itself. But it might slow you down at precisely the right moment."
+        }
+      ],
+      "sources": [
+        {
+          "title": "Van der Weel & Van der Meer (2024) – Handwriting but not typewriting leads to widespread brain connectivity",
+          "url": "https://www.ncbi.nlm.nih.gov/pmc/articles/PMC10853352/"
+        },
+        {
+          "title": "Pinet & Longcamp – Commentary on the EEG study",
+          "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC11750765/"
+        },
+        {
+          "title": "Association for Psychological Science – Replication on note-taking (2021)",
+          "url": "https://www.psychologicalscience.org/news/releases/no-benefit-handwriting-notes.html"
+        },
+        {
+          "title": "Typed Versus Handwritten Lecture Notes: A Meta-Analysis (2024)",
+          "url": "https://scholars.georgiasouthern.edu/en/publications/typed-versus-handwritten-lecture-notes-and-college-student-achiev/"
+        },
+        {
+          "title": "Scientific American – Why Writing by Hand Is Better for Memory and Learning",
+          "url": "https://scientificamerican.com/article/why-writing-by-hand-is-better-for-memory-and-learning"
+        },
+        {
+          "title": "reMarkable – Dr. Audrey van der Meer",
+          "url": "https://www.youtube.com/watch?v=TAQBchbqrIM"
+        },
+        {
+          "title": "Seeker – Typing vs. Handwriting",
+          "url": "https://www.youtube.com/watch?v=pu0PSZ_EwII"
+        },
+        {
+          "title": "Wikimedia Commons – Schreiben mit Kugelschreiber",
+          "url": "https://commons.wikimedia.org/wiki/File:Schreiben_mit_Kugelschreiber.jpg"
+        }
+      ]
+    },
+    {
+      "id": "2026-12-28-horizont-3",
+      "section": "horizont",
+      "type": "Surf",
+      "lang": "de",
+      "title": "El Niño schreibt den Tourplan um: Trestles ist 2027 nicht dabei",
+      "teaser": "Kaliforniens berühmteste Wettkampfwelle fällt aus der Weltmeisterschaft. Der Strand ist zu schmal geworden. Wer dafür einspringt und was sonst neu ist.",
+      "readingMinutes": 4,
+      "blocks": [
+        {
+          "type": "image",
+          "src": "https://upload.wikimedia.org/wikipedia/commons/thumb/1/17/Distant_surfer_watched_from_the_rocks_%28Unsplash%29.jpg/1280px-Distant_surfer_watched_from_the_rocks_%28Unsplash%29.jpg",
+          "alt": "Surfer in der Ferne am Strand von Trestles, von Felsen aus gesehen",
+          "caption": "Trestles in ruhigeren Zeiten, 2015",
+          "credit": "Foto: Jeremy Bishop, CC0"
+        },
+        {
+          "type": "p",
+          "text": "Es klingt verrückt: Eine Welle ist so gut, dass dort 2028 um **Olympiamedaillen** gesurft werden soll. Und trotzdem streicht die World Surf League (WSL) sie aus dem Kalender. **Lower Trestles** in Südkalifornien ist auf der Championship Tour 2027 nicht dabei."
+        },
+        {
+          "type": "h",
+          "text": "Was passiert ist"
+        },
+        {
+          "type": "p",
+          "text": "Das Problem ist nicht die Welle, sondern der Strand. Beim Wettkampf im September überspülte steigende Brandung das schmale Ufer. Die Zufahrt wurde weggeschwemmt, um die Zelte stand Wasser. Und in diesem Winter kommt **El Niño** dazu."
+        },
+        {
+          "type": "quote",
+          "text": "The reality of El Niño has forced our hand for 2027.",
+          "by": "Ryan Crosby, Chef der World Surf League"
+        },
+        {
+          "type": "youtube",
+          "id": "wVlfyhs64IY",
+          "caption": "El Niño und La Niña in zwei Minuten (NOAA, US-Ozeanbehörde)"
+        },
+        {
+          "type": "h",
+          "text": "El Niño, ganz kurz"
+        },
+        {
+          "type": "p",
+          "text": "Alle paar Jahre wird das Wasser im tropischen Pazifik ungewöhnlich warm. Das verschiebt Wind und Stürme. Für Surferinnen und Surfer in Kalifornien heisst das oft: **mehr und grössere Wellen**. Für die Strände heisst es: höheres Wasser und weniger Sand."
+        },
+        {
+          "type": "youtube",
+          "id": "ErtF1eds2-E",
+          "caption": "Woher kommen die El-Niño-Wellen? Ein NASA-Forscher antwortet (Short, Surfing TV)",
+          "short": true
+        },
+        {
+          "type": "h",
+          "text": "Dafür neu: Maresias"
+        },
+        {
+          "type": "p",
+          "text": "Statt nach Kalifornien reist die Tour im September nach **Maresias** in Brasilien, ein langer Sandstrand im Bundesstaat São Paulo. Es ist die Heimwelle von Gabriel Medina, der vor wenigen Tagen an der Pipeline Weltmeister wurde. Man darf mit einem lauten Strand rechnen."
+        },
+        {
+          "type": "gallery",
+          "caption": "Maresias in São Sebastião, Brasilien",
+          "images": [
+            {
+              "src": "https://upload.wikimedia.org/wikipedia/commons/thumb/7/7a/Maresias_beach.jpg/1280px-Maresias_beach.jpg",
+              "alt": "Der Strand von Maresias",
+              "caption": "Der Strand von Maresias",
+              "credit": "Foto: Ana Paula Hirama, CC BY-SA 2.0"
+            },
+            {
+              "src": "https://upload.wikimedia.org/wikipedia/commons/e/e6/Praia_de_maresias_vista_do_coconuts.jpg",
+              "alt": "Blick über die Bucht von Maresias",
+              "caption": "Blick über die Bucht",
+              "credit": "Foto: Luiz DS Coelho, CC BY 3.0"
+            }
+          ]
+        },
+        {
+          "type": "h",
+          "text": "Was 2027 sonst noch anders wird"
+        },
+        {
+          "type": "list",
+          "items": [
+            "**Alle dürfen überall starten.** Das Feld wird gegen Ende der Saison nicht mehr verkleinert.",
+            "**13 Stopps, die besten 10 zählen.** Wer einmal krank ist, verliert nicht gleich den Titel.",
+            "**Pipeline zählt mehr.** Beim Finale gibt es anderthalbmal so viele Punkte."
+          ],
+          "ordered": false
+        },
+        {
+          "type": "facts",
+          "items": [
+            {
+              "label": "Start",
+              "value": "Bells Beach, Australien, ab 25. März"
+            },
+            {
+              "label": "Raglan, Neuseeland",
+              "value": "8. bis 18. Mai"
+            },
+            {
+              "label": "Teahupo’o, Tahiti",
+              "value": "26. August bis 5. September"
+            },
+            {
+              "label": "Peniche, Portugal",
+              "value": "21. bis 31. Oktober"
+            },
+            {
+              "label": "Finale",
+              "value": "Pipeline, Hawaii, 8. bis 20. Dezember"
+            }
+          ]
+        },
+        {
+          "type": "youtube",
+          "id": "FGT9wFkWwho",
+          "caption": "Nochmals Trestles geniessen: der Final 2026 mit Erin Brooks und Gabriela Bryan (WSL, 13 Minuten)"
+        },
+        {
+          "type": "callout",
+          "text": "**Tipp für Europa:** Peniche ist der einzige Stopp auf unserem Kontinent. Ende Oktober, nördlich von Lissabon, und man schaut direkt vom Strand aus zu."
+        },
+        {
+          "type": "p",
+          "text": "Und Olympia? Der Weltverband sagt, es gebe derzeit keinen Grund, an Trestles zu zweifeln. Bis Juli 2028 bleibt dem Sand noch etwas Zeit."
+        }
+      ],
+      "sources": [
+        {
+          "title": "World Surf League – 2027 Championship Tour Schedule",
+          "url": "https://origin.worldsurfleague.com/posts/564322/world-surf-league-announces-2027-championship-tour-schedule"
+        },
+        {
+          "title": "California Post via Yahoo – Surf competition canceled over El Niño fears (26. Dez. 2026)",
+          "url": "https://sports.yahoo.com/general/articles/longtime-socal-surf-competition-abruptly-015954329.html"
+        },
+        {
+          "title": "The Inertia – Erosion Ran the World Surf League Out of Trestles (24. Dez. 2026)",
+          "url": "https://theinertia.com/surf/erosion-ran-world-surf-league-out-trestles-what-about-olympics"
+        },
+        {
+          "title": "NOAA – El Niño and La Niña Explained",
+          "url": "https://www.youtube.com/watch?v=wVlfyhs64IY"
+        },
+        {
+          "title": "Surfing TV – Where Will El Niño Swell Come From?",
+          "url": "https://www.youtube.com/watch?v=ErtF1eds2-E"
+        },
+        {
+          "title": "World Surf League – Trestles Pro 2026, Final",
+          "url": "https://www.youtube.com/watch?v=FGT9wFkWwho"
+        },
+        {
+          "title": "Wikimedia Commons – Distant surfer watched from the rocks (Unsplash)",
+          "url": "https://commons.wikimedia.org/wiki/File:Distant_surfer_watched_from_the_rocks_(Unsplash).jpg"
+        },
+        {
+          "title": "Wikimedia Commons – Maresias beach",
+          "url": "https://commons.wikimedia.org/wiki/File:Maresias_beach.jpg"
+        },
+        {
+          "title": "Wikimedia Commons – Praia de maresias vista do coconuts",
+          "url": "https://commons.wikimedia.org/wiki/File:Praia_de_maresias_vista_do_coconuts.jpg"
+        }
+      ]
+    },
+    {
+      "id": "2026-12-28-horizont-4",
+      "section": "horizont",
+      "type": "Curiosité",
+      "lang": "fr",
+      "title": "28 décembre 1895 : une trentaine de personnes découvrent le cinéma",
+      "teaser": "Un café à Paris, une salle au sous-sol, un franc le billet. Il y a exactement 131 ans, le cinéma payant commence, presque sans public.",
+      "readingMinutes": 3,
+      "blocks": [
+        {
+          "type": "image",
+          "src": "https://upload.wikimedia.org/wikipedia/commons/thumb/3/33/L%27Arriv%C3%A9e_d%27un_train_en_gare_de_La_Ciotat.jpg/1280px-L%27Arriv%C3%A9e_d%27un_train_en_gare_de_La_Ciotat.jpg",
+          "alt": "Image du film L’Arrivée d’un train en gare de La Ciotat",
+          "caption": "Une image du film « L’Arrivée d’un train en gare de La Ciotat »",
+          "credit": "Image : frères Lumière, domaine public"
+        },
+        {
+          "type": "p",
+          "text": "Paris, un samedi d’hiver. Devant le **Grand Café**, boulevard des Capucines, il y a une affiche. En bas, dans une ancienne salle de billard, on montre une invention : le **Cinématographe** des frères Lumière."
+        },
+        {
+          "type": "p",
+          "text": "Le billet coûte **un franc**. Il n’y a pas eu de publicité dans les journaux. Le premier jour, seulement une trentaine de personnes descendent l’escalier."
+        },
+        {
+          "type": "image",
+          "src": "https://upload.wikimedia.org/wikipedia/commons/4/4c/Auguste_and_Louis_Lumi%C3%A8re.jpg",
+          "alt": "Portrait d’Auguste et Louis Lumière",
+          "caption": "Auguste (à gauche) et Louis Lumière, vers 1895",
+          "credit": "Photo : auteur inconnu, domaine public"
+        },
+        {
+          "type": "h",
+          "text": "Dix films, vingt minutes"
+        },
+        {
+          "type": "p",
+          "text": "Chaque film dure moins d’une minute. On y voit des choses très simples : des ouvriers sortent d’une usine, un bébé mange, la mer bouge. Et il y a déjà une **comédie** : un garçon met le pied sur le tuyau d’un jardinier. Tu devines la suite !"
+        },
+        {
+          "type": "youtube",
+          "id": "L2_ioXKuxoQ",
+          "caption": "« L’Arroseur arrosé », la première blague du cinéma (40 secondes)"
+        },
+        {
+          "type": "h",
+          "text": "Un magicien dans la salle"
+        },
+        {
+          "type": "p",
+          "text": "Parmi les invités, il y a Georges Méliès. Il est magicien et il dirige un théâtre. Il raconte plus tard que tout le monde est resté bouche ouverte, très surpris. Quelques années après, il envoie une fusée dans l’œil de la Lune, dans son propre film."
+        },
+        {
+          "type": "h",
+          "text": "La mauvaise affaire du café"
+        },
+        {
+          "type": "p",
+          "text": "Le propriétaire du café pouvait recevoir **20 % des recettes**. Il a dit non. Il préférait un loyer fixe. Trois semaines plus tard, on vendait plus de **2000 billets par jour**…"
+        },
+        {
+          "type": "youtube",
+          "id": "U74gXzSj69g",
+          "caption": "« Ils y étaient » : la première séance racontée (France Culture, 6 minutes)"
+        },
+        {
+          "type": "h",
+          "text": "Et le train qui fait peur ?"
+        },
+        {
+          "type": "p",
+          "text": "On raconte souvent que le public a crié et couru devant l’image d’un train. C’est une belle **légende**. Ce film ne figure pas dans la liste des dix films de ce soir-là, et personne n’a prouvé cette panique."
+        },
+        {
+          "type": "youtube",
+          "id": "1FAj9fJQRZA",
+          "caption": "Le fameux train de La Ciotat (47 secondes)"
+        },
+        {
+          "type": "image",
+          "src": "https://upload.wikimedia.org/wikipedia/commons/thumb/e/e6/Plaque_Lumi%C3%A8re.jpg/1280px-Plaque_Lumi%C3%A8re.jpg",
+          "alt": "La plaque sur la façade de l’hôtel, boulevard des Capucines",
+          "caption": "Aujourd’hui : un hôtel et une plaque, boulevard des Capucines",
+          "credit": "Photo : Tangopaso, domaine public"
+        },
+        {
+          "type": "facts",
+          "items": [
+            {
+              "label": "Lieu",
+              "value": "Salon Indien du Grand Café, Paris"
+            },
+            {
+              "label": "Prix",
+              "value": "1 franc"
+            },
+            {
+              "label": "Aujourd’hui",
+              "value": "Hôtel Scribe, avec un « Café Lumière »"
+            }
+          ]
+        },
+        {
+          "type": "callout",
+          "text": "**Mot du jour : la recette.** Dans la cuisine, c’est la liste pour préparer un plat. Mais « les recettes » d’un cinéma, c’est l’argent des billets. Attention à ne pas les mélanger !"
+        }
+      ],
+      "sources": [
+        {
+          "title": "AFP / Malay Mail – 125 years ago, the first public cinema screening",
+          "url": "https://www.malaymail.com/news/showbiz/2020/12/29/125-years-ago-the-first-public-cinema-screening-in-france-was-held/1935643"
+        },
+        {
+          "title": "National Geographic – How the Lumière brothers invented the movies",
+          "url": "https://www.nationalgeographic.com/history/world-history-magazine/article/creation-of-the-motion-picture-lumiere-brothers"
+        },
+        {
+          "title": "Guinness World Records – First cinema in operation",
+          "url": "https://www.guinnessworldrecords.com/world-records/first-cinema-in-operation"
+        },
+        {
+          "title": "Wikipedia – Salon Indien du Grand Café",
+          "url": "https://en.wikipedia.org/wiki/Salon_Indien_du_Grand_Caf%C3%A9"
+        },
+        {
+          "title": "L’Arroseur arrosé (1895)",
+          "url": "https://www.youtube.com/watch?v=L2_ioXKuxoQ"
+        },
+        {
+          "title": "France Culture – Le premier cinéma en 1895",
+          "url": "https://www.youtube.com/watch?v=U74gXzSj69g"
+        },
+        {
+          "title": "The Arrival of a Train at La Ciotat Station",
+          "url": "https://www.youtube.com/watch?v=1FAj9fJQRZA"
+        },
+        {
+          "title": "Wikimedia Commons – L'Arrivée d'un train en gare de La Ciotat",
+          "url": "https://commons.wikimedia.org/wiki/File:L%27Arriv%C3%A9e_d%27un_train_en_gare_de_La_Ciotat.jpg"
+        },
+        {
+          "title": "Wikimedia Commons – Auguste and Louis Lumière",
+          "url": "https://commons.wikimedia.org/wiki/File:Auguste_and_Louis_Lumi%C3%A8re.jpg"
+        },
+        {
+          "title": "Wikimedia Commons – Plaque Lumière",
+          "url": "https://commons.wikimedia.org/wiki/File:Plaque_Lumi%C3%A8re.jpg"
+        }
+      ]
+    }
+  ]
+}

@@ -2469,6 +2469,197 @@
       ],
       "tip": "Gut ausdrücken ist das ganze Geheimnis: Je trockener die Masse, desto knuspriger die Rösti.",
       "why": "Wurzelgemüse liefert Nahrungsfasern, Ei und Quark geben Eiweiss, das lange satt macht."
+    },
+    {
+      "id": "aelplermagronen-wirz-apfelmus",
+      "title": "Älplermagronen mit Wirz, Röstzwiebeln und Zimt-Apfelmus",
+      "diet": "vegi",
+      "time": "40 Min.",
+      "difficulty": "einfach",
+      "servings": 2,
+      "season": "Winter",
+      "featured": "2026-12-28",
+      "intro": "Der Klassiker aus den Innerschweizer Alpen, mit einer Portion Wirz für mehr Biss und Farbe. Dazu gehört unbedingt Apfelmus, hier in zehn Minuten selbst gemacht.",
+      "ingredients": [
+        {
+          "qty": 2,
+          "unit": "",
+          "item": "grosse Zwiebeln"
+        },
+        {
+          "qty": 1.5,
+          "unit": "EL",
+          "item": "Butter"
+        },
+        {
+          "qty": 2,
+          "unit": "",
+          "item": "säuerliche Äpfel, z. B. Boskoop"
+        },
+        {
+          "qty": 0.25,
+          "unit": "TL",
+          "item": "Zimt"
+        },
+        {
+          "qty": 4,
+          "unit": "EL",
+          "item": "Wasser"
+        },
+        {
+          "qty": 250,
+          "unit": "g",
+          "item": "festkochende Kartoffeln"
+        },
+        {
+          "qty": 180,
+          "unit": "g",
+          "item": "Älplermagronen oder kurze Makkaroni"
+        },
+        {
+          "qty": 200,
+          "unit": "g",
+          "item": "Wirz"
+        },
+        {
+          "qty": 1,
+          "unit": "dl",
+          "item": "Milch"
+        },
+        {
+          "qty": 0.5,
+          "unit": "dl",
+          "item": "Rahm"
+        },
+        {
+          "qty": 100,
+          "unit": "g",
+          "item": "rezenter Bergkäse (vegetarisches Lab), gerieben"
+        },
+        {
+          "qty": null,
+          "unit": "",
+          "item": "Salz, Pfeffer, Muskatnuss"
+        }
+      ],
+      "steps": [
+        "Zwiebeln in Ringe schneiden und in der Butter bei mittlerer Hitze ca. 20 Minuten goldbraun braten. Immer wieder rühren und am Schluss leicht salzen.",
+        "Äpfel schälen, würfeln und mit Wasser und Zimt zugedeckt ca. 10 Minuten weich kochen. Mit einer Gabel grob zerdrücken.",
+        "Kartoffeln schälen und in 1,5 cm grosse Würfel schneiden. Wirz in feine Streifen schneiden.",
+        "Kartoffeln in viel Salzwasser 5 Minuten kochen. Magronen dazugeben und nach Packungsangabe kochen, den Wirz in den letzten 4 Minuten mitkochen. Eine halbe Tasse Kochwasser aufheben, dann abgiessen.",
+        "Milch und Rahm in derselben Pfanne erwärmen, vom Herd nehmen und den Käse darin schmelzen. Magronen, Kartoffeln und Wirz daruntermischen. Mit Pfeffer und Muskatnuss würzen, bei Bedarf mit etwas Kochwasser cremiger machen.",
+        "Mit den Röstzwiebeln bestreuen und mit dem lauwarmen Apfelmus servieren."
+      ],
+      "tip": "Hab Geduld mit den Zwiebeln: Bei zu grosser Hitze werden sie bitter, bei mittlerer Hitze süss.",
+      "why": "Wirz liefert Vitamin C und Nahrungsfasern, der Käse Eiweiss und Kalzium."
+    },
+    {
+      "id": "harira-linsen-kichererbsen-suppe",
+      "title": "Harira: marokkanische Suppe mit Linsen, Kichererbsen und Zitrone",
+      "diet": "vegan",
+      "time": "45 Min.",
+      "difficulty": "einfach",
+      "servings": 2,
+      "season": "Winter",
+      "featured": "2026-12-28",
+      "intro": "Tomatig, würzig und so dick, dass der Löffel fast stehen bleibt. Eine Suppe aus dem Vorrat, die an kalten Tagen von innen wärmt.",
+      "ingredients": [
+        {
+          "qty": 1,
+          "unit": "",
+          "item": "Zwiebel"
+        },
+        {
+          "qty": 2,
+          "unit": "",
+          "item": "Knoblauchzehen"
+        },
+        {
+          "qty": 1,
+          "unit": "",
+          "item": "Rüebli"
+        },
+        {
+          "qty": 100,
+          "unit": "g",
+          "item": "Knollensellerie"
+        },
+        {
+          "qty": 2,
+          "unit": "EL",
+          "item": "Olivenöl"
+        },
+        {
+          "qty": 1,
+          "unit": "TL",
+          "item": "Kreuzkümmel, gemahlen"
+        },
+        {
+          "qty": 0.5,
+          "unit": "TL",
+          "item": "Zimt"
+        },
+        {
+          "qty": 0.5,
+          "unit": "TL",
+          "item": "Kurkuma"
+        },
+        {
+          "qty": 1,
+          "unit": "TL",
+          "item": "Ingwer, frisch gerieben"
+        },
+        {
+          "qty": 1,
+          "unit": "EL",
+          "item": "Tomatenpüree"
+        },
+        {
+          "qty": 100,
+          "unit": "g",
+          "item": "braune oder grüne Linsen"
+        },
+        {
+          "qty": 400,
+          "unit": "g",
+          "item": "gehackte Tomaten aus der Dose"
+        },
+        {
+          "qty": 8,
+          "unit": "dl",
+          "item": "Gemüsebouillon"
+        },
+        {
+          "qty": 200,
+          "unit": "g",
+          "item": "Kichererbsen, gekocht und abgetropft"
+        },
+        {
+          "qty": 1,
+          "unit": "EL",
+          "item": "Zitronensaft"
+        },
+        {
+          "qty": 4,
+          "unit": "EL",
+          "item": "Peterli und Koriander, gehackt"
+        },
+        {
+          "qty": null,
+          "unit": "",
+          "item": "Salz, Pfeffer, Fladenbrot zum Servieren"
+        }
+      ],
+      "steps": [
+        "Zwiebel und Knoblauch fein hacken. Rüebli und Sellerie klein würfeln.",
+        "Alles im Olivenöl ca. 6 Minuten andünsten, bis die Zwiebel weich ist.",
+        "Kreuzkümmel, Zimt, Kurkuma, Ingwer und Tomatenpüree dazugeben und 1 Minute mitrösten, bis es duftet.",
+        "Linsen abspülen und mit Tomaten und Bouillon in die Pfanne geben. Aufkochen und zugedeckt bei kleiner Hitze ca. 25 Minuten köcheln, bis die Linsen weich sind.",
+        "Kichererbsen beigeben und offen 5 Minuten mitkochen. Zwei Schöpflöffel Suppe herausnehmen, pürieren und zurückgeben. So wird sie sämig.",
+        "Mit Zitronensaft, Salz und Pfeffer abschmecken. Mit den Kräutern bestreuen und mit warmem Fladenbrot servieren."
+      ],
+      "tip": "Am nächsten Tag schmeckt sie noch besser. Mit etwas Wasser aufwärmen und frische Zitrone darübergeben.",
+      "why": "Linsen und Kichererbsen liefern pflanzliches Eiweiss, Eisen und Nahrungsfasern. Das Vitamin C der Zitrone hilft, das Eisen aufzunehmen."
     }
   ]
 }
