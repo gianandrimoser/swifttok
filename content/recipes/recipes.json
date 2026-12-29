@@ -2660,6 +2660,231 @@
       ],
       "tip": "Am nächsten Tag schmeckt sie noch besser. Mit etwas Wasser aufwärmen und frische Zitrone darübergeben.",
       "why": "Linsen und Kichererbsen liefern pflanzliches Eiweiss, Eisen und Nahrungsfasern. Das Vitamin C der Zitrone hilft, das Eisen aufzunehmen."
+    },
+    {
+      "id": "wirzrouladen-pilz-reis-tomatensauce",
+      "title": "Wirzrouladen mit Pilz-Reis-Füllung in Paprika-Tomatensauce",
+      "diet": "vegan",
+      "time": "60 Min.",
+      "difficulty": "mittel",
+      "servings": 2,
+      "season": "Winter",
+      "featured": "2026-12-29",
+      "intro": "Aussen zarter Wirz, innen würziger Reis mit Champignons und Baumnüssen. Die Sauce schmort leise mit und schreit nach einem Stück Brot.",
+      "ingredients": [
+        {
+          "qty": 8,
+          "unit": "",
+          "item": "grosse Wirzblätter"
+        },
+        {
+          "qty": 80,
+          "unit": "g",
+          "item": "Langkornreis"
+        },
+        {
+          "qty": 200,
+          "unit": "g",
+          "item": "Champignons"
+        },
+        {
+          "qty": 30,
+          "unit": "g",
+          "item": "Baumnüsse"
+        },
+        {
+          "qty": 1,
+          "unit": "",
+          "item": "Zwiebel"
+        },
+        {
+          "qty": 2,
+          "unit": "",
+          "item": "Knoblauchzehen"
+        },
+        {
+          "qty": 3,
+          "unit": "EL",
+          "item": "Olivenöl"
+        },
+        {
+          "qty": 1,
+          "unit": "EL",
+          "item": "Sojasauce"
+        },
+        {
+          "qty": 1,
+          "unit": "TL",
+          "item": "Thymian, getrocknet"
+        },
+        {
+          "qty": 1,
+          "unit": "EL",
+          "item": "Tomatenpüree"
+        },
+        {
+          "qty": 1.5,
+          "unit": "TL",
+          "item": "Paprika, edelsüss"
+        },
+        {
+          "qty": 0.5,
+          "unit": "TL",
+          "item": "Paprika, geräuchert"
+        },
+        {
+          "qty": 400,
+          "unit": "g",
+          "item": "gehackte Tomaten aus der Dose"
+        },
+        {
+          "qty": 1.5,
+          "unit": "dl",
+          "item": "Gemüsebouillon"
+        },
+        {
+          "qty": 2,
+          "unit": "EL",
+          "item": "Peterli, gehackt"
+        },
+        {
+          "qty": null,
+          "unit": "",
+          "item": "Salz, Pfeffer, 1 Prise Zucker"
+        }
+      ],
+      "steps": [
+        "Reis in Salzwasser knapp weich kochen, abgiessen. Er gart später in der Sauce fertig.",
+        "Wirzblätter 3 Minuten in kochendem Salzwasser blanchieren, kalt abspülen und trocken tupfen. Die dicke Mittelrippe flach schneiden.",
+        "Zwiebel und Knoblauch fein hacken. Champignons klein würfeln, Baumnüsse grob hacken.",
+        "Die Hälfte der Zwiebel und des Knoblauchs in 2 EL Öl andünsten. Champignons beigeben und bei grosser Hitze braten, bis die Flüssigkeit verdampft ist und sie Farbe annehmen. Mit Sojasauce ablöschen.",
+        "Reis, Baumnüsse, Thymian und die Hälfte des Peterlis daruntermischen. Mit Salz und Pfeffer kräftig abschmecken.",
+        "Füllung auf die Blätter verteilen, die Seiten einschlagen und satt aufrollen.",
+        "In einer weiten Pfanne die restliche Zwiebel und den restlichen Knoblauch im übrigen Öl andünsten. Tomatenpüree und beide Paprika 1 Minute mitrösten. Tomaten und Bouillon dazugeben, mit Salz und Zucker würzen.",
+        "Rouladen mit der Naht nach unten in die Sauce legen. Zugedeckt bei kleiner Hitze ca. 25 Minuten schmoren. Mit dem restlichen Peterli bestreuen."
+      ],
+      "tip": "Aus dem Rest des Wirzes wird morgen ein Salat: fein hobeln, mit Zitrone und Salz verkneten und zehn Minuten ziehen lassen.",
+      "why": "Wirz liefert auch im Winter viel Vitamin C, die Baumnüsse bringen Omega-3-Fettsäuren mit."
+    },
+    {
+      "id": "chili-con-carne-schokolade-limette",
+      "title": "Chili con Carne mit dunkler Schokolade und Limettenrahm",
+      "diet": "fleisch",
+      "time": "60 Min.",
+      "difficulty": "einfach",
+      "servings": 2,
+      "season": "Winter",
+      "featured": "2026-12-29",
+      "intro": "Rauchig, dunkel und mit einem Geheimnis: Ein Stück Schokolade macht die Sauce rund. Perfekt für den Abend vor Silvester, weil man es nur noch köcheln lassen muss.",
+      "ingredients": [
+        {
+          "qty": 250,
+          "unit": "g",
+          "item": "Rindshackfleisch"
+        },
+        {
+          "qty": 1,
+          "unit": "",
+          "item": "Zwiebel"
+        },
+        {
+          "qty": 2,
+          "unit": "",
+          "item": "Knoblauchzehen"
+        },
+        {
+          "qty": 1,
+          "unit": "",
+          "item": "Rüebli"
+        },
+        {
+          "qty": 1,
+          "unit": "",
+          "item": "rote Peperoni (oder 150 g aus dem Glas)"
+        },
+        {
+          "qty": 1,
+          "unit": "EL",
+          "item": "Rapsöl"
+        },
+        {
+          "qty": 1,
+          "unit": "EL",
+          "item": "Tomatenpüree"
+        },
+        {
+          "qty": 1.5,
+          "unit": "TL",
+          "item": "Kreuzkümmel, gemahlen"
+        },
+        {
+          "qty": 1,
+          "unit": "TL",
+          "item": "Paprika, geräuchert"
+        },
+        {
+          "qty": 0.5,
+          "unit": "TL",
+          "item": "Oregano, getrocknet"
+        },
+        {
+          "qty": 0.5,
+          "unit": "TL",
+          "item": "Chiliflocken, nach Geschmack"
+        },
+        {
+          "qty": 400,
+          "unit": "g",
+          "item": "gehackte Tomaten aus der Dose"
+        },
+        {
+          "qty": 2,
+          "unit": "dl",
+          "item": "Rindsbouillon"
+        },
+        {
+          "qty": 240,
+          "unit": "g",
+          "item": "Kidneybohnen, gekocht und abgetropft"
+        },
+        {
+          "qty": 15,
+          "unit": "g",
+          "item": "dunkle Schokolade (mind. 70 %)"
+        },
+        {
+          "qty": 100,
+          "unit": "g",
+          "item": "Sauerrahm"
+        },
+        {
+          "qty": 1,
+          "unit": "",
+          "item": "Bio-Limette"
+        },
+        {
+          "qty": 2,
+          "unit": "EL",
+          "item": "Koriander oder Peterli, gehackt"
+        },
+        {
+          "qty": null,
+          "unit": "",
+          "item": "Salz, Pfeffer, Reis oder Brot zum Servieren"
+        }
+      ],
+      "steps": [
+        "Zwiebel und Knoblauch fein hacken. Rüebli und Peperoni klein würfeln.",
+        "Öl in einem schweren Topf stark erhitzen. Hackfleisch darin ca. 6 Minuten kräftig anbraten und erst rühren, wenn es unten braun ist. Herausnehmen.",
+        "Hitze reduzieren. Zwiebel, Knoblauch, Rüebli und Peperoni im selben Topf ca. 5 Minuten dünsten.",
+        "Tomatenpüree, Kreuzkümmel, Paprika, Oregano und Chiliflocken beigeben und 1 Minute mitrösten.",
+        "Fleisch, Tomaten und Bouillon dazugeben, aufkochen und halb zugedeckt bei kleiner Hitze 30 Minuten köcheln.",
+        "Bohnen beigeben und 10 Minuten offen weiterkochen, bis das Chili sämig ist.",
+        "Topf vom Herd nehmen, Schokolade darin schmelzen lassen. Mit Salz, Pfeffer und etwas Limettensaft abschmecken.",
+        "Sauerrahm mit etwas abgeriebener Limettenschale und wenig Saft verrühren. Chili mit einem Löffel Limettenrahm und den Kräutern servieren."
+      ],
+      "tip": "Gleich die doppelte Menge kochen: Aufgewärmt schmeckt es noch besser, und es lässt sich gut einfrieren.",
+      "why": "Rindfleisch und Bohnen liefern Eiweiss und Eisen, und die Bohnen bringen viele Nahrungsfasern mit."
     }
   ]
 }
