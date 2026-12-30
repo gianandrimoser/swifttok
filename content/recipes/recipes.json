@@ -2885,6 +2885,209 @@
       ],
       "tip": "Gleich die doppelte Menge kochen: Aufgewärmt schmeckt es noch besser, und es lässt sich gut einfrieren.",
       "why": "Rindfleisch und Bohnen liefern Eiweiss und Eisen, und die Bohnen bringen viele Nahrungsfasern mit."
+    },
+    {
+      "id": "safran-fischtopf-lauch-kartoffeln",
+      "title": "Safran-Fischtopf mit Lauch, Kartoffeln und Knoblauchtoast",
+      "diet": "fleisch",
+      "time": "40 Min.",
+      "difficulty": "einfach",
+      "servings": 2,
+      "season": "Winter",
+      "featured": "2026-12-30",
+      "intro": "Goldgelb, duftend und in einem einzigen Topf gemacht. Schmeckt nach Ferien am Meer und wärmt wie ein dicker Pullover.",
+      "ingredients": [
+        {
+          "qty": 300,
+          "unit": "g",
+          "item": "Fischfilet ohne Haut, z. B. Zander, Saibling oder Dorsch"
+        },
+        {
+          "qty": 300,
+          "unit": "g",
+          "item": "festkochende Kartoffeln"
+        },
+        {
+          "qty": 1,
+          "unit": "",
+          "item": "Lauch, ca. 200 g"
+        },
+        {
+          "qty": 1,
+          "unit": "",
+          "item": "Rüebli"
+        },
+        {
+          "qty": 3,
+          "unit": "",
+          "item": "Knoblauchzehen"
+        },
+        {
+          "qty": 2,
+          "unit": "EL",
+          "item": "Olivenöl"
+        },
+        {
+          "qty": 1,
+          "unit": "EL",
+          "item": "Tomatenpüree"
+        },
+        {
+          "qty": 1,
+          "unit": "dl",
+          "item": "trockener Weisswein (oder Bouillon mit 1 TL Zitronensaft)"
+        },
+        {
+          "qty": 5,
+          "unit": "dl",
+          "item": "Gemüsebouillon"
+        },
+        {
+          "qty": 1,
+          "unit": "Briefchen",
+          "item": "Safran"
+        },
+        {
+          "qty": 0.5,
+          "unit": "TL",
+          "item": "Fenchelsamen, zerstossen"
+        },
+        {
+          "qty": 1,
+          "unit": "",
+          "item": "Bio-Orange, 1 Streifen Schale"
+        },
+        {
+          "qty": 2,
+          "unit": "EL",
+          "item": "Halbrahm"
+        },
+        {
+          "qty": 4,
+          "unit": "Scheiben",
+          "item": "Baguette oder Ruchbrot"
+        },
+        {
+          "qty": 2,
+          "unit": "EL",
+          "item": "Peterli, gehackt"
+        },
+        {
+          "qty": null,
+          "unit": "",
+          "item": "Salz, Pfeffer"
+        }
+      ],
+      "steps": [
+        "Lauch in Ringe, Rüebli in feine Scheiben und Kartoffeln in 1,5 cm grosse Würfel schneiden. 2 Knoblauchzehen hacken, die dritte halbieren und beiseitelegen.",
+        "1 EL Öl in einem weiten Topf erwärmen. Lauch, Rüebli und gehackten Knoblauch ca. 5 Minuten weich dünsten.",
+        "Tomatenpüree und Fenchelsamen beigeben, 1 Minute mitrösten. Mit dem Wein ablöschen und fast ganz einkochen lassen.",
+        "Kartoffeln, Bouillon, Safran und Orangenschale dazugeben. Zugedeckt ca. 15 Minuten köcheln, bis die Kartoffeln knapp weich sind.",
+        "Fisch trocken tupfen, in 3 cm grosse Stücke schneiden und salzen. In den Topf legen und bei kleiner Hitze 4 bis 5 Minuten ziehen lassen, nicht mehr kochen.",
+        "Inzwischen Brot mit dem restlichen Öl beträufeln, im Ofen bei 200 °C oder in der Pfanne knusprig rösten und mit der halbierten Knoblauchzehe einreiben.",
+        "Orangenschale entfernen, Rahm sorgfältig unterziehen, abschmecken. Mit Peterli bestreuen und mit dem Knoblauchtoast servieren."
+      ],
+      "tip": "Der Fisch gart im heissen Sud fertig. Lieber eine Minute zu früh vom Herd nehmen als zu spät.",
+      "why": "Fisch liefert gut verdauliches Eiweiss, Lauch und Rüebli bringen Nahrungsfasern. Und Safran macht an grauen Tagen einfach gute Laune."
+    },
+    {
+      "id": "kuerbis-lasagne-ricotta-spinat",
+      "title": "Kürbis-Lasagne mit Ricotta, Spinat und Salbei",
+      "diet": "vegi",
+      "time": "70 Min.",
+      "difficulty": "mittel",
+      "servings": 2,
+      "season": "Winter",
+      "featured": "2026-12-30",
+      "intro": "Süsslicher Kürbis, cremiger Ricotta und oben eine Kruste, um deren Ecken man sich streitet. Perfekt, wenn Besuch kommt oder morgen niemand kochen will.",
+      "ingredients": [
+        {
+          "qty": 500,
+          "unit": "g",
+          "item": "Kürbis, z. B. Butternuss, gerüstet gewogen"
+        },
+        {
+          "qty": 2,
+          "unit": "EL",
+          "item": "Olivenöl"
+        },
+        {
+          "qty": 1,
+          "unit": "",
+          "item": "Zwiebel"
+        },
+        {
+          "qty": 1,
+          "unit": "",
+          "item": "Knoblauchzehe"
+        },
+        {
+          "qty": 150,
+          "unit": "g",
+          "item": "Blattspinat, frisch"
+        },
+        {
+          "qty": 200,
+          "unit": "g",
+          "item": "Ricotta"
+        },
+        {
+          "qty": 0.5,
+          "unit": "",
+          "item": "Bio-Zitrone, abgeriebene Schale"
+        },
+        {
+          "qty": 1.5,
+          "unit": "EL",
+          "item": "Butter"
+        },
+        {
+          "qty": 1.5,
+          "unit": "EL",
+          "item": "Mehl"
+        },
+        {
+          "qty": 3.5,
+          "unit": "dl",
+          "item": "Milch"
+        },
+        {
+          "qty": 1,
+          "unit": "Prise",
+          "item": "Muskatnuss"
+        },
+        {
+          "qty": 6,
+          "unit": "",
+          "item": "Lasagneblätter, ohne Vorkochen"
+        },
+        {
+          "qty": 60,
+          "unit": "g",
+          "item": "vegetarischer Hartkäse, z. B. würziger Bergkäse, gerieben"
+        },
+        {
+          "qty": 8,
+          "unit": "",
+          "item": "Salbeiblätter"
+        },
+        {
+          "qty": null,
+          "unit": "",
+          "item": "Salz, Pfeffer"
+        }
+      ],
+      "steps": [
+        "Ofen auf 200 °C vorheizen. Kürbis in 2 cm grosse Würfel schneiden, mit 1 EL Öl, Salz und Pfeffer mischen und auf einem Blech 25 Minuten rösten. Grob zerdrücken.",
+        "Zwiebel und Knoblauch hacken und im restlichen Öl weich dünsten. Spinat beigeben, zusammenfallen lassen, gut ausdrücken und hacken.",
+        "Spinat mit Ricotta und Zitronenschale mischen, mit Salz und Pfeffer würzen.",
+        "Butter in einer Pfanne schmelzen, Mehl darin 1 Minute dünsten. Milch unter Rühren dazugiessen, aufkochen und ca. 5 Minuten köcheln, bis die Sauce sämig ist. Mit Muskat und Salz würzen.",
+        "In eine kleine Gratinform wenig Sauce geben. Dann zweimal schichten: Lasagneblätter, Kürbis, Ricotta-Spinat, etwas Sauce. Mit Lasagneblättern und der restlichen Sauce abschliessen, Käse darüberstreuen.",
+        "Salbeiblätter in wenig Öl wenden und darauflegen. In der Ofenmitte ca. 30 Minuten goldbraun backen.",
+        "Vor dem Anschneiden 10 Minuten ruhen lassen, dann hält sie schön zusammen."
+      ],
+      "tip": "Lässt sich am Vortag schichten und im Kühlschrank aufbewahren. Direkt daraus braucht sie im Ofen etwa 10 Minuten länger.",
+      "why": "Kürbis und Spinat liefern viel Beta-Carotin, Ricotta und Käse bringen Eiweiss und Calcium mit."
     }
   ]
 }

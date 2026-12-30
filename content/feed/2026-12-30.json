@@ -1,0 +1,1863 @@
+{
+  "date": "2026-12-30",
+  "posts": [
+    {
+      "id": "2026-12-30-taylor-1",
+      "section": "taylor",
+      "type": "News",
+      "lang": "de",
+      "title": "Alle Ären in einer Glitzerbox: Taylors Geschenk für Musiker in Not",
+      "teaser": "Eine Schallplatte aus jeder Ära, eine davon signiert, verpackt in Mintgrün und Glitzer. Am Morgen der Grammys kommt Taylors Spende unter den Hammer.",
+      "readingMinutes": 3,
+      "blocks": [
+        {
+          "type": "image",
+          "src": "https://upload.wikimedia.org/wikipedia/commons/thumb/d/d6/2015-365-237_The_Unbreakable_Microgroove_%2820897700991%29.jpg/1280px-2015-365-237_The_Unbreakable_Microgroove_%2820897700991%29.jpg",
+          "alt": "Nahaufnahme einer Schallplatte",
+          "caption": "Rillen statt Stream: Symbolbild einer Schallplatte",
+          "credit": "Foto: cogdogblog, CC BY 2.0"
+        },
+        {
+          "type": "p",
+          "text": "Wer die Grammys am **7. Februar 2027** schaut, sieht am Abend die Kleider und die Pokale. Schon am Vormittag passiert in Los Angeles aber etwas, das leiser ist und mindestens so schön: die Auktion von **MusiCares**. Unter den Spenden ist ein Paket von Taylor."
+        },
+        {
+          "type": "h",
+          "text": "Was in der Box ist"
+        },
+        {
+          "type": "p",
+          "text": "Taylor gibt **ein Vinyl-Album aus jeder ihrer Ären**, dazu ein signiertes Exemplar von *The Life of a Showgirl*. Alles steckt in einem mintgrünen Glitzerkoffer. Das Auktionshaus Julien’s schätzt das Set auf **800 bis 1200 Dollar**."
+        },
+        {
+          "type": "p",
+          "text": "Das klingt nach erstaunlich wenig. Schätzungen bei solchen Auktionen sind aber nur ein Ausgangspunkt, und mindestens ein Medienbericht geht davon aus, dass am Ende mehr herauskommt."
+        },
+        {
+          "type": "facts",
+          "items": [
+            {
+              "label": "Auktion",
+              "value": "Sonntag, 7. Februar 2027, 19 Uhr Schweizer Zeit"
+            },
+            {
+              "label": "Wo",
+              "value": "Julien’s in Gardena bei Los Angeles und online"
+            },
+            {
+              "label": "Erlös",
+              "value": "geht vollständig an MusiCares"
+            },
+            {
+              "label": "Am Abend danach",
+              "value": "69. Grammys, «Showgirl» ist als Album des Jahres nominiert"
+            }
+          ]
+        },
+        {
+          "type": "h",
+          "text": "Wer sonst noch etwas hergibt"
+        },
+        {
+          "type": "list",
+          "items": [
+            "**Paul McCartney:** ein signiertes Exemplar seines Buchs *The Lyrics*, 8000 bis 12’000 Dollar",
+            "**Robert Smith** von The Cure: sein Bass-Prototyp von der Tour 2007/08, ebenfalls 8000 bis 12’000 Dollar",
+            "**Olivia Rodrigo:** eine signierte Fender Jazzmaster in Violett mit Glitzer, 3000 bis 5000 Dollar",
+            "**Sabrina Carpenter:** das orange Outfit aus dem Video zu «Manchild», 800 bis 1200 Dollar"
+          ],
+          "ordered": false
+        },
+        {
+          "type": "p",
+          "text": "Laut Veranstalter kommen im Januar noch weitere Stücke dazu."
+        },
+        {
+          "type": "youtube",
+          "id": "z1ly34f0Hus",
+          "caption": "Schon früher dabei: eine von Taylor signierte Gitarre an einer MusiCares-Auktion (Associated Press, 1 Minute)"
+        },
+        {
+          "type": "h",
+          "text": "Wofür das Geld ist"
+        },
+        {
+          "type": "p",
+          "text": "MusiCares wurde 1989 von der Recording Academy gegründet, also von den Leuten hinter den Grammys. Die Organisation hilft Menschen aus der Musikbranche, wenn es schwierig wird: bei Krankheit, psychischen Problemen, Sucht, Geldsorgen oder nach Katastrophen. Gemeint sind nicht nur Stars, sondern auch all jene, die sonst niemand kennt, etwa Bühnentechnik, Tourcrew oder Studiomusiker."
+        },
+        {
+          "type": "callout",
+          "text": "**Gut zu wissen:** Zwei Tage vorher, am 5. Februar, ehrt MusiCares an einer Gala die Band U2 als «Persons of the Year»."
+        }
+      ],
+      "sources": [
+        {
+          "title": "Julien’s Auctions – 2027 MusiCares Charity Relief Auction",
+          "url": "https://www.juliensauctions.com/en/articles/the-cure-paul-mccartney-taylor-swift-2027-musicares-charity-relief-auction"
+        },
+        {
+          "title": "MyNewsLA – Taylor Swift, Olivia Rodrigo, The Cure Donate Items (21. Dez. 2026)",
+          "url": "https://mynewsla.com/hollywood/2026/12/21/taylor-swift-olivia-rodrigo-the-cure-donate-items-for-2027-musicares-auction/"
+        },
+        {
+          "title": "Yahoo – Bericht zur Spende (29. Dez. 2026)",
+          "url": "https://www.yahoo.com/entertainment/celebrity/articles/taylor-swift-personal-news-emerges-190030121.html"
+        },
+        {
+          "title": "Wikimedia Commons – 2015-365-237 The Unbreakable Microgroove (20897700991).jpg",
+          "url": "https://commons.wikimedia.org/wiki/File:2015-365-237_The_Unbreakable_Microgroove_%2820897700991%29.jpg"
+        },
+        {
+          "title": "YouTube – Schon früher dabei: eine von Taylor signierte Gitarre an einer MusiCares-Auktion (Associated Press, 1 Minute)",
+          "url": "https://www.youtube.com/watch?v=z1ly34f0Hus"
+        }
+      ]
+    },
+    {
+      "id": "2026-12-30-taylor-2",
+      "section": "taylor",
+      "type": "Interview",
+      "lang": "en",
+      "title": "“Violent chess”, sourdough and a friend without a phone",
+      "teaser": "Jimmy Fallon rarely lets one guest take over the entire sofa. In October 2025 he made an exception, and Taylor was in gloriously talkative form.",
+      "readingMinutes": 5,
+      "blocks": [
+        {
+          "type": "youtube",
+          "id": "bodBPjbVsgU",
+          "caption": "The complete conversation (The Tonight Show, 52 minutes)"
+        },
+        {
+          "type": "p",
+          "text": "Late-night interviews are usually brisk affairs: one anecdote, one clip, thank you and goodnight. On **6 October 2025**, three days after *The Life of a Showgirl* came out, the *Tonight Show* tore up that formula and handed Taylor most of the hour. One newspaper reported it as the longest guest segment in the programme’s history."
+        },
+        {
+          "type": "image",
+          "src": "https://upload.wikimedia.org/wikipedia/commons/thumb/4/46/National_Broadcasting_Company_Door_%2823469786498%29.jpg/1280px-National_Broadcasting_Company_Door_%2823469786498%29.jpg",
+          "alt": "The entrance to the NBC building at Rockefeller Center",
+          "caption": "The NBC building at Rockefeller Center, home of the Tonight Show",
+          "credit": "Photo: Billie Grace Ward, CC BY 2.0"
+        },
+        {
+          "type": "h",
+          "text": "Poet versus showgirl"
+        },
+        {
+          "type": "p",
+          "text": "Her neatest observation concerns the distance between two albums. *The Tortured Poets Department*, she says, was raw and dense; its successor is sassy and playful. She had been nursing the new one in silence:"
+        },
+        {
+          "type": "quote",
+          "text": "This was a surprise and secret I’ve been carrying around for a year.",
+          "by": "Taylor Swift on The Life of a Showgirl"
+        },
+        {
+          "type": "youtube",
+          "id": "ocvfJBizjLg",
+          "caption": "The two eras compared (The Tonight Show, Short)",
+          "short": true
+        },
+        {
+          "type": "h",
+          "text": "The Super Bowl question"
+        },
+        {
+          "type": "p",
+          "text": "Rumour had it that she had turned down the halftime show in a quarrel over who would own the footage. Not so, she said, and offered a far more disarming explanation. During the season she is simply too absorbed in watching her fiancé play:"
+        },
+        {
+          "type": "quote",
+          "text": "I am in love with a guy who plays that sport. The whole season, I am locked in.",
+          "by": "Taylor Swift"
+        },
+        {
+          "type": "p",
+          "text": "She then supplied what may be the best two-word definition of the game from a recent convert: it is “violent chess”, played by “gladiators without swords”."
+        },
+        {
+          "type": "h",
+          "text": "Two smaller joys"
+        },
+        {
+          "type": "list",
+          "items": [
+            "**Ed Sheeran** learned of her engagement from Instagram like everybody else. “He doesn’t have a phone!” she protested. “It’s eccentric.”",
+            "**Bread.** Her baking has reached the stage where self-restraint is required: “I have to actually stop myself from talking about bread at parties.”"
+          ],
+          "ordered": false
+        },
+        {
+          "type": "h",
+          "text": "A line worth keeping"
+        },
+        {
+          "type": "p",
+          "text": "Reviews of the album had been mixed, and she might have been defensive. Instead she sounded almost serene. An entertainer’s job, she argued, is to act as a mirror, and what listeners see in it depends largely on what they happen to be living through."
+        },
+        {
+          "type": "youtube",
+          "id": "D948WLZGsQA",
+          "caption": "How the “Fate of Ophelia” video became an Eras Tour reunion (10 minutes)"
+        },
+        {
+          "type": "callout",
+          "text": "**Word of the day:** *disarming* describes something so charming or candid that you forget to be suspicious. Example: “a disarming smile”."
+        }
+      ],
+      "sources": [
+        {
+          "title": "Deseret News – Taylor Swift on The Tonight Show (7 Oct 2025)",
+          "url": "https://www.deseret.com/entertainment/2025/10/07/taylor-swift-on-the-tonight-show-starring-jimmy-fallon"
+        },
+        {
+          "title": "Salon – Taylor Swift opens up on The Tonight Show",
+          "url": "https://www.salon.com/2025/10/07/taylor-swift-opens-up-about-her-spiciest-album-on-the-tonight-show"
+        },
+        {
+          "title": "The Express Tribune – 45-minute interview sets show record",
+          "url": "https://tribune.com.pk/story/2571092/taylor-swift-sets-the-tonight-show-starring-jimmy-fallon-record-with-45-minute-interview"
+        },
+        {
+          "title": "YouTube – The complete conversation (The Tonight Show, 52 minutes)",
+          "url": "https://www.youtube.com/watch?v=bodBPjbVsgU"
+        },
+        {
+          "title": "Wikimedia Commons – National Broadcasting Company Door (23469786498).jpg",
+          "url": "https://commons.wikimedia.org/wiki/File:National_Broadcasting_Company_Door_%2823469786498%29.jpg"
+        },
+        {
+          "title": "YouTube – The two eras compared (The Tonight Show, Short)",
+          "url": "https://www.youtube.com/watch?v=ocvfJBizjLg"
+        },
+        {
+          "title": "YouTube – How the “Fate of Ophelia” video became an Eras Tour reunion (10 minutes)",
+          "url": "https://www.youtube.com/watch?v=D948WLZGsQA"
+        }
+      ]
+    },
+    {
+      "id": "2026-12-30-taylor-3",
+      "section": "taylor",
+      "type": "Lyrics-Analyse",
+      "lang": "fr",
+      "title": "« champagne problems » : la bouteille que personne n’ouvre",
+      "teaser": "C’est bientôt le Nouvel An et on parle de champagne. Mais dans cette chanson, la fête s’arrête avant de commencer.",
+      "readingMinutes": 4,
+      "blocks": [
+        {
+          "type": "youtube",
+          "id": "wMpqCRF7TKg",
+          "caption": "« champagne problems », la vidéo officielle avec les paroles (4 minutes)"
+        },
+        {
+          "type": "p",
+          "text": "Demain soir, beaucoup de bouteilles vont faire « pop ! ». Dans la chanson de Taylor, la bouteille est là aussi. Mais personne n’a envie de boire."
+        },
+        {
+          "type": "h",
+          "text": "L’histoire"
+        },
+        {
+          "type": "p",
+          "text": "Deux jeunes se connaissent depuis l’université. Ils s’aiment depuis longtemps. Un soir, pendant une fête de Noël, il veut lui demander de l’épouser. Il a acheté du champagne. Il a même la bague de sa mère dans la poche."
+        },
+        {
+          "type": "p",
+          "text": "Mais elle dit non. Elle ne se sent pas prête. Dans ses notes pour l’album *evermore*, Taylor explique que les deux amoureux avaient « des projets très différents pour la même soirée »."
+        },
+        {
+          "type": "h",
+          "text": "Une expression à double sens"
+        },
+        {
+          "type": "p",
+          "text": "En anglais, des *champagne problems* sont de **petits problèmes de gens riches**. Par exemple : « J’ai deux invitations le même soir ! » Ce ne sont pas de vrais malheurs."
+        },
+        {
+          "type": "p",
+          "text": "Ici, le titre est ironique. Pour les autres, c’est peut-être un petit drame. Pour elle et pour lui, c’est un vrai chagrin."
+        },
+        {
+          "type": "callout",
+          "text": "**Petit jeu de mots :** en anglais, *to buy something* veut dire « acheter », mais aussi « croire ». Il a **acheté** le champagne, et il a **cru** à leur histoire. Un seul verbe raconte tout."
+        },
+        {
+          "type": "h",
+          "text": "Pourquoi elle nous touche"
+        },
+        {
+          "type": "p",
+          "text": "Elle ne cherche pas d’excuse. Elle prend la faute sur elle. À la fin, elle lui souhaite même de rencontrer une autre femme, quelqu’un qui sera là pour lui. C’est triste, mais c’est aussi très généreux."
+        },
+        {
+          "type": "p",
+          "text": "Musicalement, tout reste simple : un piano, une guitare douce, puis un chœur. La voix monte seulement dans le pont, la partie que tout le monde crie en concert."
+        },
+        {
+          "type": "youtube",
+          "id": "l7_BQZaWo2c",
+          "caption": "Taylor parle de l’écriture de la chanson (Short)",
+          "short": true
+        },
+        {
+          "type": "h",
+          "text": "Presque huit minutes d’applaudissements"
+        },
+        {
+          "type": "image",
+          "src": "https://upload.wikimedia.org/wikipedia/commons/8/88/Taylor_Swift_Eras_08092023-581_%281%29.jpg",
+          "alt": "Taylor Swift en robe bleue sur scène à Los Angeles",
+          "caption": "Los Angeles, août 2023, pendant la partie « folklore »",
+          "credit": "Photo : Paolo Villaneuva, CC BY 2.0"
+        },
+        {
+          "type": "p",
+          "text": "Pendant l’Eras Tour, le public applaudissait longtemps après cette chanson. Le record date d’août 2023, à Los Angeles : **presque huit minutes** sans arrêt. Taylor était très émue. Elle a dit que c’était « profondément anormal et magnifique »."
+        },
+        {
+          "type": "youtube",
+          "id": "NCiDFweGe-s",
+          "caption": "La chanson et la longue ovation à Los Angeles (vidéo de fan, 12 minutes)"
+        },
+        {
+          "type": "facts",
+          "items": [
+            {
+              "label": "Album",
+              "value": "evermore (décembre 2020)"
+            },
+            {
+              "label": "Écrite avec",
+              "value": "Joe Alwyn, sous le nom de William Bowery"
+            },
+            {
+              "label": "Produite avec",
+              "value": "Aaron Dessner"
+            }
+          ]
+        },
+        {
+          "type": "callout",
+          "text": "**Mot du jour :** *une bague* se porte au doigt. *Une blague*, avec un L, fait rire. Attention à ne pas les confondre le soir du 31 !"
+        }
+      ],
+      "sources": [
+        {
+          "title": "Wikipedia – Champagne Problems (Taylor Swift song)",
+          "url": "https://en.wikipedia.org/wiki/Champagne_Problems_(Taylor_Swift_song)"
+        },
+        {
+          "title": "Songfacts – Champagne Problems",
+          "url": "https://www.songfacts.com/facts/taylor-swift/champagne-problems"
+        },
+        {
+          "title": "Yahoo – Lyrics about a rejected proposal",
+          "url": "https://www.yahoo.com/lifestyle/taylor-swifts-champagne-problems-lyrics-062000649.html"
+        },
+        {
+          "title": "Entertainment Tonight – Nearly 8-minute standing ovation (9 août 2023)",
+          "url": "https://www.etonline.com/taylor-swift-appears-emotional-during-nearly-8-minute-standing-ovation-on-la-eras-tour-stop-209443"
+        },
+        {
+          "title": "YouTube – « champagne problems », la vidéo officielle avec les paroles (4 minutes)",
+          "url": "https://www.youtube.com/watch?v=wMpqCRF7TKg"
+        },
+        {
+          "title": "YouTube – Taylor parle de l’écriture de la chanson (Short)",
+          "url": "https://www.youtube.com/watch?v=l7_BQZaWo2c"
+        },
+        {
+          "title": "Wikimedia Commons – Taylor Swift Eras 08092023-581 (1).jpg",
+          "url": "https://commons.wikimedia.org/wiki/File:Taylor_Swift_Eras_08092023-581_%281%29.jpg"
+        },
+        {
+          "title": "YouTube – La chanson et la longue ovation à Los Angeles (vidéo de fan, 12 minutes)",
+          "url": "https://www.youtube.com/watch?v=NCiDFweGe-s"
+        }
+      ]
+    },
+    {
+      "id": "2026-12-30-taylor-4",
+      "section": "taylor",
+      "type": "Lesetext",
+      "lang": "en",
+      "title": "Three songs, one summer, and a boy who should have known better",
+      "teaser": "“cardigan”, “august” and “betty” tell the same story from three sides. Listen in the right order and folklore turns into a novella.",
+      "readingMinutes": 5,
+      "blocks": [
+        {
+          "type": "image",
+          "src": "https://upload.wikimedia.org/wikipedia/commons/thumb/7/77/%22Swiftcouver%22_sign_%22Cardigan%22.jpg/1280px-%22Swiftcouver%22_sign_%22Cardigan%22.jpg",
+          "alt": "Light-up letters spelling CARDIGAN by the water in Vancouver",
+          "caption": "Vancouver spelled it out for the final Eras Tour shows, November 2024",
+          "credit": "Photo: JazzHandsIncarnate, CC BY-SA 4.0"
+        },
+        {
+          "type": "p",
+          "text": "Hidden inside *folklore* is a tiny work of fiction. Three of its songs share a cast of teenagers, a porch and a grievance. Taylor never labels them as a set; you have to notice that the people in one song keep wandering into another."
+        },
+        {
+          "type": "h",
+          "text": "The cast"
+        },
+        {
+          "type": "list",
+          "items": [
+            "**Betty**, who has been hurt and remembers everything",
+            "**James**, seventeen, sorry, and not especially good at explaining himself",
+            "**The girl from August**, who is never named in the song",
+            "**Inez**, who gossips"
+          ],
+          "ordered": false
+        },
+        {
+          "type": "p",
+          "text": "James, Inez and Betty are borrowed names: they belong to the daughters of Taylor’s friends Blake Lively and Ryan Reynolds."
+        },
+        {
+          "type": "h",
+          "text": "One: “cardigan”"
+        },
+        {
+          "type": "p",
+          "text": "Betty speaks first, and she speaks from a distance. Years seem to have passed. What lingers is a sensation: being picked up again, like an old cardigan someone had forgotten under a bed. It is the wisest of the three songs, precisely because its narrator is no longer in the middle of things."
+        },
+        {
+          "type": "youtube",
+          "id": "uvssTJZckec",
+          "caption": "“cardigan”, the Long Pond studio version (4 minutes)"
+        },
+        {
+          "type": "h",
+          "text": "Two: “august”"
+        },
+        {
+          "type": "p",
+          "text": "Then the other girl, whom a lazier writer would have made the villain. Taylor went out of her way to defend her, and privately gave her a name, Augusta or Augustine:"
+        },
+        {
+          "type": "quote",
+          "text": "She seems like she’s a bad girl, but really she’s not. She’s a sensitive person who really fell for him.",
+          "by": "Taylor Swift, The Long Pond Studio Sessions"
+        },
+        {
+          "type": "p",
+          "text": "For James it was a summer. For her it was the whole thing. That imbalance is where the song hurts."
+        },
+        {
+          "type": "youtube",
+          "id": "DEMDWIqed2Q",
+          "caption": "“august”, the Long Pond studio version (4 minutes)"
+        },
+        {
+          "type": "h",
+          "text": "Three: “betty”"
+        },
+        {
+          "type": "p",
+          "text": "Last comes James on the doorstep, rehearsing an apology, with a harmonica for company. The chorus came from Joe Alwyn: Taylor overheard him singing it, fully formed, in another room during lockdown. She took the song to the **Grand Ole Opry House** in September 2020, her first country awards performance in seven years."
+        },
+        {
+          "type": "image",
+          "src": "https://upload.wikimedia.org/wikipedia/commons/thumb/0/0c/Grand_Ole_Opry_House_2022a.jpg/1280px-Grand_Ole_Opry_House_2022a.jpg",
+          "alt": "The Grand Ole Opry House in Nashville",
+          "caption": "The Grand Ole Opry House in Nashville",
+          "credit": "Photo: Antony-22, CC BY-SA 4.0"
+        },
+        {
+          "type": "youtube",
+          "id": "orXAg5dIMa8",
+          "caption": "“betty” live at the ACM Awards 2020 (5 minutes)"
+        },
+        {
+          "type": "h",
+          "text": "So does she forgive him?"
+        },
+        {
+          "type": "p",
+          "text": "The songs leave the door ajar. Their author does not. “In my head, I think Betty and James ended up together,” Taylor says, before adding, with feeling, that “he really put her through it”."
+        },
+        {
+          "type": "callout",
+          "text": "**Try this tonight:** play them in the order *august*, *betty*, *cardigan*. That is roughly how the events unfold, and by the end the cardigan sounds quite different."
+        }
+      ],
+      "sources": [
+        {
+          "title": "Wikipedia – Betty (Taylor Swift song)",
+          "url": "https://en.wikipedia.org/wiki/Betty_(Taylor_Swift_song)"
+        },
+        {
+          "title": "Wikipedia – August (song)",
+          "url": "https://en.wikipedia.org/wiki/August_(song)"
+        },
+        {
+          "title": "Capital FM – Who “august” is about",
+          "url": "https://capitalfm.com/artists/taylor-swift/august-lyrics-meaning-about-who"
+        },
+        {
+          "title": "Yahoo – How the Betty–James love triangle ends",
+          "url": "https://www.yahoo.com/lifestyle/taylor-swift-just-revealed-betty-150906657.html"
+        },
+        {
+          "title": "Wikimedia Commons – \"Swiftcouver\" sign \"Cardigan\".jpg",
+          "url": "https://commons.wikimedia.org/wiki/File:%22Swiftcouver%22_sign_%22Cardigan%22.jpg"
+        },
+        {
+          "title": "YouTube – “cardigan”, the Long Pond studio version (4 minutes)",
+          "url": "https://www.youtube.com/watch?v=uvssTJZckec"
+        },
+        {
+          "title": "YouTube – “august”, the Long Pond studio version (4 minutes)",
+          "url": "https://www.youtube.com/watch?v=DEMDWIqed2Q"
+        },
+        {
+          "title": "Wikimedia Commons – Grand Ole Opry House 2022a.jpg",
+          "url": "https://commons.wikimedia.org/wiki/File:Grand_Ole_Opry_House_2022a.jpg"
+        },
+        {
+          "title": "YouTube – “betty” live at the ACM Awards 2020 (5 minutes)",
+          "url": "https://www.youtube.com/watch?v=orXAg5dIMa8"
+        }
+      ]
+    },
+    {
+      "id": "2026-12-30-onedirection-1",
+      "section": "onedirection",
+      "type": "In Erinnerung an Liam",
+      "lang": "de",
+      "title": "Ein Anruf im Fitnessstudio: wie Liams erstes Solo-Lied entstand",
+      "teaser": "Eigentlich wollte Liam nach der Band nur noch für andere schreiben. Dann klingelte in Los Angeles das Telefon, und am anderen Ende hiess es: Komm sofort nach London.",
+      "readingMinutes": 4,
+      "blocks": [
+        {
+          "type": "youtube",
+          "id": "VzOwFPSY9Jo",
+          "caption": "Liams erster Auftritt mit dem Lied, bei Graham Norton im Mai 2017 (3 Minuten)"
+        },
+        {
+          "type": "p",
+          "text": "Von allen fünf war Liam der Letzte, der ein eigenes Lied herausbrachte. Das war kein Zufall. Er hatte gar nicht vor, allein auf einer Bühne zu stehen:"
+        },
+        {
+          "type": "quote",
+          "text": "I wasn’t going to do a solo venture. I was just going to go into songwriting and carry on and do that.",
+          "by": "Liam Payne im Gespräch mit Billboard, 2017"
+        },
+        {
+          "type": "p",
+          "text": "Auf Deutsch: Er wollte einfach Lieder schreiben und damit weitermachen. Wer weiss, wie viele Songs von One Direction seinen Namen tragen, versteht das sofort."
+        },
+        {
+          "type": "h",
+          "text": "Dann rief Ed an"
+        },
+        {
+          "type": "p",
+          "text": "Liam war in Los Angeles im Fitnessstudio, als die Nachricht kam, er müsse *jetzt* nach London. **Ed Sheeran** hatte ein Lied für ihn. Liam flog hin. Gebucht waren vier Stunden, verteilt auf zwei Tage. Gebraucht haben sie laut Liam **dreissig Minuten**."
+        },
+        {
+          "type": "quote",
+          "text": "I feel so blessed and so lucky he wanted to write a song for me.",
+          "by": "Liam über Ed Sheeran, BBC Radio 1"
+        },
+        {
+          "type": "youtube",
+          "id": "GXUqEf7LZBk",
+          "caption": "Liam erzählt von der Zusammenarbeit mit Ed (SiriusXM, 2 Minuten)"
+        },
+        {
+          "type": "h",
+          "text": "Vom Bauchgefühl in die Top Ten"
+        },
+        {
+          "type": "p",
+          "text": "**«Strip That Down»** erschien am 19. Mai 2017. Wer genau hinhört, erkennt im Hintergrund Eds Stimme und in der Melodie ein Stück aus Shaggys «It Wasn’t Me». Aus dem halbstündigen Experiment wurde ein Welthit: Platz 3 in Grossbritannien, Platz 10 in den USA, über elf Millionen verkaufte Einheiten."
+        },
+        {
+          "type": "image",
+          "src": "https://upload.wikimedia.org/wikipedia/commons/thumb/2/2d/Rita_Ora_and_Liam_Payne_performing_at_the_BRIT_Awards_2018_%2845024853655%29.jpg/1280px-Rita_Ora_and_Liam_Payne_performing_at_the_BRIT_Awards_2018_%2845024853655%29.jpg",
+          "alt": "Rita Ora und Liam Payne auf der Bühne der BRIT Awards",
+          "caption": "Ein Jahr später: Liam mit Rita Ora an den BRIT Awards, Februar 2018",
+          "credit": "Foto: David C. Jones, CC BY 2.0"
+        },
+        {
+          "type": "h",
+          "text": "Und die Zeile über die Band?"
+        },
+        {
+          "type": "p",
+          "text": "Im Lied singt Liam davon, dass er früher in einer Gruppe war und jetzt frei ist. Manche hörten darin einen Seitenhieb. Liam war das wichtig genug, um es richtigzustellen: Er habe es **nie negativ gemeint**. Bei BBC Radio 1 schwärmte er sogar von Nialls «Slow Hands» und freute sich, dass alle ihren «eigenen kleinen Musiktraum» leben."
+        },
+        {
+          "type": "youtube",
+          "id": "vSW2M-BB1NE",
+          "caption": "Das offizielle Video mit Quavo (4 Minuten)"
+        },
+        {
+          "type": "p",
+          "text": "Als er im Oktober 2024 starb, stieg das Lied in Grossbritannien noch einmal in die Charts ein. So viele Menschen wollten seine Stimme hören."
+        },
+        {
+          "type": "callout",
+          "text": "**Für dich, Liam:** Danke für den Mut, doch noch ans Mikrofon zu gehen. Heute Abend drehen wir laut auf."
+        }
+      ],
+      "sources": [
+        {
+          "title": "American Songwriter – How Liam Payne Embraced His Freedom",
+          "url": "https://americansongwriter.com/how-liam-payne-embraced-his-freedom-from-one-direction-on-strip-that-down"
+        },
+        {
+          "title": "CelebMix – Liam Payne bei Nick Grimshaw",
+          "url": "https://celebmix.com/liam-payne-talks-new-song-bbc-1-nick-grimshaw/"
+        },
+        {
+          "title": "Songfacts – Strip That Down",
+          "url": "https://www.songfacts.com/facts/liam-payne/strip-that-down"
+        },
+        {
+          "title": "Wikipedia – Strip That Down",
+          "url": "https://en.wikipedia.org/wiki/Strip_That_Down"
+        },
+        {
+          "title": "YouTube – Liams erster Auftritt mit dem Lied, bei Graham Norton im Mai 2017 (3 Minuten)",
+          "url": "https://www.youtube.com/watch?v=VzOwFPSY9Jo"
+        },
+        {
+          "title": "YouTube – Liam erzählt von der Zusammenarbeit mit Ed (SiriusXM, 2 Minuten)",
+          "url": "https://www.youtube.com/watch?v=GXUqEf7LZBk"
+        },
+        {
+          "title": "Wikimedia Commons – Rita Ora and Liam Payne performing at the BRIT Awards 2018 (45024853655).jpg",
+          "url": "https://commons.wikimedia.org/wiki/File:Rita_Ora_and_Liam_Payne_performing_at_the_BRIT_Awards_2018_%2845024853655%29.jpg"
+        },
+        {
+          "title": "YouTube – Das offizielle Video mit Quavo (4 Minuten)",
+          "url": "https://www.youtube.com/watch?v=vSW2M-BB1NE"
+        }
+      ]
+    },
+    {
+      "id": "2026-12-30-onedirection-2",
+      "section": "onedirection",
+      "type": "Interview",
+      "lang": "en",
+      "title": "Niall, ten chicken wings and a baby called Niall",
+      "teaser": "He came to promote a record. He left with trembling hands, a soaked shirt and the news that a child had been named after him, thanks to Liam.",
+      "readingMinutes": 4,
+      "blocks": [
+        {
+          "type": "youtube",
+          "id": "QnoG0a7dZk8",
+          "caption": "Niall on Hot Ones, the full episode (First We Feast, 26 minutes)"
+        },
+        {
+          "type": "p",
+          "text": "The premise of *Hot Ones* is a small act of cruelty. Host Sean Evans asks unusually well-researched questions; the guest answers while eating chicken wings, each doused in a fiercer sauce than the last. For **St Patrick’s Day 2023**, the show summoned an Irishman."
+        },
+        {
+          "type": "p",
+          "text": "Beforehand Niall was philosophical. It makes for “better TV”, he reasoned, when guests sweat and their noses run. He would shortly be putting this theory to the test."
+        },
+        {
+          "type": "image",
+          "src": "https://upload.wikimedia.org/wikipedia/commons/8/81/Homemade_buffalo_wings.jpg",
+          "alt": "A plate of buffalo chicken wings",
+          "caption": "Harmless-looking: a plate of home-made buffalo wings",
+          "credit": "Photo: stef yau, CC BY 2.0"
+        },
+        {
+          "type": "h",
+          "text": "Would he have picked himself?"
+        },
+        {
+          "type": "p",
+          "text": "Niall had just become a coach on *The Voice*, so Evans posed the obvious question. If the boy who auditioned for *The X Factor* in 2010 sang behind his chair, would he turn round?"
+        },
+        {
+          "type": "quote",
+          "text": "I wouldn’t have turned. […] I’d turn for me now! I’ve learned a lot.",
+          "by": "Niall Horan"
+        },
+        {
+          "type": "h",
+          "text": "The Liam moment"
+        },
+        {
+          "type": "p",
+          "text": "Liam had sat in the same chair years earlier. Asked then which bandmate he would choose for a drink, he named Niall as his favourite person “to grab a cheeky beer with”. A pregnant member of the production team overheard the phrase and could not get it out of her head. Her firstborn is called **Niall**."
+        },
+        {
+          "type": "p",
+          "text": "“That’s amazing!” said the original. Reminded of another of Liam’s stories, a prank that had revealed his number plate, he took the lawyerly route: “No comment, your honour.”"
+        },
+        {
+          "type": "youtube",
+          "id": "S6QHLpgjfbY",
+          "caption": "Every wing, every facial expression (First We Feast, Short)",
+          "short": true
+        },
+        {
+          "type": "h",
+          "text": "The last wing"
+        },
+        {
+          "type": "p",
+          "text": "By the closing sauces his hands were shaking and he was apologising for the state of his shirt. He finished all the same. In between, he found the breath to name his pub song of choice, “The Fields of Athenry”, and to credit the songwriter Damien Rice as an influence. His verdict on the whole ordeal has a pleasing modesty:"
+        },
+        {
+          "type": "quote",
+          "text": "This is not as easy as it looks.",
+          "by": "Niall Horan"
+        },
+        {
+          "type": "image",
+          "src": "https://upload.wikimedia.org/wikipedia/commons/b/b0/Niall_Horan_on_iHeartRadio_Canada_in_2023_%282%29.png",
+          "alt": "Niall Horan during a radio interview in 2023",
+          "caption": "Fully recovered: Niall at iHeartRadio Canada, June 2023",
+          "credit": "Photo: iHeartRadioCA, CC BY 3.0"
+        },
+        {
+          "type": "h",
+          "text": "Hungry for more?"
+        },
+        {
+          "type": "youtube",
+          "id": "Ep7ycG92G0o",
+          "caption": "Something gentler: Niall compares British and Irish snacks (LADbible, 11 minutes)"
+        },
+        {
+          "type": "callout",
+          "text": "**Expression of the day:** a *cheeky* drink is one you were not strictly supposed to have. The British apply the word to almost any small indulgence."
+        }
+      ],
+      "sources": [
+        {
+          "title": "The A.V. Club – Niall Horan on Hot Ones (16 March 2023)",
+          "url": "https://www.avclub.com/niall-horan-hot-ones-interview-one-direction-the-voice-1850233024"
+        },
+        {
+          "title": "Hits 97.3 / ABC Audio – “This is not as easy as it looks”",
+          "url": "https://www.hits973.com/news/this-is-not-easy-it/IDLETIU4F5OVF2ULJNP4KGQHZM"
+        },
+        {
+          "title": "Talent Recap – Niall Horan answers burning questions",
+          "url": "https://talentrecap.com/?p=202911"
+        },
+        {
+          "title": "YouTube – Niall on Hot Ones, the full episode (First We Feast, 26 minutes)",
+          "url": "https://www.youtube.com/watch?v=QnoG0a7dZk8"
+        },
+        {
+          "title": "Wikimedia Commons – Homemade buffalo wings.jpg",
+          "url": "https://commons.wikimedia.org/wiki/File:Homemade_buffalo_wings.jpg"
+        },
+        {
+          "title": "YouTube – Every wing, every facial expression (First We Feast, Short)",
+          "url": "https://www.youtube.com/watch?v=S6QHLpgjfbY"
+        },
+        {
+          "title": "Wikimedia Commons – Niall Horan on iHeartRadio Canada in 2023 (2).png",
+          "url": "https://commons.wikimedia.org/wiki/File:Niall_Horan_on_iHeartRadio_Canada_in_2023_%282%29.png"
+        },
+        {
+          "title": "YouTube – Something gentler: Niall compares British and Irish snacks (LADbible, 11 minutes)",
+          "url": "https://www.youtube.com/watch?v=Ep7ycG92G0o"
+        }
+      ]
+    },
+    {
+      "id": "2026-12-30-onedirection-3",
+      "section": "onedirection",
+      "type": "Klassiker",
+      "lang": "fr",
+      "title": "« Kiss You » : le tour du monde sans quitter le studio",
+      "teaser": "Marins, surfeurs, skieurs et même prisonniers : dans ce clip, One Direction voyage partout. En vrai, les cinq garçons n’ont pas bougé.",
+      "readingMinutes": 3,
+      "blocks": [
+        {
+          "type": "youtube",
+          "id": "T4cdfRohhcg",
+          "caption": "« Kiss You », le clip officiel (3 minutes)"
+        },
+        {
+          "type": "p",
+          "text": "Il fait froid, les vacances sont presque finies ? Voici trois minutes de bonne humeur. Le clip de **« Kiss You »** est sorti le **7 janvier 2013**. Il a donc bientôt quatorze ans, et il fait toujours sourire."
+        },
+        {
+          "type": "h",
+          "text": "L’idée : un grand mur vert"
+        },
+        {
+          "type": "p",
+          "text": "Le réalisateur s’appelle **Vaughan Arnell**. Il connaît bien le groupe : il a aussi tourné « Live While We’re Young » et « Little Things ». Cette fois, il choisit un **fond vert**. Derrière les garçons, l’ordinateur ajoute la mer, la montagne ou une vieille route."
+        },
+        {
+          "type": "p",
+          "text": "Mais on ne cache pas le truc ! Dans le clip, on voit parfois le studio, les caméras et les faux décors. C’est un clip qui montre comment on fabrique un clip."
+        },
+        {
+          "type": "h",
+          "text": "Des images du passé"
+        },
+        {
+          "type": "p",
+          "text": "Le clip s’inspire de vieux films et de vieilles chansons. Peux-tu retrouver ces clins d’œil ?"
+        },
+        {
+          "type": "list",
+          "items": [
+            "la prison dansante d’**Elvis Presley** dans *Jailhouse Rock*",
+            "les films de plage américains des années 1960",
+            "la route en voiture de *La Main au collet*, un film d’Hitchcock",
+            "la plage et le surf des **Beach Boys**"
+          ],
+          "ordered": false
+        },
+        {
+          "type": "image",
+          "src": "https://upload.wikimedia.org/wikipedia/commons/thumb/b/ba/Beach_Boys_1967_%28restored%29.jpg/1280px-Beach_Boys_1967_%28restored%29.jpg",
+          "alt": "Les Beach Boys sur une photo de presse de 1967",
+          "caption": "Les Beach Boys en 1967, une des inspirations du clip",
+          "credit": "Photo : Capitol Records, domaine public"
+        },
+        {
+          "type": "youtube",
+          "id": "Du7mArB0MH4",
+          "caption": "Dans les coulisses du tournage (4 minutes)"
+        },
+        {
+          "type": "h",
+          "text": "Presque un record"
+        },
+        {
+          "type": "p",
+          "text": "En 24 heures, le clip a été vu **10,4 millions de fois**. Le record appartenait alors à Justin Bieber, avec 10,6 millions. Il a manqué très peu !"
+        },
+        {
+          "type": "p",
+          "text": "Et Liam ? Il a raconté que c’était la première chanson de l’album *Take Me Home* que le groupe avait écoutée, et que tout le monde l’avait tout de suite aimée."
+        },
+        {
+          "type": "image",
+          "src": "https://upload.wikimedia.org/wikipedia/commons/thumb/3/3a/1D_ZiggoDome.jpg/1280px-1D_ZiggoDome.jpg",
+          "alt": "Une salle pleine pendant un concert de One Direction à Amsterdam",
+          "caption": "Amsterdam, 3 mai 2013 : une salle pleine pour la tournée « Take Me Home »",
+          "credit": "Photo : ItsJustSascha, CC BY 2.0"
+        },
+        {
+          "type": "youtube",
+          "id": "vLimdVcpsYk",
+          "caption": "La version alternative du clip (3 minutes)"
+        },
+        {
+          "type": "callout",
+          "text": "**Mot du jour :** *un clin d’œil*, c’est fermer un œil pour faire signe à quelqu’un. Dans un film, c’est une petite référence cachée pour les gens qui connaissent."
+        }
+      ],
+      "sources": [
+        {
+          "title": "Wikipedia – Kiss You (One Direction song)",
+          "url": "https://en.wikipedia.org/wiki/Kiss_You_(One_Direction_song)"
+        },
+        {
+          "title": "YouTube – « Kiss You », le clip officiel (3 minutes)",
+          "url": "https://www.youtube.com/watch?v=T4cdfRohhcg"
+        },
+        {
+          "title": "Wikimedia Commons – Beach Boys 1967 (restored).jpg",
+          "url": "https://commons.wikimedia.org/wiki/File:Beach_Boys_1967_%28restored%29.jpg"
+        },
+        {
+          "title": "YouTube – Dans les coulisses du tournage (4 minutes)",
+          "url": "https://www.youtube.com/watch?v=Du7mArB0MH4"
+        },
+        {
+          "title": "Wikimedia Commons – 1D ZiggoDome.jpg",
+          "url": "https://commons.wikimedia.org/wiki/File:1D_ZiggoDome.jpg"
+        },
+        {
+          "title": "YouTube – La version alternative du clip (3 minutes)",
+          "url": "https://www.youtube.com/watch?v=vLimdVcpsYk"
+        }
+      ]
+    },
+    {
+      "id": "2026-12-30-onedirection-4",
+      "section": "onedirection",
+      "type": "Insider",
+      "lang": "de",
+      "title": "«No Control»: Als die Fans die Single selbst herausbrachten",
+      "teaser": "Kein Plan der Plattenfirma, kein Budget, kein Video. Im Mai 2015 machten Directioners aus einem vergessenen Albumsong einen Hit. Sechs Tage reichten.",
+      "readingMinutes": 4,
+      "blocks": [
+        {
+          "type": "image",
+          "src": "https://upload.wikimedia.org/wikipedia/commons/thumb/3/34/2015_-_One_Direction_%22On_The_Road_Again%22_%28Birmingham%29_One_Direction_-_On_The_Road_Again_%28Birmingham%29_%2822088830062%29.jpg/1280px-2015_-_One_Direction_%22On_The_Road_Again%22_%28Birmingham%29_One_Direction_-_On_The_Road_Again_%28Birmingham%29_%2822088830062%29.jpg",
+          "alt": "One Direction auf der Bühne in Birmingham 2015",
+          "caption": "Birmingham, Oktober 2015. Da gehörte «No Control» längst ins Programm",
+          "credit": "Foto: vagueonthehow, CC BY 2.0"
+        },
+        {
+          "type": "p",
+          "text": "Frühling 2015, eine schwierige Zeit für Fans: Zayn hatte die Band im März verlassen, und im Internet wurde gestritten. Auf dem Album *Four* gab es aber dieses eine Lied, das viele liebten und das nie als Single geplant war. **«No Control»**, mitgeschrieben und zu grossen Teilen gesungen von **Louis**."
+        },
+        {
+          "type": "h",
+          "text": "11. Mai: ein Post auf Tumblr"
+        },
+        {
+          "type": "p",
+          "text": "Ein Fan hatte eine einfache Idee: Wenn die Plattenfirma es nicht tut, machen wir es selbst. Als «Erscheinungstag» wurde der **17. Mai** festgelegt. An diesem Tag sollten alle das Lied hören, kaufen und beim Radio wünschen. Fans gestalteten sogar eigene Covers und Musikvideos. Das Ganze hiess **#ProjectNoControl**."
+        },
+        {
+          "type": "youtube",
+          "id": "pW7W8hbdhX8",
+          "caption": "Darum geht es: «No Control» (offizielles Audio, 3 Minuten)"
+        },
+        {
+          "type": "h",
+          "text": "Es funktionierte"
+        },
+        {
+          "type": "list",
+          "items": [
+            "Über **34’000 Menschen** unterstützten den gemeinsamen Aufruf im Netz.",
+            "**Nick Grimshaw** spielte das Lied in der Frühstückssendung von BBC Radio 1, weil sich so viele Leute meldeten.",
+            "In den USA wurde es in einer Woche rund **eine Million Mal** gestreamt und führte Billboards Twitter-Charts an.",
+            "Ein Radiomoderator in Neuseeland widmete der Band seine ganze Sendung und sagte danach, sein Twitter sei «komplett explodiert»."
+          ],
+          "ordered": false
+        },
+        {
+          "type": "quote",
+          "text": "This is soooo incredible guys!",
+          "by": "Louis Tomlinson auf Twitter, Mai 2015"
+        },
+        {
+          "type": "youtube",
+          "id": "a7nw4DQuI40",
+          "caption": "Die Band spricht bei James Corden über die Aktion (3 Minuten)"
+        },
+        {
+          "type": "h",
+          "text": "Das schönste Dankeschön"
+        },
+        {
+          "type": "p",
+          "text": "Am **13. Juni 2015** kam «No Control» in Brüssel ins Tourprogramm, und dort blieb es. Im Dezember setzte James Corden noch einen drauf: Im Carpool Karaoke tanzte er mit der Band in Jeanshemden eine komplett ernst gemeinte Choreografie zum Lied. Damit hatte es am Ende sogar so etwas wie ein Musikvideo."
+        },
+        {
+          "type": "youtube",
+          "id": "fkcw75l2wAo",
+          "caption": "«No Control» als Fan-Moment (Short)",
+          "short": true
+        },
+        {
+          "type": "youtube",
+          "id": "yEiAtOb3O9U",
+          "caption": "Live am letzten Konzert der Tour, Sheffield, 31. Oktober 2015 (Fanvideo, 4 Minuten)"
+        },
+        {
+          "type": "callout",
+          "text": "**Warum wir das lieben:** Oft heisst es, Fans würden nur kreischen. Diese hier haben in sechs Tagen eine Kampagne geplant, gestaltet und durchgezogen. Das ist Projektmanagement mit Herzchen."
+        }
+      ],
+      "sources": [
+        {
+          "title": "Fanlore – Project No Control",
+          "url": "https://fanlore.org/wiki/Project_No_Control"
+        },
+        {
+          "title": "Wikipedia – No Control (One Direction song)",
+          "url": "https://en.wikipedia.org/wiki/No_Control_(One_Direction_song)"
+        },
+        {
+          "title": "International Business Times – Louis thanks fans (14. Mai 2015)",
+          "url": "https://www.ibtimes.co.uk/one-direction-louis-tomlinson-thanks-fans-incredible-support-no-control-single-campaign-1501343"
+        },
+        {
+          "title": "Wikimedia Commons – 2015 - One Direction \"On The Road Again\" (Birmingham) One Direction - On The Road Again (Birmingham) (22088830062).jpg",
+          "url": "https://commons.wikimedia.org/wiki/File:2015_-_One_Direction_%22On_The_Road_Again%22_%28Birmingham%29_One_Direction_-_On_The_Road_Again_%28Birmingham%29_%2822088830062%29.jpg"
+        },
+        {
+          "title": "YouTube – Darum geht es: «No Control» (offizielles Audio, 3 Minuten)",
+          "url": "https://www.youtube.com/watch?v=pW7W8hbdhX8"
+        },
+        {
+          "title": "YouTube – Die Band spricht bei James Corden über die Aktion (3 Minuten)",
+          "url": "https://www.youtube.com/watch?v=a7nw4DQuI40"
+        },
+        {
+          "title": "YouTube – «No Control» als Fan-Moment (Short)",
+          "url": "https://www.youtube.com/watch?v=fkcw75l2wAo"
+        },
+        {
+          "title": "YouTube – Live am letzten Konzert der Tour, Sheffield, 31. Oktober 2015 (Fanvideo, 4 Minuten)",
+          "url": "https://www.youtube.com/watch?v=yEiAtOb3O9U"
+        }
+      ]
+    },
+    {
+      "id": "2026-12-30-harry-1",
+      "section": "harry",
+      "type": "Interview",
+      "lang": "de",
+      "title": "«Dein Leben ändert sich nicht»: Harry über die Angst vor dem zweiten Album",
+      "teaser": "Drei Wochen vor «Fine Line» setzte sich Harry mit Zane Lowe hin und sagte erstaunlich ehrlich, wo er sich vorher selbst im Weg stand.",
+      "readingMinutes": 4,
+      "blocks": [
+        {
+          "type": "youtube",
+          "id": "moIOVVEIffQ",
+          "caption": "Das ganze Gespräch, November 2019 (49 Minuten)"
+        },
+        {
+          "type": "p",
+          "text": "Diese Woche hatten wir schon viel neuen Harry. Heute gehen wir sieben Jahre zurück, zu einem Gespräch, das kurz vor einem Wendepunkt entstand. Am **22. November 2019** wurde es ausgestrahlt, im Dezember kam *Fine Line*. Harry wusste also noch nicht, dass dieses Album alles verändern würde."
+        },
+        {
+          "type": "h",
+          "text": "Auf Nummer sicher"
+        },
+        {
+          "type": "p",
+          "text": "Beim ersten Soloalbum hatte er unbedingt alles richtig machen wollen. Im Rückblick hört er genau das:"
+        },
+        {
+          "type": "quote",
+          "text": "When I listen to the first album now, I can hear all of the places where I feel like I was playing it safe.",
+          "by": "Harry Styles, 2019"
+        },
+        {
+          "type": "p",
+          "text": "Er höre also jede Stelle, an der er auf Nummer sicher ging. Gleichzeitig habe er Druck gespürt, grosse Radiohits abzuliefern. Beides zusammen macht müde. Sein Produzent **Tyler Johnson** gab ihm den entscheidenden Rat: Mach einfach die Platte, die du *jetzt gerade* machen willst."
+        },
+        {
+          "type": "h",
+          "text": "Die Freiheit im Misserfolg"
+        },
+        {
+          "type": "p",
+          "text": "Der stärkste Gedanke des Interviews ist ein ganz nüchterner. Was passiert eigentlich, wenn ein Lied nicht auf Platz 1 kommt?"
+        },
+        {
+          "type": "quote",
+          "text": "If you don’t hit the top of the chart, your life doesn’t change. There’s a freedom with that.",
+          "by": "Harry Styles"
+        },
+        {
+          "type": "p",
+          "text": "Dein Leben bleibt gleich, und genau darin liegt eine Freiheit. Danach nahm er sich vor, dass sich alles an der neuen Platte nach Spass anfühlen soll."
+        },
+        {
+          "type": "youtube",
+          "id": "dGG1UZNp4-A",
+          "caption": "Weniger Zeit? Die Highlights (Apple Music, 9 Minuten)"
+        },
+        {
+          "type": "h",
+          "text": "Reden hilft"
+        },
+        {
+          "type": "p",
+          "text": "Harry spricht auch über **Therapie**. Lange habe er sich vor allem selbst blockiert. Das zu merken, habe ihm auch beim Schreiben geholfen. Wie schonungslos das klingen kann, hört man in «Falling»."
+        },
+        {
+          "type": "youtube",
+          "id": "olGSAVOkkTI",
+          "caption": "«Falling», das offizielle Video (4 Minuten)"
+        },
+        {
+          "type": "image",
+          "src": "https://upload.wikimedia.org/wikipedia/commons/thumb/c/cb/Harry_Styles_Tour_Opening.jpg/1280px-Harry_Styles_Tour_Opening.jpg",
+          "alt": "Eröffnung eines Konzerts von Harry Styles in Boston 2017",
+          "caption": "Noch in der ersten Solo-Phase: Konzertbeginn in Boston, September 2017",
+          "credit": "Foto: Ksaziz, CC BY-SA 4.0"
+        },
+        {
+          "type": "callout",
+          "text": "**Zum Mitnehmen ins neue Jahr:** Wo gehst du auf Nummer sicher, obwohl eigentlich gar nichts passieren kann? Eine Sache reicht."
+        }
+      ],
+      "sources": [
+        {
+          "title": "KFMU / Rolling Stone – Harry Styles Talks ‘Fine Line’ With Zane Lowe (22. Nov. 2019)",
+          "url": "https://alwaysmountaintime.com/kfmu/music-news/harry-styles-talks-mushrooms-therapy-fine-line-with-zane-lowe"
+        },
+        {
+          "title": "YouTube – Das ganze Gespräch, November 2019 (49 Minuten)",
+          "url": "https://www.youtube.com/watch?v=moIOVVEIffQ"
+        },
+        {
+          "title": "YouTube – Weniger Zeit? Die Highlights (Apple Music, 9 Minuten)",
+          "url": "https://www.youtube.com/watch?v=dGG1UZNp4-A"
+        },
+        {
+          "title": "YouTube – «Falling», das offizielle Video (4 Minuten)",
+          "url": "https://www.youtube.com/watch?v=olGSAVOkkTI"
+        },
+        {
+          "title": "Wikimedia Commons – Harry Styles Tour Opening.jpg",
+          "url": "https://commons.wikimedia.org/wiki/File:Harry_Styles_Tour_Opening.jpg"
+        }
+      ]
+    },
+    {
+      "id": "2026-12-30-harry-2",
+      "section": "harry",
+      "type": "Klassiker",
+      "lang": "en",
+      "title": "“Golden”: written over dinner, filmed at a sprint",
+      "teaser": "One guitar, a kitchen table in Malibu, and a tune everybody sang before the plates were cleared. Then Harry went to Italy and ran.",
+      "readingMinutes": 4,
+      "blocks": [
+        {
+          "type": "image",
+          "src": "https://upload.wikimedia.org/wikipedia/commons/thumb/4/46/Amalfi_Coast_%28Italy%2C_October_2020%29_-_52_%2850558487337%29.jpg/1280px-Amalfi_Coast_%28Italy%2C_October_2020%29_-_52_%2850558487337%29.jpg",
+          "alt": "The Valle dei Mulini above Amalfi, October 2020",
+          "caption": "The Valle dei Mulini above Amalfi, photographed in the very month the video came out",
+          "credit": "Photo: Bruno Rijsman, CC BY-SA 2.0"
+        },
+        {
+          "type": "p",
+          "text": "Some songs are laboured over for months. This one arrived with the food. On only the second day of writing for *Fine Line*, at Rick Rubin’s **Shangri-La** studio in Malibu, Harry and his friends finished “Golden” and could not leave it alone."
+        },
+        {
+          "type": "quote",
+          "text": "We were all sat in the kitchen at Shangri-La, having dinner, and we played it on one guitar while everyone sang around the table.",
+          "by": "Harry Styles to Zane Lowe"
+        },
+        {
+          "type": "p",
+          "text": "He calls that day his favourite memory of making the album. He also knew at once where the song belonged: “Oh, this is track one.”"
+        },
+        {
+          "type": "h",
+          "text": "A song built for a coast road"
+        },
+        {
+          "type": "p",
+          "text": "Harry used to drive to the studio along the Pacific Coast Highway, and he considers “Golden” its perfect soundtrack. You can hear why. It rolls along at about 140 beats a minute, glockenspiel glinting on top, harmonies streaming behind like a scarf from an open window."
+        },
+        {
+          "type": "image",
+          "src": "https://upload.wikimedia.org/wikipedia/commons/thumb/e/ea/Late_Afternoon_at_Zuma_Beach_-_panoramio.jpg/1280px-Late_Afternoon_at_Zuma_Beach_-_panoramio.jpg",
+          "alt": "Late afternoon light on Zuma Beach in Malibu",
+          "caption": "Late afternoon in Malibu: Zuma Beach",
+          "credit": "Photo: y-yoshiike, CC BY 3.0"
+        },
+        {
+          "type": "p",
+          "text": "Listen past the sunshine, though, and there is a wary heart in it. The person he adores is afraid of being hurt. The brightness is not naïveté; it is persuasion."
+        },
+        {
+          "type": "youtube",
+          "id": "P3cffdsEXXw",
+          "caption": "“Golden”, the official video (3 minutes)"
+        },
+        {
+          "type": "h",
+          "text": "Forty seconds of plot, three minutes of joy"
+        },
+        {
+          "type": "p",
+          "text": "The video, directed by **Ben and Gabe Turner**, was shot on the **Amalfi Coast** in September 2020 and released on 26 October. The story, such as it is: Harry runs. He also swims, drives a vintage Alfa Romeo and grins at strangers. For a world largely stuck indoors it was close to medicine, and that was the intention:"
+        },
+        {
+          "type": "quote",
+          "text": "I’d like to think it will maybe cheer a couple of people up. Cheered me up.",
+          "by": "Harry Styles, October 2020"
+        },
+        {
+          "type": "youtube",
+          "id": "BgoUZ3GyRRU",
+          "caption": "A traveller goes looking for the locations (14 minutes)"
+        },
+        {
+          "type": "h",
+          "text": "If you ever want to run there yourself"
+        },
+        {
+          "type": "list",
+          "items": [
+            "The **Valle dei Mulini**, the green valley behind Amalfi",
+            "The lanes and tunnels near **Pontone**, a hamlet above the coast",
+            "The road through **Maiori**, preferably in something with no roof"
+          ],
+          "ordered": false
+        },
+        {
+          "type": "image",
+          "src": "https://upload.wikimedia.org/wikipedia/commons/thumb/b/b1/Maiori_%2827952620153%29.jpg/1280px-Maiori_%2827952620153%29.jpg",
+          "alt": "View of Maiori on the Amalfi Coast",
+          "caption": "Maiori, one of the towns along the route",
+          "credit": "Photo: wolfgang.mller54, CC BY 2.0"
+        },
+        {
+          "type": "p",
+          "text": "Fan sites agree on the valley and the coast road; the opening hill remains a matter of cheerful dispute."
+        },
+        {
+          "type": "youtube",
+          "id": "MoCt9sYco10",
+          "caption": "And live: Capital’s Summertime Ball, 2022 (4 minutes)"
+        },
+        {
+          "type": "callout",
+          "text": "**Trivia:** According to Songfacts, Harry sings the word “golden” forty-one times. Do count along."
+        }
+      ],
+      "sources": [
+        {
+          "title": "Showbiz Cheat Sheet – “Golden” was one of the first songs for Fine Line",
+          "url": "https://www.cheatsheet.com/news/harry-styles-song-golden-was-one-of-the-first-he-wrote-for-fine-line-and-hopes-the-video-cheers-people-up.html"
+        },
+        {
+          "title": "Songfacts – Golden",
+          "url": "https://www.songfacts.com/facts/harry-styles/golden"
+        },
+        {
+          "title": "Wikipedia – Golden (Harry Styles song)",
+          "url": "https://en.wikipedia.org/wiki/Golden_(Harry_Styles_song)"
+        },
+        {
+          "title": "Sportskeeda – Where was the video filmed?",
+          "url": "https://sportskeeda.com/us/music/where-harry-styles-golden-video-filmed-shooting-locations-fine-line-song-mv-explored"
+        },
+        {
+          "title": "Wikimedia Commons – Amalfi Coast (Italy, October 2020) - 52 (50558487337).jpg",
+          "url": "https://commons.wikimedia.org/wiki/File:Amalfi_Coast_%28Italy%2C_October_2020%29_-_52_%2850558487337%29.jpg"
+        },
+        {
+          "title": "Wikimedia Commons – Late Afternoon at Zuma Beach - panoramio.jpg",
+          "url": "https://commons.wikimedia.org/wiki/File:Late_Afternoon_at_Zuma_Beach_-_panoramio.jpg"
+        },
+        {
+          "title": "YouTube – “Golden”, the official video (3 minutes)",
+          "url": "https://www.youtube.com/watch?v=P3cffdsEXXw"
+        },
+        {
+          "title": "YouTube – A traveller goes looking for the locations (14 minutes)",
+          "url": "https://www.youtube.com/watch?v=BgoUZ3GyRRU"
+        },
+        {
+          "title": "Wikimedia Commons – Maiori (27952620153).jpg",
+          "url": "https://commons.wikimedia.org/wiki/File:Maiori_%2827952620153%29.jpg"
+        },
+        {
+          "title": "YouTube – And live: Capital’s Summertime Ball, 2022 (4 minutes)",
+          "url": "https://www.youtube.com/watch?v=MoCt9sYco10"
+        }
+      ]
+    },
+    {
+      "id": "2026-12-30-horizont-1",
+      "section": "horizont",
+      "type": "Luzern · Event",
+      "lang": "de",
+      "title": "Luzern im Januar: gratis Eis, Kellerkonzerte und Flugzeuge, die nie fliegen",
+      "teaser": "Drei letzte Tage auf dem Eisfeld, ein Monat voller Konzerte am Sternenplatz und eine Ausstellung für alle, die gern träumen.",
+      "readingMinutes": 4,
+      "blocks": [
+        {
+          "type": "image",
+          "src": "https://upload.wikimedia.org/wikipedia/commons/thumb/5/56/Europaplatz_Luzern_2022-10-01_01.jpg/1280px-Europaplatz_Luzern_2022-10-01_01.jpg",
+          "alt": "Der Europaplatz vor dem KKL in Luzern",
+          "caption": "Der Europaplatz beim KKL, hier noch ohne Eis",
+          "credit": "Foto: Leonhard Lenz, CC0"
+        },
+        {
+          "type": "h",
+          "text": "Noch bis Freitag: Eiszauber beim KKL"
+        },
+        {
+          "type": "p",
+          "text": "Das Eisfeld auf dem Europaplatz läuft nur noch bis und mit **1. Januar**. Schlittschuhlaufen **kostet nichts**, Schuhe kann man vor Ort mieten, und Hilfen für Wackelige gibt es ebenfalls gratis. Das Feld ist von **11.30 bis 22 Uhr** offen, sofern das Wetter mitmacht. Bezahlt wird ohne Bargeld."
+        },
+        {
+          "type": "p",
+          "text": "Direkt daneben steht die gedeckte **Winterbar von Le Piaf** mit heissen Getränken und hausgemachter Patisserie. Sie bleibt bis zum **3. Januar**: unter der Woche von 17 bis 22 Uhr, am Wochenende ab 11.30 Uhr, dann auch mit Brunch."
+        },
+        {
+          "type": "callout",
+          "text": "**Die perfekte Kombination:** Am Neujahrstag aufs Eis, danach etwas Warmes, und um **20.15 Uhr** beginnt über dem See das Feuerwerk. Du stehst dann schon fast am richtigen Ort."
+        },
+        {
+          "type": "youtube",
+          "id": "GKvXMIwQM7c",
+          "caption": "So sieht der Eiszauber aus (Short)",
+          "short": true
+        },
+        {
+          "type": "h",
+          "text": "Den ganzen Januar: Konzertwinter im Stadtkeller"
+        },
+        {
+          "type": "p",
+          "text": "Am Sternenplatz 3 wird es ab dem 2. Januar mehrmals pro Woche laut, gemütlich oder beides. Alle Konzerte beginnen um **20 Uhr**. Mit Tischreservation kommt man ab 18 Uhr hinein, sonst ab 19.30 Uhr. Unsere Auswahl:"
+        },
+        {
+          "type": "list",
+          "items": [
+            "**Mi, 6. Januar:** Big Band Luzern, Swing mit Sängerin Alma Cilurzo, CHF 32",
+            "**Do, 7. Januar:** Jack’s Kettle, irischer Folk mit Strom, CHF 30",
+            "**Do, 14. Januar:** Marc Sway Trio, «Roots», CHF 42",
+            "**Fr, 15. Januar:** James Brown Tribute Show, CHF 40",
+            "**Mi, 27. Januar:** Michael von der Heide singt Hildegard Knef, CHF 40"
+          ],
+          "ordered": false
+        },
+        {
+          "type": "p",
+          "text": "Dada Ante Portas am 9. Januar ist bereits ausverkauft. Nicht zu lange warten lohnt sich also."
+        },
+        {
+          "type": "image",
+          "src": "https://upload.wikimedia.org/wikipedia/commons/thumb/d/d2/Marc_Sway_at_Rotonda_02.jpg/1280px-Marc_Sway_at_Rotonda_02.jpg",
+          "alt": "Marc Sway am Filmfestival Locarno 2025",
+          "caption": "Marc Sway, hier in Locarno 2025, spielt am 14. Januar im Stadtkeller",
+          "credit": "Foto: Kalai Ramu, CC BY-SA 4.0"
+        },
+        {
+          "type": "youtube",
+          "id": "12rW1y3NKDs",
+          "caption": "Zum Einstimmen: Marc Sway live mit «Severina» (7 Minuten)"
+        },
+        {
+          "type": "h",
+          "text": "Für einen grauen Nachmittag: Flugobjekte"
+        },
+        {
+          "type": "p",
+          "text": "Hans «Kü» Küchler lernte bei den Pilatus-Werken in Stans Flugzeuge zu zeichnen. Später wurde er Grafiker und entwarf Maschinen, die ganz sicher nie abheben. Das **Hans Erni Museum** beim Verkehrshaus zeigt seine «Phantastischen Flugobjekte» zusammen mit Werken heutiger Künstlerinnen und Künstler."
+        },
+        {
+          "type": "image",
+          "src": "https://upload.wikimedia.org/wikipedia/commons/thumb/f/fe/20240906.Luzern.Verkehrshaus_der_Schweiz.-012.jpg/1280px-20240906.Luzern.Verkehrshaus_der_Schweiz.-012.jpg",
+          "alt": "Das Verkehrshaus der Schweiz in Luzern",
+          "caption": "Das Verkehrshaus: Hier geht es auch ins Hans Erni Museum",
+          "credit": "Foto: Bybbisch94, CC BY 4.0"
+        },
+        {
+          "type": "facts",
+          "items": [
+            {
+              "label": "Offen",
+              "value": "täglich 11–17 Uhr"
+            },
+            {
+              "label": "Eintritt",
+              "value": "CHF 18, Kinder und Jugendliche CHF 14"
+            },
+            {
+              "label": "Läuft noch",
+              "value": "bis 2028, also kein Stress"
+            },
+            {
+              "label": "Zugang",
+              "value": "über die Eingangshalle des Verkehrshauses"
+            }
+          ]
+        },
+        {
+          "type": "callout",
+          "text": "**Idee fürs Schulzimmer:** Jedes Kind zeichnet ein Flugobjekt, das unmöglich fliegen kann, und verfasst eine todernste Gebrauchsanleitung dazu. Gestalten und Deutsch in einem."
+        }
+      ],
+      "sources": [
+        {
+          "title": "Eiszauber Luzern",
+          "url": "https://www.eiszauber-luzern.ch/"
+        },
+        {
+          "title": "Le Piaf – Winterbar",
+          "url": "https://www.lepiaf-luzern.ch/winterbar/"
+        },
+        {
+          "title": "Luzern Tourismus – Weihnachten in Luzern",
+          "url": "https://www.luzern.com/de/highlights/weihnachten-in-luzern"
+        },
+        {
+          "title": "Stadtkeller – Konzertwinter 2027 (Programm)",
+          "url": "https://stadtkeller.ch/assets/Dateien/PDF/Stadtkeller_Konzertwinter_Plakat_2027_web.pdf"
+        },
+        {
+          "title": "Stadtkeller – Konzertwinter",
+          "url": "https://stadtkeller.ch/de/konzertwinter/"
+        },
+        {
+          "title": "MySwitzerland – Phantastische Flugobjekte",
+          "url": "https://www.myswitzerland.com/de-ch/erlebnisse/veranstaltungen/phantastische-flugobjekte-hans-kuechler-und-verwandte/"
+        },
+        {
+          "title": "aeroTELEGRAPH – Ausstellung «Phantastische Flugobjekte»",
+          "url": "https://www.aerotelegraph.com/ticker/ausstellung-phantastische-flugobjekte-startet-in-luzern/18p60zv"
+        },
+        {
+          "title": "Wikimedia Commons – Europaplatz Luzern 2022-10-01 01.jpg",
+          "url": "https://commons.wikimedia.org/wiki/File:Europaplatz_Luzern_2022-10-01_01.jpg"
+        },
+        {
+          "title": "YouTube – So sieht der Eiszauber aus (Short)",
+          "url": "https://www.youtube.com/watch?v=GKvXMIwQM7c"
+        },
+        {
+          "title": "Wikimedia Commons – Marc Sway at Rotonda 02.jpg",
+          "url": "https://commons.wikimedia.org/wiki/File:Marc_Sway_at_Rotonda_02.jpg"
+        },
+        {
+          "title": "YouTube – Zum Einstimmen: Marc Sway live mit «Severina» (7 Minuten)",
+          "url": "https://www.youtube.com/watch?v=12rW1y3NKDs"
+        },
+        {
+          "title": "Wikimedia Commons – 20240906.Luzern.Verkehrshaus der Schweiz.-012.jpg",
+          "url": "https://commons.wikimedia.org/wiki/File:20240906.Luzern.Verkehrshaus_der_Schweiz.-012.jpg"
+        }
+      ]
+    },
+    {
+      "id": "2026-12-30-horizont-2",
+      "section": "horizont",
+      "type": "Pädagogik",
+      "lang": "en",
+      "title": "The pupils who bloomed because someone said they would",
+      "teaser": "In the 1960s, researchers gave teachers a list of gifted children. The names had been picked at random. What happened next is famous, disputed and still useful.",
+      "readingMinutes": 5,
+      "blocks": [
+        {
+          "type": "image",
+          "src": "https://upload.wikimedia.org/wikipedia/commons/thumb/7/72/Classroom_%2853828409872%29.jpg/1280px-Classroom_%2853828409872%29.jpg",
+          "alt": "An empty classroom",
+          "caption": "Before the bell: an empty classroom",
+          "credit": "Photo: Ethan Long, CC BY-SA 2.0"
+        },
+        {
+          "type": "p",
+          "text": "Robert Rosenthal and Lenore Jacobson tested every child in one American primary school, then told the teachers that certain pupils were about to blossom. In truth roughly **one child in five** had been chosen by chance. A year later the “bloomers” had gained about **twelve IQ points**, the others about eight. They called it the **Pygmalion effect**, after the sculptor whose statue came to life."
+        },
+        {
+          "type": "youtube",
+          "id": "4aN5TbGW5JA",
+          "caption": "The experiment, nicely drawn (Sprouts, 5 minutes)"
+        },
+        {
+          "type": "h",
+          "text": "The inconvenient footnotes"
+        },
+        {
+          "type": "p",
+          "text": "It is a glorious story, which is exactly why it deserves scrutiny. Look closer and it shrinks:"
+        },
+        {
+          "type": "list",
+          "items": [
+            "The gains came almost entirely from the **first and second grades**. Most older classes showed nothing significant.",
+            "Critics savaged the IQ test itself. One prominent reviewer called the findings worthless.",
+            "A later synthesis of 18 experiments found the effect only when teachers **barely knew** their pupils. After two weeks together, a false label no longer impressed anybody."
+          ],
+          "ordered": false
+        },
+        {
+          "type": "p",
+          "text": "In 2005 Lee Jussim and Kent Harber reviewed 35 years of research. Their verdict: self-fulfilling prophecies in classrooms are real, but typically **small**, and they tend to fade rather than accumulate. When teachers predict achievement well, it is mostly because they are perceptive."
+        },
+        {
+          "type": "callout",
+          "text": "**But note the exception:** the same review reports noticeably stronger effects for some pupils who are already at a disadvantage, such as low achievers from poorer families. The evidence is thin, yet that is precisely where a careless opinion might cost most."
+        },
+        {
+          "type": "youtube",
+          "id": "LO1DfoxUkOQ",
+          "caption": "Rosenthal and Jacobson in a minute (Short)",
+          "short": true
+        },
+        {
+          "type": "h",
+          "text": "How does an opinion reach a child?"
+        },
+        {
+          "type": "p",
+          "text": "Not by telepathy. Rosenthal described four channels, and any of us can observe them in ourselves:"
+        },
+        {
+          "type": "list",
+          "items": [
+            "**Climate:** how warm we are",
+            "**Input:** how much, and how demanding, the material is",
+            "**Output:** how often and how long a pupil gets to answer",
+            "**Feedback:** how precise our response is"
+          ],
+          "ordered": true
+        },
+        {
+          "type": "h",
+          "text": "What seems to help"
+        },
+        {
+          "type": "p",
+          "text": "Christine Rubie-Davies in Auckland turned the question round. Instead of deceiving teachers, she trained them. In her randomised project, teachers dropped fixed ability groups in favour of flexible ones, worked on class climate, set goals with pupils and watched themselves on video. Their classes made about **28 per cent more progress in mathematics** in a year than the comparison group."
+        },
+        {
+          "type": "youtube",
+          "id": "Ib9DUTL34Pc",
+          "caption": "What if all teachers had high expectations for every student? (University of Auckland, 4 minutes)"
+        },
+        {
+          "type": "h",
+          "text": "One thing to try"
+        },
+        {
+          "type": "p",
+          "text": "After your next lesson, write down from memory which children you called on. Then look at who is missing. No theory required, and it stings a little."
+        },
+        {
+          "type": "callout",
+          "text": "**Word of the day:** *to savage* something, as a verb, means to criticise it brutally. Reviewers do it; so do badly trained dogs."
+        }
+      ],
+      "sources": [
+        {
+          "title": "Jussim & Harber (2005) – Teacher Expectations and Self-Fulfilling Prophecies",
+          "url": "https://www.gwern.net/doc/statistics/bias/publication/2005-jussim.pdf"
+        },
+        {
+          "title": "Simply Psychology – Pygmalion Effect",
+          "url": "https://www.simplypsychology.org/pygmalion-effect.html"
+        },
+        {
+          "title": "Wikipedia – Pygmalion in the Classroom",
+          "url": "https://en.wikipedia.org/wiki/Pygmalion_in_the_Classroom"
+        },
+        {
+          "title": "SPSP – The Teacher Expectation Project",
+          "url": "https://spsp.org/news-center/character-context-blog/teacher-expectation-project"
+        },
+        {
+          "title": "Wikimedia Commons – Classroom (53828409872).jpg",
+          "url": "https://commons.wikimedia.org/wiki/File:Classroom_%2853828409872%29.jpg"
+        },
+        {
+          "title": "YouTube – The experiment, nicely drawn (Sprouts, 5 minutes)",
+          "url": "https://www.youtube.com/watch?v=4aN5TbGW5JA"
+        },
+        {
+          "title": "YouTube – Rosenthal and Jacobson in a minute (Short)",
+          "url": "https://www.youtube.com/watch?v=LO1DfoxUkOQ"
+        },
+        {
+          "title": "YouTube – What if all teachers had high expectations for every student? (University of Auckland, 4 minutes)",
+          "url": "https://www.youtube.com/watch?v=Ib9DUTL34Pc"
+        }
+      ]
+    },
+    {
+      "id": "2026-12-30-horizont-3",
+      "section": "horizont",
+      "type": "Surf",
+      "lang": "de",
+      "title": "1,4 Meter, 15 Sekunden, Wind ablandig: So liest du einen Surfbericht",
+      "teaser": "Fünf Zahlen entscheiden, ob du paddelst oder weiterschläfst. Die wichtigste ist nicht die Höhe. Mit echtem Beispiel von gestern aus Hawaii.",
+      "readingMinutes": 5,
+      "blocks": [
+        {
+          "type": "image",
+          "src": "https://upload.wikimedia.org/wikipedia/commons/thumb/b/b0/Hookipa_Beach-_Huge_Waves_2.jpg/1280px-Hookipa_Beach-_Huge_Waves_2.jpg",
+          "alt": "Hohe Wellen am Strand von Hoʻokipa auf Maui",
+          "caption": "Grosser Tag in Hoʻokipa an der Nordküste von Maui",
+          "credit": "Foto: Vikg, CC BY-SA 3.0"
+        },
+        {
+          "type": "p",
+          "text": "Surfberichte sehen aus wie Börsenkurse. Dabei steckt dahinter eine kleine Geschichte: Irgendwo weit draussen hat ein Sturm geblasen, und jetzt kommt die Post. Du musst nur wissen, wie man den Absender liest."
+        },
+        {
+          "type": "h",
+          "text": "1. Die Periode: die unterschätzte Zahl"
+        },
+        {
+          "type": "p",
+          "text": "Sie steht in Sekunden da und sagt, wie viel Zeit zwischen zwei Wellenkämmen vergeht. Je länger, desto mehr Kraft steckt drin. Bei gleicher Höhe hat eine Welle mit 16 Sekunden rund **doppelt so viel Energie** wie eine mit 8."
+        },
+        {
+          "type": "facts",
+          "items": [
+            {
+              "label": "5–8 s",
+              "value": "Windwellen: kurz, kabbelig, schwach"
+            },
+            {
+              "label": "9–12 s",
+              "value": "ordnet sich langsam"
+            },
+            {
+              "label": "13–16 s",
+              "value": "sauberer Groundswell, für viele ideal"
+            },
+            {
+              "label": "ab 17 s",
+              "value": "sehr kräftig, nichts zum Üben"
+            }
+          ]
+        },
+        {
+          "type": "youtube",
+          "id": "v3FbV_HOmjY",
+          "caption": "Die Periode einfach erklärt (T&C Surf Designs, 3 Minuten)"
+        },
+        {
+          "type": "h",
+          "text": "2. Die Höhe: ein Durchschnitt mit Tücken"
+        },
+        {
+          "type": "p",
+          "text": "Angegeben ist meist die mittlere Höhe des **grössten Drittels** der Wellen, gemessen draussen im tiefen Wasser. Einzelne können fast doppelt so hoch sein. Und dieselbe Höhe bricht mit langer Periode am Strand deutlich grösser als mit kurzer."
+        },
+        {
+          "type": "h",
+          "text": "3. Die Richtung"
+        },
+        {
+          "type": "p",
+          "text": "Sie wird in Grad angegeben und sagt, **woher** der Swell kommt. 290 Grad heisst also: aus Westnordwest. Schaut dein Strand nach Süden oder liegt eine Landzunge davor, kommt davon vielleicht fast nichts an."
+        },
+        {
+          "type": "h",
+          "text": "4. Der Wind"
+        },
+        {
+          "type": "p",
+          "text": "**Ablandig**, also vom Land aufs Meer, ist Trumpf: Er hält die Welle auf und kämmt sie glatt. Unter 8 Knoten ist die Richtung beinahe egal. Über 15 Knoten auflandig lautet der Rat eines britischen Surfmagazins sinngemäss: im Bett bleiben."
+        },
+        {
+          "type": "youtube",
+          "id": "i8Oa7JdVg7A",
+          "caption": "Auflandig oder ablandig? In unter einer Minute (Short)",
+          "short": true
+        },
+        {
+          "type": "h",
+          "text": "5. Die Gezeiten"
+        },
+        {
+          "type": "p",
+          "text": "Mehr oder weniger Wasser verändert, wie und wo die Welle bricht. Dazu gibt es keine Faustregel, die überall stimmt. Hier hilft nur, Leute vor Ort zu fragen."
+        },
+        {
+          "type": "image",
+          "src": "https://upload.wikimedia.org/wikipedia/commons/thumb/0/03/Hookipa_Beach_surf_spot_Maui_Hawaii_%2845015917534%29.jpg/1280px-Hookipa_Beach_surf_spot_Maui_Hawaii_%2845015917534%29.jpg",
+          "alt": "Luftaufnahme des Surfspots Hoʻokipa auf Maui",
+          "caption": "Derselbe Ort an einem ruhigen Sommertag, von oben",
+          "credit": "Foto: dronepicr, CC BY 2.0"
+        },
+        {
+          "type": "h",
+          "text": "Jetzt du: Maui, 29. Dezember"
+        },
+        {
+          "type": "p",
+          "text": "Für gestern meldete der Bericht: Nordküste am Morgen **15 bis 20 Fuss**, Südküste **1 bis 3 Fuss**, Ostwind um 15 Meilen pro Stunde, dazu eine Warnung vor hoher Brandung im Norden. Am Donnerstag kommt der nächste grosse Swell aus Nordwest. Wo gehst du als Anfängerin hin?"
+        },
+        {
+          "type": "callout",
+          "text": "**Auflösung:** an die Südküste, und zwar mit gutem Gewissen. 15 Fuss sind rund viereinhalb Meter. Im Norden schaut man an so einem Tag vom sicheren Ufer aus zu."
+        },
+        {
+          "type": "youtube",
+          "id": "XgO0gksO7NE",
+          "caption": "Ausführlich, mit Beispielen am Bildschirm (Dan Harmon, 10 Minuten)"
+        },
+        {
+          "type": "p",
+          "text": "Und verlass dich nicht zu früh auf eine Vorhersage: Nach etwa **drei Tagen** nimmt die Genauigkeit rasch ab."
+        }
+      ],
+      "sources": [
+        {
+          "title": "Carve Magazine – How to read a surf forecast (Sept. 2026)",
+          "url": "https://www.carvemag.com/2026/09/how-to-read-a-surf-forecast/"
+        },
+        {
+          "title": "Rapture Surfcamps – Surf Forecast Basics",
+          "url": "https://www.rapturecamps.com/learn-to-surf/wave-knowledge/surf-forecast-basics"
+        },
+        {
+          "title": "Maui Now – Surf Forecast for December 29, 2026",
+          "url": "https://mauinow.com/2026/12/28/maui-surf-forecast-for-december-29-2026/"
+        },
+        {
+          "title": "Wikimedia Commons – Hookipa Beach- Huge Waves 2.jpg",
+          "url": "https://commons.wikimedia.org/wiki/File:Hookipa_Beach-_Huge_Waves_2.jpg"
+        },
+        {
+          "title": "YouTube – Die Periode einfach erklärt (T&C Surf Designs, 3 Minuten)",
+          "url": "https://www.youtube.com/watch?v=v3FbV_HOmjY"
+        },
+        {
+          "title": "YouTube – Auflandig oder ablandig? In unter einer Minute (Short)",
+          "url": "https://www.youtube.com/watch?v=i8Oa7JdVg7A"
+        },
+        {
+          "title": "Wikimedia Commons – Hookipa Beach surf spot Maui Hawaii (45015917534).jpg",
+          "url": "https://commons.wikimedia.org/wiki/File:Hookipa_Beach_surf_spot_Maui_Hawaii_%2845015917534%29.jpg"
+        },
+        {
+          "title": "YouTube – Ausführlich, mit Beispielen am Bildschirm (Dan Harmon, 10 Minuten)",
+          "url": "https://www.youtube.com/watch?v=XgO0gksO7NE"
+        }
+      ]
+    },
+    {
+      "id": "2026-12-30-horizont-4",
+      "section": "horizont",
+      "type": "Curiosité",
+      "lang": "fr",
+      "title": "30 décembre 1924 : l’univers devient beaucoup plus grand",
+      "teaser": "Il y a 102 ans, des astronomes se réunissent à Washington. En quelques jours, notre galaxie n’est plus toute seule.",
+      "readingMinutes": 4,
+      "blocks": [
+        {
+          "type": "image",
+          "src": "https://upload.wikimedia.org/wikipedia/commons/thumb/2/28/Andromeda_Galaxy_%28M31%29_%2846971926721%29.jpg/1280px-Andromeda_Galaxy_%28M31%29_%2846971926721%29.jpg",
+          "alt": "La galaxie d’Andromède",
+          "caption": "La galaxie d’Andromède. On peut la voir à l’œil nu quand le ciel est très noir",
+          "credit": "Photo : Giuseppe Donatiello, CC0"
+        },
+        {
+          "type": "p",
+          "text": "Le soir, tu regardes le ciel. Combien de galaxies existent ? Aujourd’hui, on parle de centaines de milliards, peut-être plus. Mais en 1924, beaucoup de savants pensaient : **une seule**, la nôtre."
+        },
+        {
+          "type": "h",
+          "text": "Une petite tache dans le ciel"
+        },
+        {
+          "type": "p",
+          "text": "Dans la constellation d’Andromède, il y a une tache pâle. Est-ce un nuage de gaz tout près de nous ? Ou un autre monde d’étoiles, très loin ? Les astronomes se disputaient à ce sujet depuis des années."
+        },
+        {
+          "type": "p",
+          "text": "En Californie, **Edwin Hubble** travaille avec le plus grand télescope de l’époque. En 1923, il photographie la tache et découvre une étoile spéciale : sa lumière monte et descend régulièrement. Tout content, il écrit sur la plaque de verre : **« VAR ! »**, pour *variable*."
+        },
+        {
+          "type": "image",
+          "src": "https://upload.wikimedia.org/wikipedia/commons/1/1a/Hubble_at_100-inch_%2819950424_cd3_07-CC%29.jpg",
+          "alt": "Edwin Hubble au télescope du mont Wilson",
+          "caption": "Edwin Hubble au télescope du mont Wilson",
+          "credit": "Photo : International Gemini Observatory/NOIRLab/NSF/AURA, CC BY 4.0"
+        },
+        {
+          "type": "youtube",
+          "id": "e9hILyTc0kw",
+          "caption": "La fameuse plaque « VAR ! », en anglais (Carnegie Science, 5 minutes)"
+        },
+        {
+          "type": "h",
+          "text": "Merci, Henrietta !"
+        },
+        {
+          "type": "p",
+          "text": "Pourquoi cette étoile est-elle si importante ? Grâce à **Henrietta Swan Leavitt**. Elle travaillait à l’observatoire de Harvard et regardait des milliers de photos du ciel. En 1912, elle montre une règle simple : plus une étoile de ce type change **lentement**, plus elle est **brillante** en réalité."
+        },
+        {
+          "type": "p",
+          "text": "Avec cette règle, on peut calculer la distance. C’est comme une lampe dans la nuit : si tu connais sa vraie force, tu sais si elle est près ou loin."
+        },
+        {
+          "type": "image",
+          "src": "https://upload.wikimedia.org/wikipedia/commons/thumb/0/0c/Henrietta_Swan_Leavitt.jpg/1280px-Henrietta_Swan_Leavitt.jpg",
+          "alt": "Portrait de Henrietta Swan Leavitt vers 1898",
+          "caption": "Henrietta Swan Leavitt, vers 1898",
+          "credit": "Photo : auteur inconnu, domaine public"
+        },
+        {
+          "type": "youtube",
+          "id": "pxycq3RA_h8",
+          "caption": "Son histoire en français (la fille dans la lune, 5 minutes)"
+        },
+        {
+          "type": "h",
+          "text": "La grande nouvelle"
+        },
+        {
+          "type": "p",
+          "text": "Le résultat de Hubble : Andromède est à environ **900 000 années-lumière**. C’est beaucoup trop loin pour être dans notre galaxie. C’est donc une **autre galaxie** !"
+        },
+        {
+          "type": "p",
+          "text": "Fin décembre 1924, les astronomes se retrouvent à Washington. Hubble n’est même pas là. Un collègue, Henry Norris Russell, lit son texte à sa place. Certains livres donnent la date du **30 décembre**, d’autres celle du **1er janvier 1925**. Une chose est sûre : après cette réunion, l’univers était immense."
+        },
+        {
+          "type": "p",
+          "text": "Harlow Shapley, un autre astronome, pensait le contraire. Quand il a reçu la lettre de Hubble, il a dit : « Voici la lettre qui a détruit mon univers. »"
+        },
+        {
+          "type": "youtube",
+          "id": "PrXj4Jx4O2U",
+          "caption": "Résumé en une minute, en anglais (Short)",
+          "short": true
+        },
+        {
+          "type": "facts",
+          "items": [
+            {
+              "label": "Distance selon Hubble",
+              "value": "environ 900 000 années-lumière"
+            },
+            {
+              "label": "Distance réelle",
+              "value": "environ 2,5 millions d’années-lumière"
+            },
+            {
+              "label": "La lumière que tu vois ce soir",
+              "value": "est partie il y a 2,5 millions d’années"
+            }
+          ]
+        },
+        {
+          "type": "callout",
+          "text": "**Mot du jour :** *à l’œil nu* veut dire « sans lunettes ni télescope ». Exemple : « Ce soir, je vois la Lune à l’œil nu. »"
+        }
+      ],
+      "sources": [
+        {
+          "title": "Space.com – 100 years ago, Edwin Hubble proved our galaxy isn’t alone",
+          "url": "https://www.space.com/the-universe/100-years-ago-edwin-hubble-proved-our-milky-way-galaxy-isnt-alone"
+        },
+        {
+          "title": "Discover Magazine – January 1, 1925: The Day We Discovered the Universe",
+          "url": "https://discovermagazine.com/the-sciences/january-1-1925-the-day-we-discovered-the-universe"
+        },
+        {
+          "title": "RallyPoint – Dec 30, 1924: Hubble reveals we are not alone",
+          "url": "https://www.rallypoint.com/shared-links/dec-30-1924-hubble-reveals-we-are-not-alone"
+        },
+        {
+          "title": "Wikimedia Commons – Andromeda Galaxy (M31) (46971926721).jpg",
+          "url": "https://commons.wikimedia.org/wiki/File:Andromeda_Galaxy_%28M31%29_%2846971926721%29.jpg"
+        },
+        {
+          "title": "Wikimedia Commons – Hubble at 100-inch (19950424 cd3 07-CC).jpg",
+          "url": "https://commons.wikimedia.org/wiki/File:Hubble_at_100-inch_%2819950424_cd3_07-CC%29.jpg"
+        },
+        {
+          "title": "YouTube – La fameuse plaque « VAR ! », en anglais (Carnegie Science, 5 minutes)",
+          "url": "https://www.youtube.com/watch?v=e9hILyTc0kw"
+        },
+        {
+          "title": "Wikimedia Commons – Henrietta Swan Leavitt.jpg",
+          "url": "https://commons.wikimedia.org/wiki/File:Henrietta_Swan_Leavitt.jpg"
+        },
+        {
+          "title": "YouTube – Son histoire en français (la fille dans la lune, 5 minutes)",
+          "url": "https://www.youtube.com/watch?v=pxycq3RA_h8"
+        },
+        {
+          "title": "YouTube – Résumé en une minute, en anglais (Short)",
+          "url": "https://www.youtube.com/watch?v=PrXj4Jx4O2U"
+        }
+      ]
+    }
+  ]
+}
