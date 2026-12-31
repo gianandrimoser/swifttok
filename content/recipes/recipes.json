@@ -3088,6 +3088,214 @@
       ],
       "tip": "Lässt sich am Vortag schichten und im Kühlschrank aufbewahren. Direkt daraus braucht sie im Ofen etwa 10 Minuten länger.",
       "why": "Kürbis und Spinat liefern viel Beta-Carotin, Ricotta und Käse bringen Eiweiss und Calcium mit."
+    },
+    {
+      "id": "raclette-ofenkartoffeln-birne",
+      "title": "Raclette-Ofenkartoffeln mit Birne, Cornichons und Nüsslisalat",
+      "diet": "vegi",
+      "time": "55 Min.",
+      "difficulty": "einfach",
+      "servings": 2,
+      "season": "Winter",
+      "featured": "2026-12-31",
+      "intro": "Alles, was an einem Raclette-Abend gut ist, auf einem einzigen Blech: knusprige Kartoffeln, geschmolzener Käse, süsse Birne und etwas Saures dazu. Ohne Öfeli und ohne langes Aufräumen.",
+      "ingredients": [
+        {
+          "qty": 700,
+          "unit": "g",
+          "item": "kleine festkochende Kartoffeln"
+        },
+        {
+          "qty": 2,
+          "unit": "EL",
+          "item": "Olivenöl"
+        },
+        {
+          "qty": 1,
+          "unit": "",
+          "item": "reife, aber feste Birne"
+        },
+        {
+          "qty": 1,
+          "unit": "",
+          "item": "rote Zwiebel"
+        },
+        {
+          "qty": 160,
+          "unit": "g",
+          "item": "Raclettekäse in Scheiben (für Vegi: mit mikrobiellem Lab)"
+        },
+        {
+          "qty": 6,
+          "unit": "",
+          "item": "Cornichons"
+        },
+        {
+          "qty": 2,
+          "unit": "EL",
+          "item": "Silberzwiebeln"
+        },
+        {
+          "qty": 80,
+          "unit": "g",
+          "item": "Nüsslisalat"
+        },
+        {
+          "qty": 30,
+          "unit": "g",
+          "item": "Baumnüsse"
+        },
+        {
+          "qty": 1,
+          "unit": "EL",
+          "item": "Apfelessig"
+        },
+        {
+          "qty": 2,
+          "unit": "EL",
+          "item": "Rapsöl"
+        },
+        {
+          "qty": 1,
+          "unit": "TL",
+          "item": "grobkörniger Senf"
+        },
+        {
+          "qty": 0.5,
+          "unit": "TL",
+          "item": "edelsüsser Paprika"
+        },
+        {
+          "qty": null,
+          "unit": "",
+          "item": "Salz, Pfeffer, Muskatnuss"
+        }
+      ],
+      "steps": [
+        "Backofen auf 200 Grad Umluft vorheizen. Kartoffeln waschen und mit Schale 15 Minuten in Salzwasser vorkochen. Abgiessen und kurz ausdampfen lassen.",
+        "Kartoffeln auf ein Blech mit Backpapier geben und mit einem Glasboden flach drücken, bis sie aufplatzen. Mit Olivenöl beträufeln, mit Salz, Pfeffer und Paprika würzen. 20 Minuten backen, bis die Ränder braun und knusprig sind.",
+        "Inzwischen Zwiebel in Ringe und Birne in schmale Schnitze schneiden. Baumnüsse grob hacken. Beides, Zwiebel und Birne, zwischen den Kartoffeln verteilen und 5 Minuten mitbacken.",
+        "Käse über die Kartoffeln legen, wenig Muskatnuss darüberreiben und nochmals 4 bis 5 Minuten backen, bis der Käse geschmolzen ist.",
+        "Für den Salat Essig, Senf, Salz und Pfeffer verrühren, Rapsöl darunterschlagen. Nüsslisalat waschen, gut trocknen und mit der Sauce mischen.",
+        "Cornichons halbieren und mit den Silberzwiebeln auf dem Blech verteilen. Baumnüsse darüberstreuen und mit dem Nüsslisalat servieren."
+      ],
+      "tip": "Nach dem Drücken die Kartoffeln nicht mehr bewegen. Nur so werden sie unten richtig knusprig.",
+      "why": "Kartoffeln mit Schale machen lange satt, und der Nüsslisalat bringt frisches Grün in den Winter."
+    },
+    {
+      "id": "gyoza-chinakohl-shiitake-tofu",
+      "title": "Gyoza mit Chinakohl, Shiitake und Tofu",
+      "diet": "vegan",
+      "time": "60 Min.",
+      "difficulty": "mittel",
+      "servings": 2,
+      "season": "Winter",
+      "featured": "2026-12-31",
+      "intro": "Teigtaschen gelten in China als Glücksbringer zum Neujahrsfest, weil ihre Form an alte Silberbarren erinnert. Unten knusprig, oben zart, und am schönsten zu zweit gefaltet.",
+      "ingredients": [
+        {
+          "qty": 24,
+          "unit": "",
+          "item": "Gyoza-Teigblätter (Asia-Laden, tiefgekühlt, vegan)"
+        },
+        {
+          "qty": 200,
+          "unit": "g",
+          "item": "Chinakohl"
+        },
+        {
+          "qty": 120,
+          "unit": "g",
+          "item": "Shiitake oder Champignons"
+        },
+        {
+          "qty": 120,
+          "unit": "g",
+          "item": "fester Tofu"
+        },
+        {
+          "qty": 1,
+          "unit": "",
+          "item": "Rüebli"
+        },
+        {
+          "qty": 2,
+          "unit": "",
+          "item": "Frühlingszwiebeln"
+        },
+        {
+          "qty": 1,
+          "unit": "",
+          "item": "Knoblauchzehe"
+        },
+        {
+          "qty": 15,
+          "unit": "g",
+          "item": "Ingwer"
+        },
+        {
+          "qty": 1,
+          "unit": "EL",
+          "item": "Sojasauce für die Füllung"
+        },
+        {
+          "qty": 1,
+          "unit": "TL",
+          "item": "geröstetes Sesamöl"
+        },
+        {
+          "qty": 1,
+          "unit": "TL",
+          "item": "Maisstärke"
+        },
+        {
+          "qty": 2,
+          "unit": "EL",
+          "item": "Rapsöl zum Braten"
+        },
+        {
+          "qty": 100,
+          "unit": "ml",
+          "item": "Wasser"
+        },
+        {
+          "qty": 3,
+          "unit": "EL",
+          "item": "Sojasauce für den Dip"
+        },
+        {
+          "qty": 1.5,
+          "unit": "EL",
+          "item": "Reisessig"
+        },
+        {
+          "qty": 1,
+          "unit": "TL",
+          "item": "Ahornsirup"
+        },
+        {
+          "qty": 1,
+          "unit": "EL",
+          "item": "Sesam"
+        },
+        {
+          "qty": null,
+          "unit": "",
+          "item": "Salz, Chiliflocken"
+        }
+      ],
+      "steps": [
+        "Teigblätter im Kühlschrank auftauen lassen. Chinakohl sehr fein hacken, mit einem halben Teelöffel Salz mischen und 10 Minuten stehen lassen. Danach in einem Tuch kräftig ausdrücken.",
+        "Pilze fein hacken, Rüebli fein reiben, Tofu zerbröseln. Knoblauch und Ingwer fein reiben, Frühlingszwiebeln in feine Ringe schneiden.",
+        "Pilze in 1 Teelöffel Rapsöl 5 Minuten braten, bis kein Wasser mehr austritt. Rüebli, Tofu, Knoblauch und Ingwer 2 Minuten mitbraten. Etwas abkühlen lassen.",
+        "Pilzmischung mit Chinakohl, der Hälfte der Frühlingszwiebeln, 1 Esslöffel Sojasauce, Sesamöl und Maisstärke mischen.",
+        "Je 1 gehäuften Teelöffel Füllung in die Mitte eines Teigblatts geben. Rand mit Wasser befeuchten, zum Halbmond falten und gut andrücken. Wer mag, legt den Rand in kleine Falten.",
+        "Restliches Rapsöl in einer beschichteten Pfanne mit Deckel erhitzen. Gyoza hineinsetzen und 2 bis 3 Minuten braten, bis der Boden goldbraun ist. Wasser dazugiessen (Vorsicht, es spritzt), sofort zudecken und 5 Minuten dämpfen.",
+        "Deckel abnehmen und fertig braten, bis das Wasser verdampft ist und die Böden wieder knusprig sind.",
+        "Sojasauce, Reisessig, Ahornsirup und Chiliflocken zum Dip verrühren. Gyoza mit Sesam und den restlichen Frühlingszwiebeln bestreuen und sofort essen."
+      ],
+      "tip": "Gleich die doppelte Menge falten und roh auf einem Blech einfrieren. Später direkt aus dem Tiefkühler braten und 2 Minuten länger dämpfen.",
+      "why": "Tofu liefert Eiweiss, Pilze und Sojasauce bringen viel Würze, und mit dem Chinakohl steckt gleich das Wintergemüse mit drin."
     }
   ]
 }
