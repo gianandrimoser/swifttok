@@ -1,0 +1,1862 @@
+{
+  "date": "2027-01-01",
+  "posts": [
+    {
+      "id": "2027-01-01-taylor-1",
+      "section": "taylor",
+      "type": "News",
+      "lang": "de",
+      "title": "Eine halbe Stunde vor Mitternacht: Taylors Neujahrsgruss",
+      "teaser": "Kein Auftritt, keine Bühne, keine grosse Ankündigung. Nur Taylor, ein Sofa und ein paar sehr nette Worte an alle, die auch auf dem Sofa sassen.",
+      "readingMinutes": 3,
+      "blocks": [
+        {
+          "type": "image",
+          "src": "https://upload.wikimedia.org/wikipedia/commons/thumb/c/cf/Newyearsball_loz_2025_01.png/1280px-Newyearsball_loz_2025_01.png",
+          "alt": "Der leuchtende Silvesterball am Times Square",
+          "caption": "Der berühmte Ball am Times Square, hier beim Jahreswechsel 2024/25",
+          "credit": "Foto: Alex Lozupone, CC BY 4.0"
+        },
+        {
+          "type": "p",
+          "text": "Millionen Menschen schauten gestern Nacht die grosse amerikanische Silvestershow mit **Ryan Seacrest**. Rund eine halbe Stunde vor Mitternacht, bei uns war es also etwa halb sechs Uhr früh, erschien plötzlich ein bekanntes Gesicht auf dem Bildschirm."
+        },
+        {
+          "type": "quote",
+          "text": "Hey guys, it's Taylor, and I just wanted to say happy new year to everybody at home.",
+          "by": "Taylor Swift in der Silvestershow"
+        },
+        {
+          "type": "h",
+          "text": "Silvester wie du und ich"
+        },
+        {
+          "type": "p",
+          "text": "Das Video war vorher aufgenommen. Taylor grüsste alle, die **vom Sofa aus** zuschauen, «just like I am», genau wie sie selbst. Danach waren Ryan und die Menschen am Times Square an der Reihe, und sie sagte, wie sehr sie sich auf die Auftritte freue. Fürs neue Jahr wünschte sie allen «high hopes and good vibes»."
+        },
+        {
+          "type": "p",
+          "text": "Und dann: «Happy New Year, you guys.» Fertig. Kein Countdown zu einem Album, kein geheimes Datum."
+        },
+        {
+          "type": "callout",
+          "text": "**Und die Theorie von gestern?** Viele Fans hofften nach dem «verdächtigen Gesicht» im Jahresrückblick auf eine Ankündigung. In den Berichten über den Neujahrsgruss steht davon nichts. Der Januar hat allerdings noch 30 Tage."
+        },
+        {
+          "type": "h",
+          "text": "Sie kennt die Show auch von der anderen Seite"
+        },
+        {
+          "type": "p",
+          "text": "Taylor stand selbst schon mehrmals am Times Square auf der Bühne. Ryan Seacrest erzählt dazu gerne eine Geschichte: Einmal fror sie neben ihm, und er legte ihr seinen **Mantel** um. Leider steckte darin noch seine ganze Technik fürs Ohr. So hörte plötzlich Taylor die Regie, und er hörte nichts mehr."
+        },
+        {
+          "type": "quote",
+          "text": "She was hosting the show for a full segment.",
+          "by": "Ryan Seacrest bei Good Morning America"
+        },
+        {
+          "type": "image",
+          "src": "https://upload.wikimedia.org/wikipedia/commons/8/8f/Taylor_Swift_2018.jpg",
+          "alt": "Taylor Swift auf der Bühne der Reputation Stadium Tour",
+          "caption": "Aus einer anderen Zeit: Taylor auf der Reputation Stadium Tour, Juli 2018",
+          "credit": "Foto: E Palen, CC BY 2.0"
+        },
+        {
+          "type": "h",
+          "text": "Was als Nächstes im Kalender steht"
+        },
+        {
+          "type": "facts",
+          "items": [
+            {
+              "label": "3. Januar",
+              "value": "Critics Choice Awards"
+            },
+            {
+              "label": "11. Januar",
+              "value": "Golden Globes, nominiert für den besten Filmsong"
+            },
+            {
+              "label": "21. Januar",
+              "value": "Bekanntgabe der Oscar-Nominationen"
+            },
+            {
+              "label": "7. Februar",
+              "value": "Grammys, fünf Nominationen"
+            }
+          ]
+        },
+        {
+          "type": "p",
+          "text": "Viermal Daumen drücken in gut fünf Wochen also. Bis dahin machen wir es wie Taylor: Sofa, Decke, gute Hoffnung."
+        }
+      ],
+      "sources": [
+        {
+          "title": "Rolling Stone – Taylor Swift delivers surprise message during New Year’s Rockin’ Eve",
+          "url": "https://www.rollingstone.com/music/music-news/taylor-swift-surprise-message-new-years-rockin-eve-1235685995/"
+        },
+        {
+          "title": "Deadline – Taylor Swift surprises New Year’s Rockin’ Eve audience with video message",
+          "url": "https://deadline.com/2026/12/taylor-swift-surprises-new-years-rockin-eve-audience-video-1237261113/"
+        },
+        {
+          "title": "NewsLantern – Zusammenfassung des Deadline-Artikels",
+          "url": "https://newslantern.com/news/31971/2027-01-01/taylor-swift-surprises-new-year-s-rockin-eve-audience-with-a-special"
+        },
+        {
+          "title": "EntertainmentNow – Ryan Seacrest und der Mantel",
+          "url": "https://entertainmentnow.com/american-idol/ryan-seacrest-taylor-swift-new-years-rockin-eve/"
+        },
+        {
+          "title": "Wikimedia Commons – Newyearsball loz 2025 01.png",
+          "url": "https://commons.wikimedia.org/wiki/File:Newyearsball_loz_2025_01.png"
+        },
+        {
+          "title": "Wikimedia Commons – Taylor Swift 2018.jpg",
+          "url": "https://commons.wikimedia.org/wiki/File:Taylor_Swift_2018.jpg"
+        }
+      ]
+    },
+    {
+      "id": "2027-01-01-taylor-2",
+      "section": "taylor",
+      "type": "Interview",
+      "lang": "en",
+      "title": "“When they stop coming for me”: Taylor at the piano, August 2019",
+      "teaser": "Two days after Lover came out, she told a Sunday-morning audience exactly what she was about to do. Hardly anyone grasped the scale of it.",
+      "readingMinutes": 4,
+      "blocks": [
+        {
+          "type": "youtube",
+          "id": "nDzhoofkRJI",
+          "caption": "The full portrait: Tracy Smith meets Taylor (CBS Sunday Morning, 12 minutes)"
+        },
+        {
+          "type": "p",
+          "text": "Some interviews improve with age, because we now know how the story ends. On **25 August 2019**, CBS broadcast a conversation between Taylor and the correspondent **Tracy Smith**. *Lover* was two days old. The tone is unhurried, the setting domestic, and tucked into the middle is one of the most consequential “yes”es in recent pop history."
+        },
+        {
+          "type": "h",
+          "text": "“Nobody knew”"
+        },
+        {
+          "type": "p",
+          "text": "That summer the recordings of her first six albums had been sold along with her old label. She learned of it, she says, when everybody else did: “when it hit the news”. Her family had no warning either. That her former label boss would sell did not astonish her. The identity of the buyer did."
+        },
+        {
+          "type": "p",
+          "text": "Would she consider recording those albums again? Smith asks. Would she really?"
+        },
+        {
+          "type": "quote",
+          "text": "Absolutely.",
+          "by": "Taylor, asked whether she would record her old albums again"
+        },
+        {
+          "type": "p",
+          "text": "It was easy to take this for bravado. Between 2021 and 2023 four re-recorded albums appeared, and in **May 2025** she announced that she had bought the originals back. The plan had been laid out on Sunday-morning television all along."
+        },
+        {
+          "type": "h",
+          "text": "A small dictionary of double standards"
+        },
+        {
+          "type": "p",
+          "text": "The passage most often quoted concerns language. There is, she argues, “a different vocabulary for men and women in the music industry”, and she supplies the entries herself:"
+        },
+        {
+          "type": "list",
+          "items": [
+            "A man is **strategic**; a woman doing the same thing is **calculated**.",
+            "A man is allowed to **react**; a woman can only **over-react**.",
+            "And there will always be someone asking: “Did she write all her own songs?”"
+          ],
+          "ordered": false
+        },
+        {
+          "type": "youtube",
+          "id": "kQq6kJ6pOdI",
+          "caption": "The vocabulary lesson in 28 seconds (CBS Sunday Morning)"
+        },
+        {
+          "type": "h",
+          "text": "On not forgiving, politely"
+        },
+        {
+          "type": "p",
+          "text": "Smith wonders why so many songs are addressed to her critics. The answer is a one-line manifesto: “When they stop coming for me, I will stop singing to them.”"
+        },
+        {
+          "type": "p",
+          "text": "What follows is gentler and, arguably, wiser. Taylor believes in forgiveness, but declines to treat it as compulsory. Sometimes, she suggests, one simply arrives at indifference, and life goes on from there."
+        },
+        {
+          "type": "quote",
+          "text": "You don't have to forgive and you don't have to forget to move on.",
+          "by": "Taylor Swift, CBS Sunday Morning"
+        },
+        {
+          "type": "youtube",
+          "id": "aIJqg60LWpE",
+          "caption": "Taylor on growing a thick skin (50 seconds)"
+        },
+        {
+          "type": "callout",
+          "text": "**Listen for:** the songwriting hours. Most ideas, she reports, turn up “in the middle of the night”. *Midnights* was still three years away, but the working conditions were evidently in place."
+        }
+      ],
+      "sources": [
+        {
+          "title": "CBS News – Taylor Swift on “Lover” and haters",
+          "url": "https://www.cbsnews.com/news/taylor-swift-on-lover-and-haters"
+        },
+        {
+          "title": "CBS News – Preview: sexist labels in the music industry",
+          "url": "https://www.cbsnews.com/amp/news/taylor-swift-preview-sexist-labels-in-the-music-industry"
+        },
+        {
+          "title": "Rolling Stone – Taylor Swift on CBS Sunday Morning",
+          "url": "https://www.rollingstone.com/music/music-news/taylor-swift-cbs-sunday-morning-876137/"
+        },
+        {
+          "title": "Yahoo – Taylor Swift on her haters",
+          "url": "https://news.yahoo.com/taylor-swift-her-haters-apos-161746317.html"
+        },
+        {
+          "title": "YouTube – The full portrait: Tracy Smith meets Taylor (CBS Sunday Morning, 12 minutes)",
+          "url": "https://www.youtube.com/watch?v=nDzhoofkRJI"
+        },
+        {
+          "title": "YouTube – The vocabulary lesson in 28 seconds (CBS Sunday Morning)",
+          "url": "https://www.youtube.com/watch?v=kQq6kJ6pOdI"
+        },
+        {
+          "title": "YouTube – Taylor on growing a thick skin (50 seconds)",
+          "url": "https://www.youtube.com/watch?v=aIJqg60LWpE"
+        }
+      ]
+    },
+    {
+      "id": "2027-01-01-taylor-3",
+      "section": "taylor",
+      "type": "Lyrics-Analyse",
+      "lang": "en",
+      "title": "“New Year’s Day”: love is whoever helps with the bottles",
+      "teaser": "Midnight gets all the songs. Taylor wrote one about the morning after, when the glitter is on the floor and somebody has to sweep it up.",
+      "readingMinutes": 4,
+      "blocks": [
+        {
+          "type": "image",
+          "src": "https://upload.wikimedia.org/wikipedia/commons/thumb/9/99/Taylor_Swift_-_Reputation_Tour_Seattle_-_Long_Live-New_Years_Day.jpg/1280px-Taylor_Swift_-_Reputation_Tour_Seattle_-_Long_Live-New_Years_Day.jpg",
+          "alt": "Taylor Swift am Klavier auf der Reputation Stadium Tour in Seattle",
+          "caption": "Seattle, 22 May 2018: the very moment of the “Long Live” / “New Year’s Day” medley",
+          "credit": "Photo: Ronald Woan, CC BY-SA 2.0"
+        },
+        {
+          "type": "p",
+          "text": "We promised it yesterday, and today is the only possible date. *New Year’s Day* is the last track on **reputation** (2017), an album of snakes, sirens and slamming doors. Then, at the very end, everything falls silent and somebody sits down at a **piano**."
+        },
+        {
+          "type": "h",
+          "text": "The wrong question about midnight"
+        },
+        {
+          "type": "p",
+          "text": "The idea came from a New Year’s Eve party in London. Everyone, Taylor explained, obsesses over whom you will kiss at midnight. She found a different question far more romantic: who will deal with you **the next day**? That, she said, “states more of a permanence”."
+        },
+        {
+          "type": "p",
+          "text": "So the song opens not with fireworks but with debris: glitter on the floor, girls carrying their shoes, candle wax, empty bottles. It is hardly the customary scenery of a love song. Yet the offer at its centre is quietly enormous. Anyone can want your midnights. This person is volunteering for the **washing-up**."
+        },
+        {
+          "type": "h",
+          "text": "The sentence that turns around"
+        },
+        {
+          "type": "p",
+          "text": "In the second half the song grows anxious. It looks ahead to a possible future in which these two have become strangers, and it dreads recognising a familiar **laugh** from across a room. One line, one sound, and a whole lost relationship is there."
+        },
+        {
+          "type": "p",
+          "text": "Then comes the advice to hold on to the memories, and its mirror image: they will hold on to you. Grammatically it is a trivial reversal. Emotionally it is the entire song. We believe we are keeping our memories; in truth they are keeping us."
+        },
+        {
+          "type": "youtube",
+          "id": "gEHCXl4J9Qo",
+          "caption": "The first performance, in her living room in Rhode Island, surrounded by fans (ABC, 3 minutes)"
+        },
+        {
+          "type": "h",
+          "text": "Three squeezes of a hand"
+        },
+        {
+          "type": "p",
+          "text": "On 13 November 2017 Taylor sang it on *The Tonight Show*. Jimmy Fallon had just lost his mother, **Gloria**. That evening he had told the audience how, when he was a child, she used to squeeze his hand three times to say “I love you”, and how he would squeeze back."
+        },
+        {
+          "type": "p",
+          "text": "Taylor then sang a line about a hand being squeezed **three times** in the back of a taxi. It had been on the album for days; nobody had planned it. The producer Mike DiCenzo later wrote that he had nearly gasped, and called it “a beautiful coincidence in a beautiful performance”."
+        },
+        {
+          "type": "youtube",
+          "id": "Q2P58YWVZTY",
+          "caption": "Live from the reputation Secret Sessions (Taylor Nation, 3½ minutes)"
+        },
+        {
+          "type": "callout",
+          "text": "**Written at speed:** co-writer Jack Antonoff has said that no song on *reputation* was finished faster. The recording keeps its rough “scratch takes”, including stray noises from the room. Put on headphones and you can hear the morning."
+        },
+        {
+          "type": "p",
+          "text": "If you are reading this with a bin bag in one hand: congratulations. According to Taylor Swift, you are in the romantic part."
+        }
+      ],
+      "sources": [
+        {
+          "title": "Wikipedia – New Year’s Day (Taylor Swift song)",
+          "url": "https://en.wikipedia.org/wiki/New_Year%27s_Day_(Taylor_Swift_song)"
+        },
+        {
+          "title": "Songfacts – New Year’s Day",
+          "url": "https://www.songfacts.com/facts/taylor-swift/new-years-day"
+        },
+        {
+          "title": "TIME – Taylor Swift’s performance on Jimmy Fallon",
+          "url": "https://time.com/5023187/taylor-swift-fallon-new-years-day/"
+        },
+        {
+          "title": "Swiftly Sung Stories – New Year’s Day meaning",
+          "url": "https://swiftlysungstories.com/new-years-day-song-meaning"
+        },
+        {
+          "title": "Wikimedia Commons – Taylor Swift - Reputation Tour Seattle - Long Live-New Years Day.jpg",
+          "url": "https://commons.wikimedia.org/wiki/File:Taylor_Swift_-_Reputation_Tour_Seattle_-_Long_Live-New_Years_Day.jpg"
+        },
+        {
+          "title": "YouTube – The first performance, in her living room in Rhode Island, surrounded by fans (ABC, 3 minutes)",
+          "url": "https://www.youtube.com/watch?v=gEHCXl4J9Qo"
+        },
+        {
+          "title": "YouTube – Live from the reputation Secret Sessions (Taylor Nation, 3½ minutes)",
+          "url": "https://www.youtube.com/watch?v=Q2P58YWVZTY"
+        }
+      ]
+    },
+    {
+      "id": "2027-01-01-taylor-4",
+      "section": "taylor",
+      "type": "Klassiker",
+      "lang": "fr",
+      "title": "« You Belong With Me » : Taylor contre Taylor",
+      "teaser": "Une fille avec des lunettes, une fille très populaire et un garçon qui ne comprend rien. Dans ce clip, Taylor joue les deux filles !",
+      "readingMinutes": 3,
+      "blocks": [
+        {
+          "type": "youtube",
+          "id": "VuNIsY6JdUw",
+          "caption": "« You Belong With Me », le clip officiel (4 minutes)"
+        },
+        {
+          "type": "p",
+          "text": "Tout commence par un **coup de téléphone**. Taylor entend un ami qui parle avec sa copine. Elle est fâchée, et lui, il s’excuse encore et encore. Taylor trouve cela injuste. Elle imagine alors une autre fille : la voisine, qui comprend bien ce garçon et qui l’aime en secret."
+        },
+        {
+          "type": "h",
+          "text": "Une chanson écrite très vite"
+        },
+        {
+          "type": "p",
+          "text": "Taylor appelle **Liz Rose**, avec qui elle écrit souvent. Elles terminent la chanson en une seule fois. Selon Liz, elles l’ont écrite **la veille** de l’enregistrement !"
+        },
+        {
+          "type": "p",
+          "text": "L’idée est simple : l’autre fille porte des talons, moi, je porte des baskets. Tout le monde comprend tout de suite. Qui n’a jamais pensé : « Mais regarde, je suis là » ?"
+        },
+        {
+          "type": "h",
+          "text": "Deux jours dans un vrai lycée"
+        },
+        {
+          "type": "p",
+          "text": "Le clip est tourné dans le Tennessee, en deux jours. L’école est un vrai lycée, et beaucoup de figurants sont de **vrais élèves**. Taylor porte une perruque brune pour jouer la fille populaire. Quand les deux filles sont dans la même scène, une autre personne la remplace pour l’un des deux rôles."
+        },
+        {
+          "type": "facts",
+          "items": [
+            {
+              "label": "Album",
+              "value": "Fearless (2008)"
+            },
+            {
+              "label": "Clip",
+              "value": "première le 4 mai 2009"
+            },
+            {
+              "label": "Réalisateur",
+              "value": "Roman White"
+            },
+            {
+              "label": "Le garçon",
+              "value": "l’acteur Lucas Till"
+            },
+            {
+              "label": "Aux États-Unis",
+              "value": "numéro 2 au classement général"
+            }
+          ]
+        },
+        {
+          "type": "gallery",
+          "caption": "La tournée Fearless, en 2009",
+          "images": [
+            {
+              "src": "https://upload.wikimedia.org/wikipedia/commons/thumb/5/58/Taylor_Swift_St._Louis_04.25.09.JPG/1280px-Taylor_Swift_St._Louis_04.25.09.JPG",
+              "alt": "Taylor Swift sur scène à Saint-Louis en 2009",
+              "caption": "Saint-Louis, avril 2009",
+              "credit": "Photo : Braylyn Skidmore, CC BY-SA 4.0"
+            },
+            {
+              "src": "https://upload.wikimedia.org/wikipedia/commons/a/ad/YouBelongWithMeTour.JPG",
+              "alt": "Taylor Swift chante You Belong With Me à Pittsburgh",
+              "caption": "« You Belong With Me » à Pittsburgh, octobre 2009",
+              "credit": "Photo : Gilliganfanatic, CC BY-SA 3.0"
+            }
+          ]
+        },
+        {
+          "type": "h",
+          "text": "Le prix et le beau geste"
+        },
+        {
+          "type": "p",
+          "text": "En septembre 2009, le clip gagne un prix aux **MTV Video Music Awards**. Mais Kanye West monte sur scène et coupe la parole à Taylor. Elle a 19 ans et ne peut pas finir son discours."
+        },
+        {
+          "type": "p",
+          "text": "Plus tard dans la soirée, **Beyoncé** gagne le grand prix. Elle invite alors Taylor à revenir et lui laisse la place. Beaucoup de gens se souviennent de la dispute. Nous, on préfère se souvenir de ce geste."
+        },
+        {
+          "type": "youtube",
+          "id": "5FODVFJZlTg",
+          "caption": "Taylor raconte l’histoire de la chanson (chaîne officielle, 4 minutes)"
+        },
+        {
+          "type": "callout",
+          "text": "**Mot du jour :** *la perruque* = die Perücke. « Taylor porte une perruque brune. » Et *la veille* = am Tag davor. Hier, c’était donc la veille du Nouvel An !"
+        },
+        {
+          "type": "p",
+          "text": "En 2021, Taylor a réenregistré la chanson. Un tout petit mot a changé : « the room » est devenu « **my** room ». Les fans y voient un signe : maintenant, cette chanson est vraiment à elle."
+        }
+      ],
+      "sources": [
+        {
+          "title": "Wikipedia – You Belong with Me",
+          "url": "https://en.wikipedia.org/wiki/You_Belong_with_Me"
+        },
+        {
+          "title": "Songfacts – You Belong With Me",
+          "url": "https://www.songfacts.com/facts/taylor-swift/you-belong-with-me"
+        },
+        {
+          "title": "YouTube – « You Belong With Me », le clip officiel (4 minutes)",
+          "url": "https://www.youtube.com/watch?v=VuNIsY6JdUw"
+        },
+        {
+          "title": "Wikimedia Commons – Taylor Swift St. Louis 04.25.09.JPG",
+          "url": "https://commons.wikimedia.org/wiki/File:Taylor_Swift_St._Louis_04.25.09.JPG"
+        },
+        {
+          "title": "Wikimedia Commons – YouBelongWithMeTour.JPG",
+          "url": "https://commons.wikimedia.org/wiki/File:YouBelongWithMeTour.JPG"
+        },
+        {
+          "title": "YouTube – Taylor raconte l’histoire de la chanson (chaîne officielle, 4 minutes)",
+          "url": "https://www.youtube.com/watch?v=5FODVFJZlTg"
+        }
+      ]
+    },
+    {
+      "id": "2027-01-01-onedirection-1",
+      "section": "onedirection",
+      "type": "News",
+      "lang": "de",
+      "title": "1D-Kalender 2027: wer wann wo singt",
+      "teaser": "Drei Tourneen, ein Dutzend Länder und eine falsche Schlagzeile. Alles, was du dir für das neue Jahr eintragen kannst.",
+      "readingMinutes": 4,
+      "blocks": [
+        {
+          "type": "gallery",
+          "caption": "Zwei von dreien, die 2027 unterwegs sind",
+          "images": [
+            {
+              "src": "https://upload.wikimedia.org/wikipedia/commons/thumb/e/e5/Lt_hard_rock_2023_2.jpg/1280px-Lt_hard_rock_2023_2.jpg",
+              "alt": "Louis Tomlinson auf der Bühne",
+              "caption": "Louis in Florida, Juli 2023",
+              "credit": "Foto: Starklinson, CC BY-SA 4.0"
+            },
+            {
+              "src": "https://upload.wikimedia.org/wikipedia/commons/thumb/8/83/Niall_Horan_4_%2840299212154%29.jpg/1280px-Niall_Horan_4_%2840299212154%29.jpg",
+              "alt": "Niall Horan auf der Bühne",
+              "caption": "Niall im März 2018",
+              "credit": "Foto: marcen27, CC BY 2.0"
+            }
+          ]
+        },
+        {
+          "type": "p",
+          "text": "Neues Jahr, neue Agenda. Wir haben gesammelt, was für **Niall, Louis und Zayn** angekündigt ist. Harry bekommt heute seinen eigenen Beitrag, denn seine Liste ist lang."
+        },
+        {
+          "type": "h",
+          "text": "Zuerst: Nein, es gibt keine Reunion-Tour"
+        },
+        {
+          "type": "p",
+          "text": "Im Netz taucht gerade eine Schlagzeile auf, die eine One-Direction-Comebacktour 2027 mit Städten und Daten verspricht. Ausgerechnet auf einem Baseball-Blog. Auf den offiziellen Kanälen und bei den grossen Ticketanbietern steht **nichts** davon. Louis sagte erst im Oktober 2025, er könne sich im Moment keinen Zeitpunkt vorstellen, an dem sich das für ihn richtig anfühlen würde. Ohne Liam ist das sehr verständlich."
+        },
+        {
+          "type": "callout",
+          "text": "**Kleiner Echtheitstest:** Steht es auf der Website der Künstler? Berichtet ein grosses Musikmagazin? Gibt es einen offiziellen Ticketlink? Dreimal nein heisst: nicht teilen."
+        },
+        {
+          "type": "h",
+          "text": "Niall: «Dinner Party» reist weiter"
+        },
+        {
+          "type": "list",
+          "items": [
+            "**10. bis 19. Februar:** Adelaide, Melbourne, Sydney und Brisbane",
+            "**17. März bis 29. Mai:** Nordamerika, von St. Paul bis Vancouver",
+            "**7. bis 11. Mai:** Mexiko-Stadt und Guadalajara"
+          ],
+          "ordered": false
+        },
+        {
+          "type": "p",
+          "text": "Die fünf abgesagten US-Städte fehlen auf der Liste. Übrig bleiben **28 Konzerte**."
+        },
+        {
+          "type": "h",
+          "text": "Louis: zuerst Lateinamerika, dann Sommerfestivals"
+        },
+        {
+          "type": "list",
+          "items": [
+            "**31. März bis 10. April:** Santiago, Buenos Aires, zweimal São Paulo und Mexiko-Stadt",
+            "**18. Juni:** Helsinki",
+            "**22. Juni:** Tollwood, **München**",
+            "**3. und 5. Juli:** Vigo und Sevilla",
+            "**8. und 10. Juli:** Bari und **Lucca**",
+            "**23. und 24. Juli:** sein eigenes Festival «Away From Home» in Figueira da Foz, Portugal"
+          ],
+          "ordered": false
+        },
+        {
+          "type": "youtube",
+          "id": "YZjOl4lzZ7Y",
+          "caption": "Louis im Sommer 2027 (Short von einer Fanseite)",
+          "short": true
+        },
+        {
+          "type": "h",
+          "text": "Zayn: fünf besondere Abende"
+        },
+        {
+          "type": "p",
+          "text": "**4. und 5. März** bei Washington, **10., 12. und 13. März** in Las Vegas. Mehr ist in Nordamerika nicht geplant, für Europa gibt es bisher keine Daten."
+        },
+        {
+          "type": "facts",
+          "items": [
+            {
+              "label": "Am nächsten von Luzern",
+              "value": "München, 22. Juni (Louis)"
+            },
+            {
+              "label": "Am schönsten für Ferien",
+              "value": "Lucca, 10. Juli (Louis)"
+            },
+            {
+              "label": "Ganz weit weg",
+              "value": "Brisbane, 19. Februar (Niall)"
+            }
+          ]
+        },
+        {
+          "type": "p",
+          "text": "Und falls du am 22. Juni noch nichts vorhast: Das Tollwood ist ein Sommerfestival im Olympiapark, und ein Dienstagabend in München lässt sich wunderbar verlängern."
+        }
+      ],
+      "sources": [
+        {
+          "title": "Louis Tomlinson – offizielle Tourdaten",
+          "url": "https://louis-tomlinson.com/"
+        },
+        {
+          "title": "A Digital Boom – Niall Horan Tour 2027: All dates",
+          "url": "https://adigitalboom.com/culture/niall-horan-tour-2027/"
+        },
+        {
+          "title": "Pedestrian – Niall Horan Australian tour",
+          "url": "https://www.pedestrian.tv/music/niall-horan-australian-tour"
+        },
+        {
+          "title": "TourAlert – Is One Direction touring in 2027? (Stand 31. Dez. 2026)",
+          "url": "https://touralert.io/artist/one-direction"
+        },
+        {
+          "title": "Documentary Tube – What each member has said about reuniting",
+          "url": "https://www.documentarytube.com/blog/everything-one-direction-have-said-about-reuniting/"
+        },
+        {
+          "title": "Wikimedia Commons – Lt hard rock 2023 2.jpg",
+          "url": "https://commons.wikimedia.org/wiki/File:Lt_hard_rock_2023_2.jpg"
+        },
+        {
+          "title": "Wikimedia Commons – Niall Horan 4 (40299212154).jpg",
+          "url": "https://commons.wikimedia.org/wiki/File:Niall_Horan_4_%2840299212154%29.jpg"
+        },
+        {
+          "title": "YouTube – Louis im Sommer 2027 (Short von einer Fanseite)",
+          "url": "https://www.youtube.com/watch?v=YZjOl4lzZ7Y"
+        }
+      ]
+    },
+    {
+      "id": "2027-01-01-onedirection-2",
+      "section": "onedirection",
+      "type": "Interview",
+      "lang": "en",
+      "title": "Niall and Lewis Capaldi sit a friendship exam",
+      "teaser": "One minute of uninterrupted hugging, some dubious dancing and a great many compliments. They pass, though not with dignity.",
+      "readingMinutes": 4,
+      "blocks": [
+        {
+          "type": "youtube",
+          "id": "qJl1p0W5-y4",
+          "caption": "The complete examination: Niall and Lewis (Glamour, 12½ minutes)"
+        },
+        {
+          "type": "p",
+          "text": "There is a genre of interview in which two celebrities pretend to be friends. This is not it. In 2019 *Glamour* sat **Niall Horan** and **Lewis Capaldi** side by side, handed them a list of tasks and, sensibly, got out of the way."
+        },
+        {
+          "type": "h",
+          "text": "The origin story, heavily revised"
+        },
+        {
+          "type": "p",
+          "text": "How did they meet? Lewis obliges with his own version: a struggling newcomer by the name of Niall had approached him, desperate for guidance, and addressed him as “the best solo artist in the world”."
+        },
+        {
+          "type": "p",
+          "text": "The truth is rather sweeter. It was **Niall** who got in touch, in 2017, having come across Lewis’s music online. Lewis has said since that he was “one of the first to reach out”. The following year Niall invited him to open a show in Glasgow. Their first encounter in person fell on **St Patrick’s Day**, and left a lasting impression."
+        },
+        {
+          "type": "quote",
+          "text": "First time I ever met him I just thought he was a lunatic.",
+          "by": "Niall Horan, fondly"
+        },
+        {
+          "type": "image",
+          "src": "https://upload.wikimedia.org/wikipedia/commons/thumb/4/4a/Lewis_Capaldi_-_Ilosaarirock_2018_-_04.jpg/1280px-Lewis_Capaldi_-_Ilosaarirock_2018_-_04.jpg",
+          "alt": "Lewis Capaldi sings at a festival in Finland",
+          "caption": "Lewis in Finland, July 2018, the year the friendship took off",
+          "credit": "Photo: Tuomas Vitikainen, CC BY-SA 4.0"
+        },
+        {
+          "type": "h",
+          "text": "The syllabus"
+        },
+        {
+          "type": "list",
+          "items": [
+            "Pay one another a sincere compliment",
+            "Sing in harmony",
+            "Copy each other’s dance moves",
+            "Hug. For a full **minute**"
+          ],
+          "ordered": false
+        },
+        {
+          "type": "p",
+          "text": "The last of these is the comic heart of the film. Ten seconds are charming. A full minute, it turns out, is an eternity. At the end Lewis declares it, with immense formality, “a lovely experience”."
+        },
+        {
+          "type": "youtube",
+          "id": "7ACX3UIdNDU",
+          "caption": "Niall on Lewis (Short, Zach Sang Show)",
+          "short": true
+        },
+        {
+          "type": "h",
+          "text": "What lies under the nonsense"
+        },
+        {
+          "type": "p",
+          "text": "The jokes would be less funny if the affection were not so plain. When Lewis had to cancel concerts for the sake of his health in 2023, Niall was among those who publicly stood by him. And he has never stinted on praise: the funniest person he knows, he says, and one he is “so proud of”."
+        },
+        {
+          "type": "p",
+          "text": "They have busked together in Dublin, filmed a documentary on the road to Mullingar, and written a song over a Chinese takeaway. Niall’s verdict on that masterpiece: “a very good song actually. Actually, it could be terrible.”"
+        },
+        {
+          "type": "youtube",
+          "id": "lG6miI3Sajs",
+          "caption": "No jokes, just two voices: “I Still Haven’t Found What I’m Looking For” (2½ minutes)"
+        },
+        {
+          "type": "callout",
+          "text": "**A resolution worth stealing:** write first. This whole friendship exists because one person told another, a perfect stranger, that he liked his songs."
+        }
+      ],
+      "sources": [
+        {
+          "title": "Entertainment.ie – Niall Horan and Lewis Capaldi’s joint interview",
+          "url": "https://entertainment.ie/trending/in-case-you-missed-it-best-friends-niall-horan-and-lewis-capaldi-just-gave-the-best-joint-interview-ever-427438"
+        },
+        {
+          "title": "Capital – Inside Niall Horan & Lewis Capaldi’s friendship",
+          "url": "https://www.capitalfm.com/artists/niall-horan/friendship-collaboration-timeline-bff-bruises/"
+        },
+        {
+          "title": "Yahoo / Independent – Niall Horan pays tribute to “solid friend” Lewis Capaldi",
+          "url": "https://sg.news.yahoo.com/niall-horan-pays-tribute-solid-230100670.html"
+        },
+        {
+          "title": "YouTube – The complete examination: Niall and Lewis (Glamour, 12½ minutes)",
+          "url": "https://www.youtube.com/watch?v=qJl1p0W5-y4"
+        },
+        {
+          "title": "Wikimedia Commons – Lewis Capaldi - Ilosaarirock 2018 - 04.jpg",
+          "url": "https://commons.wikimedia.org/wiki/File:Lewis_Capaldi_-_Ilosaarirock_2018_-_04.jpg"
+        },
+        {
+          "title": "YouTube – Niall on Lewis (Short, Zach Sang Show)",
+          "url": "https://www.youtube.com/watch?v=7ACX3UIdNDU"
+        },
+        {
+          "title": "YouTube – No jokes, just two voices: “I Still Haven’t Found What I’m Looking For” (2½ minutes)",
+          "url": "https://www.youtube.com/watch?v=lG6miI3Sajs"
+        }
+      ]
+    },
+    {
+      "id": "2027-01-01-onedirection-3",
+      "section": "onedirection",
+      "type": "Klassiker",
+      "lang": "fr",
+      "title": "« One Thing » : une journée un peu folle à Londres",
+      "teaser": "Un bus rouge, une bataille de parapluies et une danse avec les coudes. Ce clip a presque quinze ans et il donne toujours le sourire.",
+      "readingMinutes": 3,
+      "blocks": [
+        {
+          "type": "youtube",
+          "id": "Y1xs_xPb46M",
+          "caption": "« One Thing », le clip officiel (3 minutes)"
+        },
+        {
+          "type": "p",
+          "text": "Le **6 janvier 2012**, « One Thing » sort dans plusieurs pays d’Europe. C’est le troisième single de One Direction, après « What Makes You Beautiful » et « Gotta Be You ». Une semaine plus tard, le 13 janvier, le clip arrive sur YouTube."
+        },
+        {
+          "type": "h",
+          "text": "Deux chansons, une seule idée"
+        },
+        {
+          "type": "p",
+          "text": "Au début, il y avait **deux chansons** différentes. Puis les auteurs, deux Suédois et un Américain, ont eu une idée : ils ont pris un morceau de la première et un morceau de la deuxième. Selon le producteur Carl Falk, tout a trouvé sa place d’un coup."
+        },
+        {
+          "type": "h",
+          "text": "Le tournage"
+        },
+        {
+          "type": "p",
+          "text": "Le 28 novembre 2011, les cinq garçons se promènent dans Londres. Le groupe invite les fans **sur Twitter** : venez à Trafalgar Square ! Et les fans viennent, bien sûr."
+        },
+        {
+          "type": "p",
+          "text": "Le réalisateur, Declan Whitebloom, pense aux films des **Beatles** et des Monkees : des amis, une ville, beaucoup de bêtises. Il n’y a pas vraiment d’histoire. Les garçons doivent seulement être eux-mêmes."
+        },
+        {
+          "type": "quote",
+          "text": "We've just got to really be ourselves and have loads of fun.",
+          "by": "Louis, pendant le tournage"
+        },
+        {
+          "type": "list",
+          "items": [
+            "Zayn et Louis font une **bataille de parapluies** à Battersea Park. Niall commente, comme un match de foot.",
+            "Zayn embrasse Liam pour rire.",
+            "Harry fait une petite **sieste** entre deux scènes. Liam le montre à la caméra."
+          ],
+          "ordered": false
+        },
+        {
+          "type": "youtube",
+          "id": "5cBBFNJZk3A",
+          "caption": "Derrière la caméra : parapluies, fans et sieste (4 minutes)"
+        },
+        {
+          "type": "h",
+          "text": "La danse des coudes"
+        },
+        {
+          "type": "p",
+          "text": "Devant le bus rouge, les cinq font une danse très spéciale avec les coudes. Les fans ont vite remarqué la ressemblance : elle rappelle une scène du film comique *The Inbetweeners*, sorti en 2011."
+        },
+        {
+          "type": "gallery",
+          "caption": "One Direction en 2012, l’année de « One Thing »",
+          "images": [
+            {
+              "src": "https://upload.wikimedia.org/wikipedia/commons/thumb/0/02/Liam_Payne%2C_Niall_Horan_and_Harry_Styles_Glasgow.jpg/1280px-Liam_Payne%2C_Niall_Horan_and_Harry_Styles_Glasgow.jpg",
+              "alt": "Liam, Niall et Harry sur scène à Glasgow",
+              "caption": "Liam, Niall et Harry à Glasgow, le 14 janvier 2012, un jour après la sortie du clip",
+              "credit": "Photo : Fiona McKinlay, CC BY-SA 2.0"
+            },
+            {
+              "src": "https://upload.wikimedia.org/wikipedia/commons/9/90/One_Direction_24.jpg",
+              "alt": "One Direction sur scène en février 2012",
+              "caption": "Sur scène, en février 2012",
+              "credit": "Photo : Jasmine Mueller, CC BY-SA 2.0"
+            }
+          ]
+        },
+        {
+          "type": "facts",
+          "items": [
+            {
+              "label": "Album",
+              "value": "Up All Night"
+            },
+            {
+              "label": "Royaume-Uni",
+              "value": "numéro 9"
+            },
+            {
+              "label": "Australie",
+              "value": "numéro 3"
+            },
+            {
+              "label": "États-Unis",
+              "value": "numéro 39"
+            }
+          ]
+        },
+        {
+          "type": "callout",
+          "text": "**Mot du jour :** *la sieste* = das Nickerchen. « Harry fait la sieste. » Le 1er janvier, c’est une très bonne idée pour tout le monde."
+        }
+      ],
+      "sources": [
+        {
+          "title": "Wikipedia – One Thing (One Direction song)",
+          "url": "https://en.wikipedia.org/wiki/One_Thing_(One_Direction_song)"
+        },
+        {
+          "title": "Capital – One Thing, behind the scenes (26 janvier 2012)",
+          "url": "https://www.capitalfm.com/artists/one-direction/news/one-thing-behind-the-scenes-making-of/"
+        },
+        {
+          "title": "Capital – The Inbetweeners elbow dance (15 janvier 2012)",
+          "url": "https://capitalfm.com/artists/one-direction/news/the-inbetweeners-elbow-dance-one-thing"
+        },
+        {
+          "title": "Capital – One Thing, le nouveau clip",
+          "url": "https://www.capitalfm.com/artists/one-direction/news/one-thing-new-video/"
+        },
+        {
+          "title": "YouTube – « One Thing », le clip officiel (3 minutes)",
+          "url": "https://www.youtube.com/watch?v=Y1xs_xPb46M"
+        },
+        {
+          "title": "YouTube – Derrière la caméra : parapluies, fans et sieste (4 minutes)",
+          "url": "https://www.youtube.com/watch?v=5cBBFNJZk3A"
+        },
+        {
+          "title": "Wikimedia Commons – Liam Payne, Niall Horan and Harry Styles Glasgow.jpg",
+          "url": "https://commons.wikimedia.org/wiki/File:Liam_Payne%2C_Niall_Horan_and_Harry_Styles_Glasgow.jpg"
+        },
+        {
+          "title": "Wikimedia Commons – One Direction 24.jpg",
+          "url": "https://commons.wikimedia.org/wiki/File:One_Direction_24.jpg"
+        }
+      ]
+    },
+    {
+      "id": "2027-01-01-onedirection-4",
+      "section": "onedirection",
+      "type": "Insider",
+      "lang": "de",
+      "title": "«Fireproof»: ein Geschenk, das genau 24 Stunden hielt",
+      "teaser": "An einem Montag im September 2014 verschenkten One Direction einen Song. Einen Tag später hatten ihn über eine Million Menschen.",
+      "readingMinutes": 3,
+      "blocks": [
+        {
+          "type": "image",
+          "src": "https://upload.wikimedia.org/wikipedia/commons/thumb/3/34/Chicago_IMG_8917_%2821423232609%29.jpg/1280px-Chicago_IMG_8917_%2821423232609%29.jpg",
+          "alt": "One Direction auf der Stadionbühne in Chicago",
+          "caption": "One Direction im Soldier Field in Chicago, 23. August 2015",
+          "credit": "Foto: Mary Moline, CC BY 2.0"
+        },
+        {
+          "type": "p",
+          "text": "Normalerweise beginnt ein neues Album mit einer lauten Single, einem teuren Video und viel Werbung. Am **8. September 2014** machten One Direction das Gegenteil. Sie kündigten ihr viertes Album *FOUR* an und stellten dazu ein leises Lied auf ihre Website. Gratis, aber nur **für einen Tag**."
+        },
+        {
+          "type": "h",
+          "text": "Ein Dankeschön mit Folgen"
+        },
+        {
+          "type": "p",
+          "text": "«Fireproof» war als Geschenk an die Fans gedacht. Die nahmen es an, und wie:"
+        },
+        {
+          "type": "facts",
+          "items": [
+            {
+              "label": "Downloads in 24 Stunden",
+              "value": "1’089’278"
+            },
+            {
+              "label": "Tweets dazu",
+              "value": "rund 1,7 Millionen"
+            },
+            {
+              "label": "Rekord",
+              "value": "meistgeladener Gratis-Song in dieser Zeit"
+            },
+            {
+              "label": "Album FOUR",
+              "value": "erschien am 17. November 2014"
+            }
+          ]
+        },
+        {
+          "type": "p",
+          "text": "Wer den Tag verpasste, musste auf das Album warten. Oder eine beste Freundin haben, die schneller war."
+        },
+        {
+          "type": "youtube",
+          "id": "_bXTbfnWPqk",
+          "caption": "«Fireproof» (offizielles Audio, 3 Minuten)"
+        },
+        {
+          "type": "h",
+          "text": "Geschrieben von Liam und Louis"
+        },
+        {
+          "type": "p",
+          "text": "Hinter dem Lied steckt das bewährte Team: **Liam und Louis** zusammen mit John Ryan, Jamie Scott und Julian Bunetta. Jamie Scott nannte es später einen seiner zwei Lieblingssongs auf dem ganzen Album, weil es an eine Ära der Musik erinnere, die er über alles liebe. Der zweite war «Fool’s Gold»."
+        },
+        {
+          "type": "p",
+          "text": "Tatsächlich klingt «Fireproof» nach warmem Autoradio und siebziger Jahren: weiche Gitarren, mehrstimmiger Gesang, kein Feuerwerk. Mit «What Makes You Beautiful» hat es fast nichts mehr gemeinsam. Hier hört man eine Band, die nicht mehr beweisen muss, dass sie laut sein kann."
+        },
+        {
+          "type": "h",
+          "text": "Worum geht es?"
+        },
+        {
+          "type": "p",
+          "text": "Um jemanden, der einen **feuerfest** macht. Die Welt zerrt an dir, aber diese eine Person weiss, wie man dich zusammenhält. Der Text sagt das mit sehr wenigen Worten und wiederholt sie, bis man sie glaubt. Eine Beruhigung in Liedform."
+        },
+        {
+          "type": "youtube",
+          "id": "ulZc9uk3xlU",
+          "caption": "Zum ersten Mal live: Edmonton, 21. Juli 2015 (Fanaufnahme, 2½ Minuten)"
+        },
+        {
+          "type": "image",
+          "src": "https://upload.wikimedia.org/wikipedia/commons/thumb/7/7e/Chicago_IMG_8952_%2821423256159%29.jpg/1280px-Chicago_IMG_8952_%2821423256159%29.jpg",
+          "alt": "One Direction auf der Bühne in Chicago",
+          "caption": "Derselbe Abend in Chicago, im letzten gemeinsamen Sommer auf Tour",
+          "credit": "Foto: Mary Moline, CC BY 2.0"
+        },
+        {
+          "type": "callout",
+          "text": "**Kritiker gegen Fans:** Ein Magazin fand den Song damals «langweilig und fade». Mehr als zwölf Jahre später zählen ihn viele Fans zu den heimlichen Perlen der Band. Manche Geschenke brauchen eben länger als 24 Stunden."
+        }
+      ],
+      "sources": [
+        {
+          "title": "Official Charts – One Direction announce new album FOUR (8. Sept. 2014)",
+          "url": "https://officialcharts.com/chart-news/one-direction-announce-new-album-four-release-fireproof-as-free-download__5850"
+        },
+        {
+          "title": "Songfacts – Fireproof",
+          "url": "https://www.songfacts.com/facts/one-direction/fireproof"
+        },
+        {
+          "title": "Wikipedia – Fireproof (One Direction song)",
+          "url": "https://en.wikipedia.org/wiki/Fireproof_(One_Direction_song)"
+        },
+        {
+          "title": "Wikimedia Commons – Chicago IMG 8917 (21423232609).jpg",
+          "url": "https://commons.wikimedia.org/wiki/File:Chicago_IMG_8917_%2821423232609%29.jpg"
+        },
+        {
+          "title": "YouTube – «Fireproof» (offizielles Audio, 3 Minuten)",
+          "url": "https://www.youtube.com/watch?v=_bXTbfnWPqk"
+        },
+        {
+          "title": "YouTube – Zum ersten Mal live: Edmonton, 21. Juli 2015 (Fanaufnahme, 2½ Minuten)",
+          "url": "https://www.youtube.com/watch?v=ulZc9uk3xlU"
+        },
+        {
+          "title": "Wikimedia Commons – Chicago IMG 8952 (21423256159).jpg",
+          "url": "https://commons.wikimedia.org/wiki/File:Chicago_IMG_8952_%2821423256159%29.jpg"
+        }
+      ]
+    },
+    {
+      "id": "2027-01-01-harry-1",
+      "section": "harry",
+      "type": "News",
+      "lang": "de",
+      "title": "Zwölf Städte, ein Festival: Harrys Jahr 2027",
+      "teaser": "Von Arizona bis Wembley, dazwischen Glastonbury. Die ganze Route zum Eintragen, mit einem Tipp für die Anreise.",
+      "readingMinutes": 4,
+      "blocks": [
+        {
+          "type": "image",
+          "src": "https://upload.wikimedia.org/wikipedia/commons/thumb/d/dd/Harry_Styles_Together%2C_Together_Amsterdam_%28stage_setup%29.jpg/1280px-Harry_Styles_Together%2C_Together_Amsterdam_%28stage_setup%29.jpg",
+          "alt": "Die Bühne der Together-Together-Tour vor dem Konzert in Amsterdam",
+          "caption": "Die Ruhe vor dem Tanz: die Bühne in Amsterdam, 17. Mai 2026",
+          "credit": "Foto: GYSZ, CC BY-SA 4.0"
+        },
+        {
+          "type": "p",
+          "text": "Das neue Jahr ist erst ein paar Stunden alt, aber Harrys Agenda ist schon voll. Im **September 2026** hat er *Together, Together* verlängert: **zwölf Städte**, alles Stadien oder riesige Plätze. Angekündigt waren zuerst 25 Konzerte. Wikipedia zählt inzwischen **41**, weil in mehreren Städten Zusatzabende dazukamen."
+        },
+        {
+          "type": "h",
+          "text": "Frühling: Nordamerika"
+        },
+        {
+          "type": "list",
+          "items": [
+            "**Glendale** bei Phoenix, ab 2. April, mit Tinashe",
+            "**Arlington** bei Dallas, ab 9. April, mit CA7RIEL & Paco Amoroso",
+            "**Pasadena**, ab 23. April, mit **Kylie Minogue**",
+            "**Toronto**, ab 7. Mai, mit Lainey Wilson",
+            "**Atlanta**, 21. und 22. Mai, mit Q Marsden",
+            "**Chicago**, ab 28. Mai, mit The Womack Sisters"
+          ],
+          "ordered": false
+        },
+        {
+          "type": "h",
+          "text": "26. Juni: zum ersten Mal Glastonbury"
+        },
+        {
+          "type": "p",
+          "text": "Ein Samstagabend auf der **Pyramid Stage**, der berühmtesten Festivalbühne Englands. Harry ist dort zum ersten Mal Headliner. Die anderen Abende gehören Sam Fender am Freitag und Billie Eilish am Sonntag, und Cher singt auf dem Legenden-Platz. Die Tickets waren weg, bevor überhaupt jemand wusste, wer kommt."
+        },
+        {
+          "type": "youtube",
+          "id": "gYcsBe4oNGU",
+          "caption": "Harry und Billie Eilish als Headliner: der Bericht der BBC (5 Minuten)"
+        },
+        {
+          "type": "h",
+          "text": "Sommer: Europa"
+        },
+        {
+          "type": "list",
+          "items": [
+            "**Berlin**, Flughafen Tempelhof, ab 2. Juli",
+            "**Paris** (Nanterre), ab 16. Juli, mit Caroline Polachek",
+            "**Madrid**, ab 30. Juli, mit Feist",
+            "**Rom**, Circo Massimo, 7. und 8. August, mit LCD Soundsystem",
+            "**Dublin**, Croke Park, ab 18. August, mit Baby Rose",
+            "**London**, Wembley, 25., 27. und 28. August, mit Tears for Fears"
+          ],
+          "ordered": false
+        },
+        {
+          "type": "image",
+          "src": "https://upload.wikimedia.org/wikipedia/commons/thumb/8/8a/Aerial_view_of_Tempelhofer_Feld.jpg/1280px-Aerial_view_of_Tempelhofer_Feld.jpg",
+          "alt": "Luftaufnahme des Tempelhofer Felds in Berlin",
+          "caption": "Früher Flughafen, heute Park: das Tempelhofer Feld in Berlin",
+          "credit": "Foto: Olivier Cleynen, CC BY 4.0"
+        },
+        {
+          "type": "p",
+          "text": "Ein Konzert in der **Schweiz** steht nicht auf der Liste. Am einfachsten wäre Paris: Ab Basel fährt der TGV in rund drei Stunden hin. Rom ist die Variante mit Gelato, und der Circo Massimo ist immerhin die alte Rennbahn der Römer."
+        },
+        {
+          "type": "h",
+          "text": "Was es mit den Spass-Tickets auf sich hat"
+        },
+        {
+          "type": "p",
+          "text": "Ein kleiner Teil der Plätze soll nur **20 Euro** kosten, in England 20 Pfund. Harry nennt sie «Unpredictable Fun Tickets», also Tickets für unberechenbaren Spass. Wo man damit sitzt, ist offenbar Teil der Überraschung. Beim letzten Stand, den wir gefunden haben, war der **Verkaufsstart noch nicht bekannt**."
+        },
+        {
+          "type": "callout",
+          "text": "**Gut zu wissen:** Infos zu den günstigen Tickets kommen am ehesten über Harrys Newsletter und die offiziellen Kanäle. Vorsicht bei Seiten, die heute schon welche versprechen."
+        },
+        {
+          "type": "youtube",
+          "id": "IhcK8pLCbpg",
+          "caption": "Zum Einstimmen: «American Girls» in der Live Lounge (BBC Radio 1, 3½ Minuten)"
+        }
+      ],
+      "sources": [
+        {
+          "title": "Wikipedia – Together, Together (Tourdaten)",
+          "url": "https://en.wikipedia.org/wiki/Together,_Together"
+        },
+        {
+          "title": "Ticketmaster – Harry Styles 2027 Tour Dates",
+          "url": "https://discover.ticketmaster.com/harry-styles-2027-tour-dates/"
+        },
+        {
+          "title": "Time Out – Harry Styles 2027 Europe tour",
+          "url": "https://www.timeout.com/news/how-to-get-tickets-to-harry-styles-2027-europe-tour-091126"
+        },
+        {
+          "title": "Capital – Unpredictable Fun Tickets",
+          "url": "https://www.capitalfm.com/news/music/harry-styles-unpredictable-fun-tickets-tour-how/"
+        },
+        {
+          "title": "CultureCues – Glastonbury 2027 line-up",
+          "url": "https://culturecues.co.uk/glastonbury-2027-line-up/"
+        },
+        {
+          "title": "Wikimedia Commons – Harry Styles Together, Together Amsterdam (stage setup).jpg",
+          "url": "https://commons.wikimedia.org/wiki/File:Harry_Styles_Together%2C_Together_Amsterdam_%28stage_setup%29.jpg"
+        },
+        {
+          "title": "YouTube – Harry und Billie Eilish als Headliner: der Bericht der BBC (5 Minuten)",
+          "url": "https://www.youtube.com/watch?v=gYcsBe4oNGU"
+        },
+        {
+          "title": "Wikimedia Commons – Aerial view of Tempelhofer Feld.jpg",
+          "url": "https://commons.wikimedia.org/wiki/File:Aerial_view_of_Tempelhofer_Feld.jpg"
+        },
+        {
+          "title": "YouTube – Zum Einstimmen: «American Girls» in der Live Lounge (BBC Radio 1, 3½ Minuten)",
+          "url": "https://www.youtube.com/watch?v=IhcK8pLCbpg"
+        }
+      ]
+    },
+    {
+      "id": "2027-01-01-harry-2",
+      "section": "harry",
+      "type": "Jahrestag",
+      "lang": "en",
+      "title": "Six years ago today, Harry danced us into a better mood",
+      "teaser": "On 1 January 2021 most of the world was stuck at home. Then a video arrived with white suits, a grand staircase and Phoebe Waller-Bridge.",
+      "readingMinutes": 4,
+      "blocks": [
+        {
+          "type": "youtube",
+          "id": "L0X03zR0rQk",
+          "caption": "Treat People With Kindness, with Phoebe Waller-Bridge (official video, 3 minutes)"
+        },
+        {
+          "type": "p",
+          "text": "Cast your mind back to New Year’s Day 2021. No concerts, no parties, no dance floors. Into that silence Harry released **three minutes of pure ballroom**: black and white, full of sequins, with an audience crowded around little tables. It looked like a postcard from a lost civilisation."
+        },
+        {
+          "type": "h",
+          "text": "It began in a theatre"
+        },
+        {
+          "type": "p",
+          "text": "The idea took shape after Harry had seen **Phoebe Waller-Bridge** perform *Fleabag* live on stage. He asked her himself whether she would dance with him. Neither is a professional dancer, which is precisely what makes it so endearing: you can see two people concentrating ferociously on looking carefree."
+        },
+        {
+          "type": "p",
+          "text": "The directors, the brothers **Ben and Gabe Turner**, had a particular ancestor in mind. In the 1943 film *Stormy Weather*, the **Nicholas Brothers** leap over one another down a flight of stairs, landing each time in the splits. Choreographer Paul Roberts added a dash of Fred Astaire and Gene Kelly."
+        },
+        {
+          "type": "youtube",
+          "id": "xRTPU15dkiQ",
+          "caption": "The inspiration: the Nicholas Brothers in Stormy Weather, 1943 (Short)",
+          "short": true
+        },
+        {
+          "type": "h",
+          "text": "Filmed in one world, released in another"
+        },
+        {
+          "type": "p",
+          "text": "The shoot took place in early **2020** at the **Troxy**, an art-deco palace in the East End of London that opened as a cinema in 1933. Weeks later such a crowd would have been unthinkable."
+        },
+        {
+          "type": "gallery",
+          "caption": "The Troxy in London, where it all took place",
+          "images": [
+            {
+              "src": "https://upload.wikimedia.org/wikipedia/commons/thumb/7/74/Troxy_Upper_Stalls_1.jpg/1280px-Troxy_Upper_Stalls_1.jpg",
+              "alt": "The upper stalls of the Troxy in London",
+              "caption": "Inside: the upper stalls",
+              "credit": "Photo: Alexander Baxevanis, CC BY 2.0"
+            },
+            {
+              "src": "https://upload.wikimedia.org/wikipedia/commons/thumb/7/73/Troxy%2C_Limehouse_%28North_Face_-_01%29.jpg/1280px-Troxy%2C_Limehouse_%28North_Face_-_01%29.jpg",
+              "alt": "The facade of the Troxy in Limehouse",
+              "caption": "Outside: the façade on Commercial Road",
+              "credit": "Photo: Doyle of London, CC BY-SA 4.0"
+            }
+          ]
+        },
+        {
+          "type": "quote",
+          "text": "The video has stayed the same but the world has disappeared.",
+          "by": "Director Ben Turner, Music Week"
+        },
+        {
+          "type": "p",
+          "text": "Harry, they recall, stayed by the monitors and kept asking for another take, long after everyone else was satisfied."
+        },
+        {
+          "type": "h",
+          "text": "From a slogan to a song"
+        },
+        {
+          "type": "p",
+          "text": "The phrase had been with him for years. It was the slogan of his **2018 tour**, and after seeing it on countless T-shirts he began to treat it as a sort of mantra. Merchandise bearing the words has raised money for several causes, among them the refugee charity Choose Love. The song itself came last, right at the end of the *Fine Line* sessions, with a choir generous enough to sweep up anyone who was still sitting down."
+        },
+        {
+          "type": "youtube",
+          "id": "BP0hE1be7x4",
+          "caption": "Still going strong: Melbourne, 2 December 2026 (fan Short)",
+          "short": true
+        },
+        {
+          "type": "callout",
+          "text": "**Our suggestion for 1 January:** clear a little space in the kitchen, press play, attempt the final twirl. Nobody is watching, and if somebody is, you need a partner anyway."
+        }
+      ],
+      "sources": [
+        {
+          "title": "Music Week – Ben & Gabe Turner on making videos with Harry Styles",
+          "url": "https://www.musicweek.com/talent/read/ben-gabe-turner-on-making-videos-with-harry-styles/082394"
+        },
+        {
+          "title": "Wikipedia – Treat People with Kindness",
+          "url": "https://en.wikipedia.org/wiki/Treat_People_with_Kindness"
+        },
+        {
+          "title": "Rolling Stone – Harry Styles, Phoebe Waller-Bridge team for video",
+          "url": "https://www.rollingstone.com/music/music-news/harry-styles-phoebe-waller-bridge-treat-people-with-kindness-video-1107633/"
+        },
+        {
+          "title": "YouTube – Treat People With Kindness, with Phoebe Waller-Bridge (official video, 3 minutes)",
+          "url": "https://www.youtube.com/watch?v=L0X03zR0rQk"
+        },
+        {
+          "title": "YouTube – The inspiration: the Nicholas Brothers in Stormy Weather, 1943 (Short)",
+          "url": "https://www.youtube.com/watch?v=xRTPU15dkiQ"
+        },
+        {
+          "title": "Wikimedia Commons – Troxy Upper Stalls 1.jpg",
+          "url": "https://commons.wikimedia.org/wiki/File:Troxy_Upper_Stalls_1.jpg"
+        },
+        {
+          "title": "Wikimedia Commons – Troxy, Limehouse (North Face - 01).jpg",
+          "url": "https://commons.wikimedia.org/wiki/File:Troxy%2C_Limehouse_%28North_Face_-_01%29.jpg"
+        },
+        {
+          "title": "YouTube – Still going strong: Melbourne, 2 December 2026 (fan Short)",
+          "url": "https://www.youtube.com/watch?v=BP0hE1be7x4"
+        }
+      ]
+    },
+    {
+      "id": "2027-01-01-horizont-1",
+      "section": "horizont",
+      "type": "Luzern · Foodspot",
+      "lang": "de",
+      "title": "Luzern zum Jahresanfang: Ramen in der Gasse und der Countdown zum Urknall",
+      "teaser": "Eine nagelneue Nudelbar in der Altstadt, Tage zum Vorfreuen auf die Fasnacht und ein Strohmann mit über 580 Jahren Bühnenerfahrung.",
+      "readingMinutes": 4,
+      "blocks": [
+        {
+          "type": "image",
+          "src": "https://upload.wikimedia.org/wikipedia/commons/thumb/4/4a/Homemade_Ramen.jpg/1280px-Homemade_Ramen.jpg",
+          "alt": "Eine Schüssel Ramen mit Ei",
+          "caption": "Hausgemachte Ramen, hier als Symbolbild",
+          "credit": "Foto: Evening42, CC BY-SA 4.0"
+        },
+        {
+          "type": "p",
+          "text": "Heute Abend gibt es zuerst noch das **Neujahrsfeuerwerk** über dem See, um 20.15 Uhr. Und dann? Dann beginnt in Luzern die Zeit, in der man sich aufwärmt: zuerst mit Suppe, danach mit Trommeln."
+        },
+        {
+          "type": "h",
+          "text": "Neu: Roji Ramen an der Eisengasse"
+        },
+        {
+          "type": "p",
+          "text": "Am **15. Dezember** hat im Erdgeschoss der früheren Magdi-Bar eine kleine Ramenbar eröffnet. Die Beiz im ersten Stock bleibt bestehen, und das Magdi-Team steckt auch hinter dem neuen Lokal. «Roji» ist Japanisch und heisst ungefähr **Gasse**. Die Nudeln entstehen vor Ort mit einer Maschine aus Japan, und auch die Brühen sind hausgemacht."
+        },
+        {
+          "type": "facts",
+          "items": [
+            {
+              "label": "Adresse",
+              "value": "Eisengasse 5, Altstadt"
+            },
+            {
+              "label": "Di bis Do",
+              "value": "11.30–14 Uhr und 18–22 Uhr"
+            },
+            {
+              "label": "Fr und Sa",
+              "value": "mittags und ab 18 Uhr bis spät"
+            },
+            {
+              "label": "Ramen",
+              "value": "CHF 25.50 (vegan) bis 28"
+            },
+            {
+              "label": "Reservieren",
+              "value": "geht nicht"
+            }
+          ]
+        },
+        {
+          "type": "p",
+          "text": "Die vegane Schüssel kommt mit Lauch-Kombu-Brühe, Tofu und Limette. Zu den Feiertagen haben wir keine Angaben gefunden. Ruf also lieber an, bevor du in den nächsten Tagen hingehst."
+        },
+        {
+          "type": "callout",
+          "text": "**Darf man schlürfen?** Ja, unbedingt. Das kühlt die Nudeln und bringt den Duft in die Nase. Und falls dir eine Ramenbar nicht reicht: Laut Zentralplus soll am **13. Januar** an der Winkelriedstrasse mit «Menya Noodle Place» gleich die nächste öffnen."
+        },
+        {
+          "type": "h",
+          "text": "In 34 Tagen knallt es"
+        },
+        {
+          "type": "p",
+          "text": "Am **Donnerstag, 4. Februar**, um **5 Uhr früh** startet die Lozärner Fasnacht mit dem Urknall. Dann ist Bruder Fritschi zurück, und es regnet Papierschnipsel und Orangen. Die Plakette trägt dieses Jahr das Motto «Voll in Fahrt a d’Fasnacht», gestaltet hat sie die Krienser Graveurin **Vreni Wyrsch**."
+        },
+        {
+          "type": "youtube",
+          "id": "YkcnYdkAgag",
+          "caption": "So klingt fünf Uhr früh: der Urknall (Keystone-SDA, 1½ Minuten)"
+        },
+        {
+          "type": "list",
+          "items": [
+            "**23. Januar, 9–17.45 Uhr:** Bahnhof-Guuggete im Bahnhof Luzern",
+            "**30. Januar, 11–23 Uhr:** Fasnachtsmäärt Unter der Egg",
+            "**4. Februar:** Urknall um 5 Uhr, Fritschi-Umzug um 14 Uhr",
+            "**8. Februar, 14 Uhr:** Wey-Umzug",
+            "**9. Februar, 19.30 Uhr:** Monstercorso"
+          ],
+          "ordered": false
+        },
+        {
+          "type": "gallery",
+          "caption": "Farben gegen den Winter",
+          "images": [
+            {
+              "src": "https://upload.wikimedia.org/wikipedia/commons/thumb/3/3e/Luzerner_Fasnacht_2020_Fritschiumzug_01.jpg/1280px-Luzerner_Fasnacht_2020_Fritschiumzug_01.jpg",
+              "alt": "Der Fritschiumzug in Luzern 2020",
+              "caption": "Fritschi-Umzug, Februar 2020",
+              "credit": "Foto: Pakeha, CC BY-SA 4.0"
+            },
+            {
+              "src": "https://upload.wikimedia.org/wikipedia/commons/thumb/b/b8/We_are_the_singing_birds_in_Lucerne%27s_carnival.jpg/1280px-We_are_the_singing_birds_in_Lucerne%27s_carnival.jpg",
+              "alt": "Kostümierte an der Luzerner Fasnacht 2023",
+              "caption": "Unterwegs im Februar 2023",
+              "credit": "Foto: Soumenswiki, CC BY-SA 4.0"
+            },
+            {
+              "src": "https://upload.wikimedia.org/wikipedia/commons/thumb/b/b4/Luzern-Fritschibrunnen.jpg/1280px-Luzern-Fritschibrunnen.jpg",
+              "alt": "Der Fritschibrunnen auf dem Kapellplatz",
+              "caption": "Der Fritschibrunnen auf dem Kapellplatz",
+              "credit": "Foto: Alessandro Gallo, CC BY-SA 3.0"
+            }
+          ]
+        },
+        {
+          "type": "h",
+          "text": "Wer ist eigentlich dieser Fritschi?"
+        },
+        {
+          "type": "p",
+          "text": "Schriftlich taucht er schon **1443** auf. In einer Chronik von 1513 ist er eine **Strohpuppe mit Holzmaske**. Diese Maske wurde zum Spass sogar entführt, das gehörte zum Ritual. Ob dahinter ein Stadtoriginal, ein Heiliger oder ein alter Fruchtbarkeitsbrauch steckt, weiss bis heute niemand genau. Seit 1803 fährt er mit seiner ganzen Familie am Schluss des Umzugs mit."
+        },
+        {
+          "type": "p",
+          "text": "Ein guter Stoff übrigens, falls du im Praktikum einmal Regionalgeschichte brauchst."
+        }
+      ],
+      "sources": [
+        {
+          "title": "Zentralplus – Luzerns neuste Ramen-Bar hat eröffnet",
+          "url": "https://www.zentralplus.ch/gastronomie/luzerns-neuste-ramen-bar-hat-eroeffnet-2918678/"
+        },
+        {
+          "title": "Roji Ramen – Website",
+          "url": "https://www.roji-ramen.ch/"
+        },
+        {
+          "title": "LFK – Programm der Lozärner Fasnacht 2027",
+          "url": "https://lfk.ch/programm/"
+        },
+        {
+          "title": "Luzern Tourismus – Fasnacht in Luzern",
+          "url": "https://www.luzern.com/de/highlights/fasnacht-in-luzern"
+        },
+        {
+          "title": "Nau – Die Lozärner Fasnachtsplakette 2027",
+          "url": "https://www.nau.ch/ort/luzern/das-ist-die-lozarner-fasnachtsplakette-2027-67200054"
+        },
+        {
+          "title": "Historisches Lexikon der Schweiz – Fritschi",
+          "url": "https://hls-dhs-dss.ch/articles/014125/2006-01-09/"
+        },
+        {
+          "title": "Wikimedia Commons – Homemade Ramen.jpg",
+          "url": "https://commons.wikimedia.org/wiki/File:Homemade_Ramen.jpg"
+        },
+        {
+          "title": "YouTube – So klingt fünf Uhr früh: der Urknall (Keystone-SDA, 1½ Minuten)",
+          "url": "https://www.youtube.com/watch?v=YkcnYdkAgag"
+        },
+        {
+          "title": "Wikimedia Commons – Luzerner Fasnacht 2020 Fritschiumzug 01.jpg",
+          "url": "https://commons.wikimedia.org/wiki/File:Luzerner_Fasnacht_2020_Fritschiumzug_01.jpg"
+        },
+        {
+          "title": "Wikimedia Commons – We are the singing birds in Lucerne's carnival.jpg",
+          "url": "https://commons.wikimedia.org/wiki/File:We_are_the_singing_birds_in_Lucerne%27s_carnival.jpg"
+        },
+        {
+          "title": "Wikimedia Commons – Luzern-Fritschibrunnen.jpg",
+          "url": "https://commons.wikimedia.org/wiki/File:Luzern-Fritschibrunnen.jpg"
+        }
+      ]
+    },
+    {
+      "id": "2027-01-01-horizont-2",
+      "section": "horizont",
+      "type": "Pädagogik",
+      "lang": "en",
+      "title": "The jigsaw classroom: a beautiful idea meets the evidence",
+      "teaser": "Give every child one piece of the puzzle and they will need each other. It is among the most beloved methods in teaching. Does it work?",
+      "readingMinutes": 4,
+      "blocks": [
+        {
+          "type": "image",
+          "src": "https://upload.wikimedia.org/wikipedia/commons/thumb/1/10/20171106Puzzle1.jpg/1280px-20171106Puzzle1.jpg",
+          "alt": "Scattered jigsaw pieces",
+          "caption": "Useless alone, indispensable together",
+          "credit": "Photo: AnRo0002, CC0"
+        },
+        {
+          "type": "p",
+          "text": "In **1971** the schools of Austin, Texas, had just been desegregated, and there were fistfights in the corridors. The superintendent called a psychologist, **Elliot Aronson**. His diagnosis was disarmingly simple: the lessons themselves were a competition. Six hands shoot up, one child is chosen, five are disappointed. Small wonder nobody was making friends."
+        },
+        {
+          "type": "h",
+          "text": "How it works"
+        },
+        {
+          "type": "list",
+          "items": [
+            "Divide a topic into five or six parts.",
+            "Form mixed **home groups**. Every member receives a different part.",
+            "All those with the same part meet as an **expert group** and work it out together.",
+            "The experts go home and **teach** their own group.",
+            "At the end, everyone is tested on everything."
+          ],
+          "ordered": true
+        },
+        {
+          "type": "p",
+          "text": "The trick lies in the third and fourth steps. Your neighbour is no longer your rival but your only source of information. Mocking them is suddenly very poor strategy."
+        },
+        {
+          "type": "youtube",
+          "id": "euhtXUgBEts",
+          "caption": "The method explained with drawings (Cult of Pedagogy, 6 minutes)"
+        },
+        {
+          "type": "h",
+          "text": "The boy called Carlos"
+        },
+        {
+          "type": "p",
+          "text": "Aronson liked to tell of a shy fifth-grader, **Carlos**, for whom English was a second language. At first his group rolled their eyes when he struggled. Then an assistant remarked that the exam was approaching, and that Carlos alone knew his part. Within days they had learned to ask better questions, and he had begun to answer them. After eight weeks, the original team reported less prejudice, greater confidence and fewer absences."
+        },
+        {
+          "type": "p",
+          "text": "It is a wonderful story. A story, however, is not yet evidence."
+        },
+        {
+          "type": "h",
+          "text": "What happened when others checked"
+        },
+        {
+          "type": "facts",
+          "items": [
+            {
+              "label": "Five experiments, 2022",
+              "value": "sixth-graders, no overall learning benefit"
+            },
+            {
+              "label": "Two studies, Norway 2008",
+              "value": "no effect on attitudes, friendship or empathy"
+            },
+            {
+              "label": "Review of 69 studies, 2023",
+              "value": "large average effect, but wildly inconsistent"
+            }
+          ]
+        },
+        {
+          "type": "p",
+          "text": "That last item deserves a pause. On average, the review found an impressive effect on achievement. Its authors nevertheless urge caution, because the effect seems to be driven by **many small studies**, which tend to produce spectacular numbers. On social relations, roughly half the studies found an improvement; almost as many did not."
+        },
+        {
+          "type": "h",
+          "text": "So, should you use it?"
+        },
+        {
+          "type": "p",
+          "text": "Yes, with open eyes. The weak point is obvious once you have spotted it: if an expert has **misunderstood** the material, five classmates will now misunderstand it too. And when texts are allotted by ability, the weakest readers quietly receive the thinnest page."
+        },
+        {
+          "type": "list",
+          "items": [
+            "**Check the expert groups** before anyone goes home to teach.",
+            "Give weaker readers demanding material plus real support, not less material.",
+            "Choose content that truly comes in **independent parts**. History, yes. Long division, no.",
+            "Finish with a short individual quiz, so that listening pays off."
+          ],
+          "ordered": false
+        },
+        {
+          "type": "youtube",
+          "id": "VsI9EpSSavo",
+          "caption": "Jigsaw in a real classroom (Edutopia, 2¾ minutes)"
+        },
+        {
+          "type": "callout",
+          "text": "**The honest verdict:** jigsaw is no miracle for marks. If it costs nothing in learning and helps a class to talk to one another, that may be reason enough. Just do not promise the parents a revolution."
+        }
+      ],
+      "sources": [
+        {
+          "title": "jigsaw.org – History of the jigsaw classroom",
+          "url": "https://jigsaw.org/history"
+        },
+        {
+          "title": "Reading Rockets – Do jigsaw classrooms improve learning outcomes? (Stanczak et al., 2022)",
+          "url": "https://www.readingrockets.org/resources/resource-library/do-jigsaw-classrooms-improve-learning-outcomes-five-experiments-and"
+        },
+        {
+          "title": "Frontiers in Psychology (2023) – systematic review of jigsaw",
+          "url": "https://www.frontiersin.org/articles/10.3389/fpsyg.2023.1216437/full"
+        },
+        {
+          "title": "Timothy Shanahan – Do you jigsaw?",
+          "url": "https://www.readingrockets.org/blogs/shanahan-literacy/do-you-jigsaw-approaches-teaching"
+        },
+        {
+          "title": "Wikipedia – Jigsaw (teaching technique)",
+          "url": "https://en.wikipedia.org/wiki/Jigsaw_(teaching_technique)"
+        },
+        {
+          "title": "Wikimedia Commons – 20171106Puzzle1.jpg",
+          "url": "https://commons.wikimedia.org/wiki/File:20171106Puzzle1.jpg"
+        },
+        {
+          "title": "YouTube – The method explained with drawings (Cult of Pedagogy, 6 minutes)",
+          "url": "https://www.youtube.com/watch?v=euhtXUgBEts"
+        },
+        {
+          "title": "YouTube – Jigsaw in a real classroom (Edutopia, 2¾ minutes)",
+          "url": "https://www.youtube.com/watch?v=VsI9EpSSavo"
+        }
+      ]
+    },
+    {
+      "id": "2027-01-01-horizont-3",
+      "section": "horizont",
+      "type": "Surf",
+      "lang": "de",
+      "title": "Sommer 1915: eine Fünfzehnjährige, ein Olympiasieger und vier Wellen",
+      "teaser": "Heute ist am anderen Ende der Welt Hochsommer. Genau dort, in Sydney, stieg vor 112 Jahren ein Mädchen auf ein fremdes Brett und hatte furchtbare Angst.",
+      "readingMinutes": 4,
+      "blocks": [
+        {
+          "type": "gallery",
+          "caption": "Die Hauptpersonen",
+          "images": [
+            {
+              "src": "https://upload.wikimedia.org/wikipedia/commons/4/4f/Duke_Kahanamoku%2C_Hawaii%2C_circa_1912.jpg",
+              "alt": "Porträt von Duke Kahanamoku um 1912",
+              "caption": "Duke Kahanamoku, um 1912",
+              "credit": "Foto: Underwood, gemeinfrei"
+            },
+            {
+              "src": "https://upload.wikimedia.org/wikipedia/commons/2/2e/Isabel_Letham_surfing.png",
+              "alt": "Isabel Letham auf einem Surfbrett um 1917",
+              "caption": "Isabel Letham auf dem Brett, um 1917",
+              "credit": "Foto: unbekannt, gemeinfrei"
+            }
+          ]
+        },
+        {
+          "type": "p",
+          "text": "**Duke Kahanamoku** aus Honolulu war 1912 Olympiasieger im Schwimmen geworden. Im australischen Sommer 1914/15 reiste er für Wettkämpfe nach Sydney. Ein Surfbrett hatte er nicht dabei. Also baute er sich aus einheimischem Kiefernholz selbst eines. Es existiert noch heute, im Rettungsschwimmclub am Strand von **Freshwater**."
+        },
+        {
+          "type": "h",
+          "text": "Der Tag am Strand"
+        },
+        {
+          "type": "p",
+          "text": "Wann genau er zum ersten Mal vor Publikum surfte, darüber streiten die Quellen: an Heiligabend 1914 oder am **10. Januar 1915**. Sicher ist, dass Hunderte zuschauten, wie ein Mann auf dem Wasser stand, als wäre das selbstverständlich."
+        },
+        {
+          "type": "p",
+          "text": "Dann suchte Duke eine Freiwillige für einen Ritt zu zweit. **Isabel Letham** war 15 und eine gute Schwimmerin. Als sie von oben in die erste Welle blickte, wollte sie nur noch weg. Dreimal versuchte er, sie auf die Füsse zu ziehen, dreimal wehrte sie sich. Auf der **vierten Welle** stand sie."
+        },
+        {
+          "type": "youtube",
+          "id": "imhnQe3KRcE",
+          "caption": "Isabel und Duke, kurz erzählt (Australian Encounters, 3½ Minuten)"
+        },
+        {
+          "type": "h",
+          "text": "Legende mit kleinen Kratzern"
+        },
+        {
+          "type": "p",
+          "text": "Lange galt Isabel als erste Surferin Australiens überhaupt. Heute weiss man es besser. Alte Fotos zeigen den Seemann **Tommy Walker** schon Jahre früher auf einem Brett aus Waikiki, einmal sogar im Kopfstand. Der berühmte Ritt fand wohl auch nicht in Freshwater statt, sondern ein paar Wochen später am Strand von **Dee Why**. Der Geschichte schadet das nicht."
+        },
+        {
+          "type": "image",
+          "src": "https://upload.wikimedia.org/wikipedia/commons/e/e3/Freshwater_Beach%2C_Manly_from_The_Powerhouse_Museum.jpg",
+          "alt": "Historische Aufnahme von Freshwater Beach um 1900",
+          "caption": "Freshwater Beach, um 1900",
+          "credit": "Foto: Powerhouse Museum, gemeinfrei"
+        },
+        {
+          "type": "h",
+          "text": "Was danach kam, ist fast noch besser"
+        },
+        {
+          "type": "list",
+          "items": [
+            "**1918** fährt Isabel mit dem Schiff nach Kalifornien.",
+            "**1926** wird sie Schwimmlehrerin in San Francisco.",
+            "Sie will Strandwachen nach australischem Vorbild aufbauen. Der Club in Sydney lehnt ihre Mitgliedschaft ab, denn Frauen bringe man das nicht bei.",
+            "Zurück in Freshwater unterrichtet sie **Generationen von Kindern** im Schwimmen.",
+            "**1993** kommt sie in die australische Surf-Ruhmeshalle."
+          ],
+          "ordered": false
+        },
+        {
+          "type": "p",
+          "text": "1963 fand sie, es gebe keinen Grund, warum Mädchen auf dem Brett nicht so gut sein sollten wie die Jungs. Sie wurde 95 Jahre alt. Ihre Asche wurde vor Manly und Freshwater im Meer verstreut."
+        },
+        {
+          "type": "h",
+          "text": "Und Duke?"
+        },
+        {
+          "type": "p",
+          "text": "Er gewann insgesamt fünf olympische Medaillen. 1925 rettete er in Kalifornien mit seinem Surfbrett **acht Menschen** aus einem gekenterten Boot. Danach war er über 25 Jahre lang Sheriff von Honolulu."
+        },
+        {
+          "type": "youtube",
+          "id": "kr14nfl1ixs",
+          "caption": "Dukes Vermächtnis (PBS NewsHour, 2½ Minuten)"
+        },
+        {
+          "type": "callout",
+          "text": "**Zum Mitnehmen ins neue Jahr:** Angst auf der ersten Welle sagt nichts über die vierte."
+        }
+      ],
+      "sources": [
+        {
+          "title": "The Conversation – Isabel Letham, daring Australian surfing pioneer",
+          "url": "https://theconversation.com/hidden-women-of-history-isabel-letham-daring-australian-surfing-pioneer-111530"
+        },
+        {
+          "title": "SurferToday – The story of Isabel Letham",
+          "url": "https://www.surfertoday.com/surfing/isabel-letham-the-story-of-the-mother-of-australian-surfing/amp"
+        },
+        {
+          "title": "The Guardian / Inkl – Who was Australia’s first surfer?",
+          "url": "https://inkl.com/news/who-was-australia-s-first-surfer-a-century-old-tale-of-sailors-spectators-and-a-duke"
+        },
+        {
+          "title": "Wikipedia – Duke Kahanamoku",
+          "url": "https://en.wikipedia.org/wiki/Duke_Kahanamoku"
+        },
+        {
+          "title": "Wikimedia Commons – Duke Kahanamoku, Hawaii, circa 1912.jpg",
+          "url": "https://commons.wikimedia.org/wiki/File:Duke_Kahanamoku%2C_Hawaii%2C_circa_1912.jpg"
+        },
+        {
+          "title": "Wikimedia Commons – Isabel Letham surfing.png",
+          "url": "https://commons.wikimedia.org/wiki/File:Isabel_Letham_surfing.png"
+        },
+        {
+          "title": "YouTube – Isabel und Duke, kurz erzählt (Australian Encounters, 3½ Minuten)",
+          "url": "https://www.youtube.com/watch?v=imhnQe3KRcE"
+        },
+        {
+          "title": "Wikimedia Commons – Freshwater Beach, Manly from The Powerhouse Museum.jpg",
+          "url": "https://commons.wikimedia.org/wiki/File:Freshwater_Beach%2C_Manly_from_The_Powerhouse_Museum.jpg"
+        },
+        {
+          "title": "YouTube – Dukes Vermächtnis (PBS NewsHour, 2½ Minuten)",
+          "url": "https://www.youtube.com/watch?v=kr14nfl1ixs"
+        }
+      ]
+    },
+    {
+      "id": "2027-01-01-horizont-4",
+      "section": "horizont",
+      "type": "Curiosité",
+      "lang": "fr",
+      "title": "1er janvier 1801 : une nouvelle planète pour le Nouvel An",
+      "teaser": "Pendant que les autres dorment, un astronome de Palerme travaille. Cette nuit-là, il trouve quelque chose, puis il le perd.",
+      "readingMinutes": 3,
+      "blocks": [
+        {
+          "type": "image",
+          "src": "https://upload.wikimedia.org/wikipedia/commons/7/76/Ceres_-_RC3_-_Haulani_Crater_%2822381131691%29_%28cropped%29.jpg",
+          "alt": "La planète naine Cérès, photographiée par la sonde Dawn",
+          "caption": "Cérès en 2015, vue par la sonde Dawn",
+          "credit": "Photo : Justin Cowart / NASA, CC BY 2.0"
+        },
+        {
+          "type": "p",
+          "text": "Nous sommes en Sicile, le soir du **1er janvier 1801**. Giuseppe Piazzi, le directeur de l’observatoire de Palerme, fait une liste très précise des étoiles. C’est un travail long et calme. Soudain, il voit un petit point qui n’est sur aucune carte."
+        },
+        {
+          "type": "p",
+          "text": "Le lendemain, il regarde encore. Le point a **bougé**. Une étoile ne fait pas cela !"
+        },
+        {
+          "type": "h",
+          "text": "Une comète ? Une planète ?"
+        },
+        {
+          "type": "p",
+          "text": "Piazzi reste prudent. D’abord, il parle d’une comète. Mais depuis longtemps, des astronomes cherchent une planète entre **Mars et Jupiter**, parce que l’espace entre les deux leur semble trop grand. Est-ce que c’est elle ?"
+        },
+        {
+          "type": "h",
+          "text": "Le point disparaît"
+        },
+        {
+          "type": "p",
+          "text": "Après quelques semaines, c’est la catastrophe. Piazzi tombe malade, et l’objet passe trop près du Soleil. On ne le voit plus. Personne ne sait où il faut chercher."
+        },
+        {
+          "type": "p",
+          "text": "Alors un jeune mathématicien allemand de **24 ans** prend son crayon. Il s’appelle **Carl Friedrich Gauss**. Avec très peu d’observations, il calcule le chemin de l’objet. En décembre 1801, les astronomes regardent dans la bonne région du ciel, et il est là !"
+        },
+        {
+          "type": "gallery",
+          "caption": "L’homme et son instrument",
+          "images": [
+            {
+              "src": "https://upload.wikimedia.org/wikipedia/commons/9/92/Giuseppe_Piazzi.jpg",
+              "alt": "Portrait de Giuseppe Piazzi",
+              "caption": "Giuseppe Piazzi, portrait de 1808",
+              "credit": "Image : F. Bordiga, domaine public"
+            },
+            {
+              "src": "https://upload.wikimedia.org/wikipedia/commons/3/31/Palermo_Ramsden_telescope.jpg",
+              "alt": "Le grand instrument de l’observatoire de Palerme",
+              "caption": "L’instrument de Palerme, fabriqué par Jesse Ramsden",
+              "credit": "Image : auteur inconnu, domaine public"
+            }
+          ]
+        },
+        {
+          "type": "h",
+          "text": "Planète, astéroïde, planète naine"
+        },
+        {
+          "type": "list",
+          "items": [
+            "**1801 :** on l’appelle Cérès, comme la déesse romaine de l’agriculture.",
+            "**1802 :** on trouve d’autres objets du même genre. William Herschel propose le mot « astéroïde ». Piazzi n’aime pas du tout ce mot.",
+            "**2006 :** Cérès devient une **planète naine**, comme Pluton.",
+            "**2015 :** la sonde Dawn arrive près de Cérès, après sept ans et demi de voyage."
+          ],
+          "ordered": false
+        },
+        {
+          "type": "youtube",
+          "id": "Inc9BtRip04",
+          "caption": "Visite guidée de Cérès : des taches blanches et une drôle de montagne (NASA, 2 minutes, en anglais)"
+        },
+        {
+          "type": "p",
+          "text": "Les photos montrent des **taches très blanches** dans un cratère. Les fans de science-fiction rêvent déjà de villes. En réalité, c’est du **sel**, mais c’est aussi passionnant : il vient probablement d’une eau salée sous la surface."
+        },
+        {
+          "type": "youtube",
+          "id": "nJiw2NxqoBU",
+          "caption": "Et maintenant, on vole au-dessus de Cérès (NASA, 4 minutes)"
+        },
+        {
+          "type": "callout",
+          "text": "**Mot du jour :** *le lendemain* = am Tag danach. « Le lendemain, le point a bougé. » À comparer avec *la veille*, le jour avant. Avec ces deux mots, on peut déjà raconter beaucoup d’histoires."
+        },
+        {
+          "type": "p",
+          "text": "**Une idée pour la classe :** dessine un point sur une vitre, puis bouge-le un peu chaque jour. Qui le remarque en premier ?"
+        }
+      ],
+      "sources": [
+        {
+          "title": "NASA / JPL – Ceres: keeping well-guarded secrets for 215 years",
+          "url": "https://www.jpl.nasa.gov/news/ceres-keeping-well-guarded-secrets-for-215-years/"
+        },
+        {
+          "title": "Universalis – Découverte du premier astéroïde",
+          "url": "https://www.universalis.fr/encyclopedie/decouverte-du-premier-asteroide/"
+        },
+        {
+          "title": "MacTutor – Giuseppe Piazzi",
+          "url": "https://mathshistory.st-andrews.ac.uk/Biographies/Piazzi/"
+        },
+        {
+          "title": "Wikimedia Commons – Ceres - RC3 - Haulani Crater (22381131691) (cropped).jpg",
+          "url": "https://commons.wikimedia.org/wiki/File:Ceres_-_RC3_-_Haulani_Crater_%2822381131691%29_%28cropped%29.jpg"
+        },
+        {
+          "title": "Wikimedia Commons – Giuseppe Piazzi.jpg",
+          "url": "https://commons.wikimedia.org/wiki/File:Giuseppe_Piazzi.jpg"
+        },
+        {
+          "title": "Wikimedia Commons – Palermo Ramsden telescope.jpg",
+          "url": "https://commons.wikimedia.org/wiki/File:Palermo_Ramsden_telescope.jpg"
+        },
+        {
+          "title": "YouTube – Visite guidée de Cérès : des taches blanches et une drôle de montagne (NASA, 2 minutes, en anglais)",
+          "url": "https://www.youtube.com/watch?v=Inc9BtRip04"
+        },
+        {
+          "title": "YouTube – Et maintenant, on vole au-dessus de Cérès (NASA, 4 minutes)",
+          "url": "https://www.youtube.com/watch?v=nJiw2NxqoBU"
+        }
+      ]
+    }
+  ]
+}

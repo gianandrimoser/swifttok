@@ -3296,6 +3296,198 @@
       ],
       "tip": "Gleich die doppelte Menge falten und roh auf einem Blech einfrieren. Später direkt aus dem Tiefkühler braten und 2 Minuten länger dämpfen.",
       "why": "Tofu liefert Eiweiss, Pilze und Sojasauce bringen viel Würze, und mit dem Chinakohl steckt gleich das Wintergemüse mit drin."
+    },
+    {
+      "id": "sellerieschnitzel-kartoffel-nuesslisalat",
+      "title": "Knusprige Sellerieschnitzel mit lauwarmem Kartoffel-Nüsslisalat",
+      "diet": "vegan",
+      "time": "50 Min.",
+      "difficulty": "einfach",
+      "servings": 2,
+      "season": "Winter",
+      "featured": "2027-01-01",
+      "intro": "Aussen goldbraun und knusprig, innen butterzart. Mit Zitrone, Preiselbeeren und einem Kartoffelsalat, der noch warm auf den Teller kommt, schmeckt das nach Sonntag, auch an einem Freitag.",
+      "ingredients": [
+        {
+          "qty": 1,
+          "unit": "",
+          "item": "kleiner Knollensellerie (ca. 600 g)"
+        },
+        {
+          "qty": 60,
+          "unit": "g",
+          "item": "Mehl"
+        },
+        {
+          "qty": 100,
+          "unit": "ml",
+          "item": "Haferdrink, ungesüsst"
+        },
+        {
+          "qty": 1,
+          "unit": "EL",
+          "item": "Senf für die Panade"
+        },
+        {
+          "qty": 80,
+          "unit": "g",
+          "item": "Paniermehl (vegan)"
+        },
+        {
+          "qty": 1,
+          "unit": "TL",
+          "item": "geräuchertes Paprikapulver"
+        },
+        {
+          "qty": 5,
+          "unit": "EL",
+          "item": "Rapsöl zum Braten"
+        },
+        {
+          "qty": 500,
+          "unit": "g",
+          "item": "festkochende Kartoffeln"
+        },
+        {
+          "qty": 120,
+          "unit": "ml",
+          "item": "heisse Gemüsebouillon"
+        },
+        {
+          "qty": 2,
+          "unit": "EL",
+          "item": "Apfelessig"
+        },
+        {
+          "qty": 1,
+          "unit": "TL",
+          "item": "Senf für den Salat"
+        },
+        {
+          "qty": 2,
+          "unit": "EL",
+          "item": "Rapsöl für den Salat"
+        },
+        {
+          "qty": 1,
+          "unit": "",
+          "item": "Schalotte"
+        },
+        {
+          "qty": 60,
+          "unit": "g",
+          "item": "Nüsslisalat"
+        },
+        {
+          "qty": 1,
+          "unit": "",
+          "item": "Zitrone"
+        },
+        {
+          "qty": 2,
+          "unit": "EL",
+          "item": "Preiselbeeren aus dem Glas"
+        },
+        {
+          "qty": null,
+          "unit": "",
+          "item": "Salz, Pfeffer"
+        }
+      ],
+      "steps": [
+        "Kartoffeln mit der Schale in Salzwasser 20 bis 25 Minuten weich kochen.",
+        "Sellerie schälen und in gut 1 cm dicke Scheiben schneiden. In Salzwasser mit einem Spritzer Zitronensaft 7 bis 8 Minuten kochen, bis eine Messerspitze leicht hineingleitet. Abgiessen und sehr gut trocken tupfen.",
+        "Schalotte fein hacken. Mit heisser Bouillon, Apfelessig, Senf, Salz und Pfeffer verrühren. Kartoffeln kurz ausdampfen lassen, schälen, in Scheiben schneiden und noch warm mit der Sauce mischen. 10 Minuten ziehen lassen, dann das Öl darunterheben.",
+        "Drei Teller bereitstellen: einen mit Mehl, einen mit Haferdrink und Senf (gut verrührt), einen mit Paniermehl und Paprikapulver.",
+        "Selleriescheiben salzen und pfeffern. Zuerst im Mehl wenden, dann durch den Haferdrink ziehen und zuletzt im Paniermehl gut andrücken.",
+        "Rapsöl in einer weiten Pfanne erhitzen. Die Schnitzel bei mittlerer Hitze auf jeder Seite 3 bis 4 Minuten goldbraun braten. Auf Haushaltspapier abtropfen lassen.",
+        "Nüsslisalat erst jetzt unter die Kartoffeln heben. Mit den Schnitzeln, Zitronenschnitzen und Preiselbeeren servieren."
+      ],
+      "tip": "Der Trick ist das Trockentupfen: Nur auf trockenem Sellerie hält die Panade. Reste schmecken am nächsten Tag kalt im Sandwich mit Senf und Essiggurken.",
+      "why": "Sellerie und Kartoffeln liefern Nahrungsfasern und machen angenehm satt, und der Nüsslisalat bringt mitten im Winter etwas Frisches und Grünes dazu."
+    },
+    {
+      "id": "papet-vaudois-saucisson-lauch",
+      "title": "Papet vaudois: Lauch und Kartoffeln mit Saucisson",
+      "diet": "fleisch",
+      "time": "65 Min.",
+      "difficulty": "einfach",
+      "servings": 2,
+      "season": "Winter",
+      "featured": "2027-01-01",
+      "intro": "Der Klassiker aus der Waadt: Lauch, der langsam in Weisswein schmilzt, cremige Kartoffeln und oben drauf eine rauchige Wurst. Ein Topf, kaum Arbeit, genau richtig für den ersten Abend im Jahr.",
+      "ingredients": [
+        {
+          "qty": 1,
+          "unit": "",
+          "item": "Saucisson vaudois zum Kochen (ca. 350 g)"
+        },
+        {
+          "qty": 600,
+          "unit": "g",
+          "item": "Lauch"
+        },
+        {
+          "qty": 400,
+          "unit": "g",
+          "item": "mehligkochende Kartoffeln"
+        },
+        {
+          "qty": 1,
+          "unit": "",
+          "item": "Zwiebel"
+        },
+        {
+          "qty": 1,
+          "unit": "EL",
+          "item": "Butter"
+        },
+        {
+          "qty": 100,
+          "unit": "ml",
+          "item": "trockener Weisswein, z. B. Chasselas"
+        },
+        {
+          "qty": 150,
+          "unit": "ml",
+          "item": "Gemüsebouillon"
+        },
+        {
+          "qty": 50,
+          "unit": "ml",
+          "item": "Rahm"
+        },
+        {
+          "qty": 1,
+          "unit": "TL",
+          "item": "grobkörniger Senf"
+        },
+        {
+          "qty": 1,
+          "unit": "TL",
+          "item": "Weissweinessig"
+        },
+        {
+          "qty": 1,
+          "unit": "Prise",
+          "item": "Muskatnuss"
+        },
+        {
+          "qty": null,
+          "unit": "",
+          "item": "Salz, Pfeffer"
+        }
+      ],
+      "steps": [
+        "Saucisson in einen Topf legen, mit kaltem Wasser bedecken und langsam erhitzen. Bei etwa 75 Grad rund 45 Minuten ziehen lassen, oder so lange, wie es auf der Packung steht. Das Wasser darf dampfen, aber nicht kochen, und die Wurst nicht anstechen.",
+        "Lauch längs halbieren, gründlich waschen und in 2 cm breite Stücke schneiden. Zwiebel hacken. Kartoffeln schälen und in 2 cm grosse Würfel schneiden.",
+        "Butter in einer weiten Pfanne schmelzen. Zwiebel und Lauch darin 5 Minuten andünsten, ohne dass sie Farbe nehmen.",
+        "Mit Weisswein ablöschen und kurz einkochen. Kartoffeln und Bouillon dazugeben, leicht salzen und zugedeckt bei kleiner Hitze 25 bis 30 Minuten schmoren.",
+        "Ein paar Kartoffelwürfel mit der Gabel zerdrücken, das bindet die Sauce. Rahm, Senf und Essig darunterrühren, mit Muskat und Pfeffer abschmecken und noch 5 Minuten offen köcheln lassen.",
+        "Saucisson aus dem Wasser nehmen, 5 Minuten ruhen lassen und in dicke Scheiben schneiden. Papet auf Teller geben und die Wurst darauflegen."
+      ],
+      "tip": "Vorsichtig salzen, denn der Saucisson bringt selbst viel Salz mit. Dazu passt etwas Saures, zum Beispiel ein Endiviensalat oder Essiggurken.",
+      "why": "Lauch hat jetzt Saison und macht hier die Hauptmenge aus. So genügt eine Wurst für zwei, und der Teller ist trotzdem voller Gemüse."
     }
   ]
 }
