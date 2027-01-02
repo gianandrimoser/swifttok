@@ -1,0 +1,1962 @@
+{
+  "date": "2027-01-02",
+  "posts": [
+    {
+      "id": "2027-01-02-taylor-1",
+      "section": "taylor",
+      "type": "News",
+      "lang": "de",
+      "title": "Wem gehört das Wort «Showgirl»?",
+      "teaser": "Eine Künstlerin aus Las Vegas klagt gegen Taylor, und seit Dezember gibt es sogar ein zweites Verfahren. Am 3. Februar wird es spannend. Ein Überblick ohne Juristendeutsch.",
+      "readingMinutes": 4,
+      "blocks": [
+        {
+          "type": "image",
+          "src": "https://upload.wikimedia.org/wikipedia/commons/thumb/d/dd/Jubilee%21_-_2016_%28Final_Cast%29.jpg/1280px-Jubilee%21_-_2016_%28Final_Cast%29.jpg",
+          "alt": "Showgirls in funkelnden Kostümen auf einer Bühne in Las Vegas",
+          "caption": "Echte Showgirls: das letzte Ensemble der Show «Jubilee!» in Las Vegas, Januar 2016",
+          "credit": "Foto: Shai Yammanee, CC BY-SA 4.0"
+        },
+        {
+          "type": "p",
+          "text": "Federn, Strass, grosse Treppe: Das **Showgirl** gehört zu Las Vegas wie die Leuchtreklame. Seit Taylors Album *The Life of a Showgirl* gehört es auch ein bisschen zu uns. Aber kann so ein Wort jemandem gehören? Genau darüber wird in den USA gestritten."
+        },
+        {
+          "type": "h",
+          "text": "Wer klagt da?"
+        },
+        {
+          "type": "p",
+          "text": "Die Klägerin heisst Maren Flagg, auf der Bühne **Maren Wade**. Seit 2014 tritt sie unter dem Namen *Confessions of a Showgirl* auf: zuerst war das eine Kolumne, dann wurden daraus eine Show, ein Buch und ein Podcast. 2015 liess sie den Namen als Marke eintragen. Im **März 2026** reichte sie Klage ein, weil ihr der Albumtitel zu ähnlich ist."
+        },
+        {
+          "type": "p",
+          "text": "Ganz aus der Luft gegriffen ist die Frage nicht: Im November 2025 hatte das US-Markenamt einen Teil von Taylors eigener Anmeldung vorerst abgelehnt. Die Begründung war **Verwechslungsgefahr** mit Wades Marke."
+        },
+        {
+          "type": "h",
+          "text": "Was sagt Taylors Seite?"
+        },
+        {
+          "type": "p",
+          "text": "Ihre Anwälte bestreiten, dass jemand die beiden verwechselt, und möchten die Klage ganz abweisen lassen. Es gehe vor allem darum, Aufmerksamkeit zu bekommen. Ausserdem habe Wade selbst in vielen Posts mit Taylors Liedern und dem Albumthema gespielt."
+        },
+        {
+          "type": "h",
+          "text": "Neu seit Dezember: Fall Nummer zwei"
+        },
+        {
+          "type": "p",
+          "text": "Am **15. Dezember** drehte Wade den Spiess um. In einem zweiten Verfahren soll ein Gericht feststellen, dass 30 ihrer TikTok- und Instagram-Posts **kein Urheberrecht verletzen**. Geld verlangt sie dabei nicht, abgesehen von den Anwaltskosten. Ein Detail aus der Klageschrift ist fast schon komisch: Einer der Posts benutzt einen Effekt, den Taylors eigenes Team für Fans veröffentlicht hat."
+        },
+        {
+          "type": "facts",
+          "items": [
+            {
+              "label": "März 2026",
+              "value": "Erste Klage, es geht um den Markennamen"
+            },
+            {
+              "label": "15. Dezember 2026",
+              "value": "Zweite Klage, es geht um Social-Media-Posts"
+            },
+            {
+              "label": "3. Februar 2027",
+              "value": "Anhörung: Wird der erste Fall abgewiesen?"
+            }
+          ]
+        },
+        {
+          "type": "callout",
+          "text": "**Wichtig:** Bisher hat kein Gericht entschieden, wer recht hat. Alles oben sind Argumente der beiden Seiten, keine Urteile."
+        },
+        {
+          "type": "image",
+          "src": "https://upload.wikimedia.org/wikipedia/commons/thumb/8/8c/Taylor-Swift-Eras01.jpg/1280px-Taylor-Swift-Eras01.jpg",
+          "alt": "Taylor Swift auf der Bühne der Eras Tour in Warschau",
+          "caption": "Taylor auf der Eras Tour in Warschau, August 2024. Auf dieser Tour entstand die Idee zum Album.",
+          "credit": "Foto: SaffaGuy, CC BY-SA 4.0"
+        },
+        {
+          "type": "h",
+          "text": "Und das Lied dazu"
+        },
+        {
+          "type": "p",
+          "text": "Im Titelsong trifft ein junges Mädchen eine erfahrene Showgirl-Tänzerin, die ihm ehrlich sagt, wie hart dieses Leben ist. Das Ende kennen wir: Das Mädchen will es trotzdem. Das passt zu beiden Frauen in dieser Geschichte erstaunlich gut."
+        },
+        {
+          "type": "youtube",
+          "id": "OU6362Nggg0",
+          "caption": "«The Life of a Showgirl» mit Sabrina Carpenter (offizielles Lyric-Video, 4 Minuten)"
+        },
+        {
+          "type": "p",
+          "text": "**Und morgen?** Am Sonntag werden in Santa Monica die **Critics Choice Awards** verliehen, Taylor ist mit «I Knew It, I Knew You» nominiert. Bei uns ist es dann Montag, 1 Uhr früh. Das Resultat gibt es also zum Zmorge."
+        }
+      ],
+      "sources": [
+        {
+          "title": "Music Business Worldwide – Performer suing Taylor Swift files second lawsuit (16. Dez. 2026)",
+          "url": "https://www.musicbusinessworldwide.com/performer-suing-taylor-swift-over-showgirl-trademark-files-second-lawsuit-claiming-copyright-threat-against-her-is-about-litigation-leverage/"
+        },
+        {
+          "title": "Bloomberg Law – Taylor Swift sued again by «Showgirl» trademark rival",
+          "url": "https://news.bloomberglaw.com/california-brief/taylor-swift-sued-again-by-showgirl-trademark-rival-over-posts"
+        },
+        {
+          "title": "McGoo Magazine – Taylor Swift Latest",
+          "url": "https://www.mcgoo.com.au/taylor-swift-latest/"
+        },
+        {
+          "title": "Yahoo – Critics Choice Awards 2027: How to watch",
+          "url": "https://www.yahoo.com/entertainment/movies/articles/critics-choice-awards-2027-watch-151520986.html"
+        },
+        {
+          "title": "Wikimedia Commons – Jubilee! - 2016 (Final Cast).jpg",
+          "url": "https://commons.wikimedia.org/wiki/File:Jubilee%21_-_2016_%28Final_Cast%29.jpg"
+        },
+        {
+          "title": "Wikimedia Commons – Taylor-Swift-Eras01.jpg",
+          "url": "https://commons.wikimedia.org/wiki/File:Taylor-Swift-Eras01.jpg"
+        },
+        {
+          "title": "YouTube – «The Life of a Showgirl» mit Sabrina Carpenter (offizielles Lyric-Video, 4 Minuten)",
+          "url": "https://www.youtube.com/watch?v=OU6362Nggg0"
+        }
+      ]
+    },
+    {
+      "id": "2027-01-02-taylor-2",
+      "section": "taylor",
+      "type": "Interview",
+      "lang": "en",
+      "title": "“I’m just going to stop”: Taylor goes to film school in public",
+      "teaser": "In Toronto she spent an hour talking about directing, heartbreak and the art of a good argument. Then the scarf came up.",
+      "readingMinutes": 5,
+      "blocks": [
+        {
+          "type": "youtube",
+          "id": "1lbg54tnj_g",
+          "caption": "The full conversation at the Toronto International Film Festival, 2022 (56 minutes)"
+        },
+        {
+          "type": "p",
+          "text": "On 9 September 2022 Taylor Swift walked into a cinema in Toronto with no guitar and no set list. Fans had camped overnight on the pavement in the hope of a spare seat. What they got was **All Too Well: The Short Film**, projected for the first time from a 35mm print, followed by an hour of conversation with the festival’s head, **Cameron Bailey**."
+        },
+        {
+          "type": "quote",
+          "text": "It’s really meaningful to get to present the short film on 35mm because that was how it was originally shot.",
+          "by": "Taylor Swift, before the screening"
+        },
+        {
+          "type": "h",
+          "text": "Sixty sets and no diploma"
+        },
+        {
+          "type": "p",
+          "text": "She never attended film school, and she is disarmingly frank about it. Her education took place on more than sixty music-video sets, where she watched, asked questions and gradually took on more of the work. The more she did, she noticed, the happier she became. By the time she had directed “The Man”, “cardigan” and “willow”, a thought had taken hold: she could do more."
+        },
+        {
+          "type": "image",
+          "src": "https://upload.wikimedia.org/wikipedia/commons/6/66/Taylor_Swift_at_TIFF_2022_-_2.jpg",
+          "alt": "Taylor Swift on the red carpet at the Toronto International Film Festival",
+          "caption": "On the red carpet in Toronto, September 2022",
+          "credit": "Photo: Kuya JDL, CC BY 3.0"
+        },
+        {
+          "type": "h",
+          "text": "Why it had to wait"
+        },
+        {
+          "type": "p",
+          "text": "The song dates from 2012, and it was never chosen as a single. Nobody saw its potential, she says, “except for the fans who loved it so much”. She herself could hardly bear to perform it, since what it described was still “very current”."
+        },
+        {
+          "type": "quote",
+          "text": "I needed 10 years of sort of retrospect in order to know what I would even make to tell a version of that story visually.",
+          "by": "Taylor Swift"
+        },
+        {
+          "type": "p",
+          "text": "Distance turned the wound into a subject. She became fascinated by the precariousness of being nineteen or twenty: old enough to leave home, and young enough to discover that you no longer quite fit there when you return."
+        },
+        {
+          "type": "h",
+          "text": "A good argument"
+        },
+        {
+          "type": "p",
+          "text": "The heart of the film is a quarrel in a kitchen. It starts with something tiny, a dropped hand at dinner, and nobody wins it. “I think you can tell a lot about people based on how they fight or argue,” she observes, and she built the whole piece around that conviction. As for **Sadie Sink**, Taylor doubts she would have made the film had the actress said no."
+        },
+        {
+          "type": "youtube",
+          "id": "OwBESc5pC88",
+          "caption": "Why Dylan O’Brien? Taylor explains (Short, The Tonight Show)",
+          "short": true
+        },
+        {
+          "type": "h",
+          "text": "About that scarf"
+        },
+        {
+          "type": "p",
+          "text": "Then comes the moment everyone replays. She begins, quite seriously, to explain that the scarf is **a metaphor**, and that it was made red because red matters on that album. She hears herself. She sees the room lean forward. “I’m just going to stop,” she says."
+        },
+        {
+          "type": "youtube",
+          "id": "cavxoGArMlw",
+          "caption": "The scarf and everything around it (TIFF, 11 minutes)"
+        },
+        {
+          "type": "callout",
+          "text": "**Homework from the director:** the films she names as influences include *The Way We Were*, *Kramer vs. Kramer* and *Marriage Story*. Between them they supply a complete curriculum in how love comes apart."
+        },
+        {
+          "type": "p",
+          "text": "And a full-length feature? It would be “a privilege and an honor”, if it were the right thing. An action film is unlikely. “I think I will always want to tell human stories about human emotion,” she says, which is also a fair description of her songs."
+        }
+      ],
+      "sources": [
+        {
+          "title": "People via Yahoo – Why she needed “10 years of retrospect”",
+          "url": "https://uk.news.yahoo.com/taylor-swift-reveals-why-she-183820576.html"
+        },
+        {
+          "title": "Yahoo – Taylor Swift wows Toronto",
+          "url": "https://ca.news.yahoo.com/taylor-swift-wows-toronto-she-020815714.html"
+        },
+        {
+          "title": "The Line of Best Fit – Taylor Swift on directing films",
+          "url": "https://www.thelineofbestfit.com/news/taylor-swift-on-directing-films-i-will-always-want-to-tell-human-stories-about-human-emotion"
+        },
+        {
+          "title": "Stereogum – Cinematic influences and the metaphorical scarf",
+          "url": "https://stereogum.com/2199077/taylor-swift-talks-cinematic-influences-metaphorical-scarf-at-toronto-film-fest/news"
+        },
+        {
+          "title": "Golden Globes – TIFF 2022: Taylor Swift in conversation",
+          "url": "https://goldenglobes.com/articles/tiff-2022-taylor-swift-conversation/"
+        },
+        {
+          "title": "YouTube – The full conversation at the Toronto International Film Festival, 2022 (56 minutes)",
+          "url": "https://www.youtube.com/watch?v=1lbg54tnj_g"
+        },
+        {
+          "title": "Wikimedia Commons – Taylor Swift at TIFF 2022 - 2.jpg",
+          "url": "https://commons.wikimedia.org/wiki/File:Taylor_Swift_at_TIFF_2022_-_2.jpg"
+        },
+        {
+          "title": "YouTube – Why Dylan O’Brien? Taylor explains (Short, The Tonight Show)",
+          "url": "https://www.youtube.com/watch?v=OwBESc5pC88"
+        },
+        {
+          "title": "YouTube – The scarf and everything around it (TIFF, 11 minutes)",
+          "url": "https://www.youtube.com/watch?v=cavxoGArMlw"
+        }
+      ]
+    },
+    {
+      "id": "2027-01-02-taylor-3",
+      "section": "taylor",
+      "type": "Klassiker",
+      "lang": "fr",
+      "title": "« Mine » : un café, une barque et une fuite sur internet",
+      "teaser": "En 2010, la nouvelle chanson de Taylor sort presque deux semaines trop tôt. Elle pleure. Puis elle présente son clip dans un petit port du Maine.",
+      "readingMinutes": 4,
+      "blocks": [
+        {
+          "type": "youtube",
+          "id": "XPBwXKgDTdE",
+          "caption": "« Mine », le clip officiel (4 minutes)"
+        },
+        {
+          "type": "p",
+          "text": "Une fille entre dans un café. À la table d’à côté, un couple se dispute. Elle a peur. Puis le serveur arrive et il sourit. En quatre minutes, **« Mine »** raconte toute une vie : la rencontre, la première maison, une dispute, un mariage et deux enfants."
+        },
+        {
+          "type": "h",
+          "text": "Une chanson sur la peur"
+        },
+        {
+          "type": "p",
+          "text": "Taylor écrit « Mine » pendant sa tournée *Fearless*, au Texas. Elle pense à un garçon qu’elle aime bien. Mais elle se connaît : quand l’amour devient sérieux, elle a envie de **partir en courant**. Autour d’elle, elle a vu trop de couples se séparer."
+        },
+        {
+          "type": "p",
+          "text": "Alors elle imagine l’autre version de l’histoire. Que se passe-t-il si, pour une fois, elle reste ? Dans la chanson, c’est le garçon qui donne la réponse : il ne la quittera pas."
+        },
+        {
+          "type": "h",
+          "text": "Août 2010 : la fuite"
+        },
+        {
+          "type": "p",
+          "text": "La chanson doit sortir le **16 août**. Mais quelqu’un la met sur internet avant la date. Sa maison de disques réagit vite et la publie le **4 août**. Taylor a raconté que cette fuite l’a fait pleurer."
+        },
+        {
+          "type": "p",
+          "text": "Heureusement, l’histoire finit bien : « Mine » se vend **297 000 fois** en téléchargement la première semaine et monte à la troisième place aux États-Unis."
+        },
+        {
+          "type": "gallery",
+          "caption": "Kennebunkport, le petit port du clip",
+          "images": [
+            {
+              "src": "https://upload.wikimedia.org/wikipedia/commons/thumb/a/a0/Dock_Square%2C_Kennebunkport%2C_ME.jpg/1280px-Dock_Square%2C_Kennebunkport%2C_ME.jpg",
+              "alt": "Une place avec de vieilles maisons à Kennebunkport",
+              "caption": "Dock Square, le centre du village",
+              "credit": "Photo : Upstateherd, CC BY-SA 4.0"
+            },
+            {
+              "src": "https://upload.wikimedia.org/wikipedia/commons/0/03/Boats_on_the_Kennebunk_River_at_Kennebunkport%2C_Maine.jpg",
+              "alt": "Des bateaux sur une rivière dans le Maine",
+              "caption": "Des bateaux sur la rivière Kennebunk",
+              "credit": "Photo : Decumanus, CC BY-SA 3.0"
+            },
+            {
+              "src": "https://upload.wikimedia.org/wikipedia/commons/thumb/6/63/St_Ann%27s_Episcopal_Chruch_-_Kennebunkport_ME.jpg/1280px-St_Ann%27s_Episcopal_Chruch_-_Kennebunkport_ME.jpg",
+              "alt": "Une église en pierre près de la mer",
+              "caption": "L’église St. Ann : Taylor a chanté devant pour ses fans",
+              "credit": "Photo : Uschoen, CC BY 4.0"
+            }
+          ]
+        },
+        {
+          "type": "h",
+          "text": "Une première dans le Maine"
+        },
+        {
+          "type": "p",
+          "text": "Le clip est tourné à **Kennebunkport**, un port de la côte est. Pour la première fois, Taylor participe à la réalisation d’un de ses clips, avec Roman White. Le 27 août, elle revient au village pour montrer le résultat à la télévision. Ensuite, elle chante devant l’église St. Ann pour des centaines de fans. Elle rencontre même un voisin célèbre : l’ancien président **George H. W. Bush**."
+        },
+        {
+          "type": "youtube",
+          "id": "kMxQKt971gk",
+          "caption": "Taylor parle du tournage dans le Maine (Short, en anglais)",
+          "short": true
+        },
+        {
+          "type": "facts",
+          "items": [
+            {
+              "label": "Album",
+              "value": "Speak Now (2010)"
+            },
+            {
+              "label": "Dans le rôle du serveur",
+              "value": "Toby Hemingway"
+            },
+            {
+              "label": "Prix",
+              "value": "Clip de l’année aux CMT Music Awards 2011"
+            }
+          ]
+        },
+        {
+          "type": "image",
+          "src": "https://upload.wikimedia.org/wikipedia/commons/thumb/9/91/Taylor_Swift_2011_3.jpg/1280px-Taylor_Swift_2011_3.jpg",
+          "alt": "Taylor Swift chante sur scène en 2011",
+          "caption": "Taylor pendant la tournée Speak Now, juillet 2011",
+          "credit": "Photo : dephisticate, CC BY 2.0"
+        },
+        {
+          "type": "callout",
+          "text": "**Mot du jour : la fuite.** C’est quand l’eau sort d’un tuyau cassé. Mais on dit aussi « une fuite » quand un secret sort trop tôt. Et « prendre la fuite », c’est partir en courant, comme la fille de la chanson."
+        }
+      ],
+      "sources": [
+        {
+          "title": "Wikipedia – Mine (Taylor Swift song)",
+          "url": "https://en.wikipedia.org/wiki/Mine_(Taylor_Swift_song)"
+        },
+        {
+          "title": "Bangor Daily News / AP – Taylor Swift debuts music video in Kennebunkport",
+          "url": "https://www.bangordailynews.com/2010/08/27/uncategorized/taylor-swift-debuts-music-video-in-kennebunkport-gives-surprise-performance/"
+        },
+        {
+          "title": "YouTube – « Mine », le clip officiel (4 minutes)",
+          "url": "https://www.youtube.com/watch?v=XPBwXKgDTdE"
+        },
+        {
+          "title": "Wikimedia Commons – Dock Square, Kennebunkport, ME.jpg",
+          "url": "https://commons.wikimedia.org/wiki/File:Dock_Square%2C_Kennebunkport%2C_ME.jpg"
+        },
+        {
+          "title": "Wikimedia Commons – Boats on the Kennebunk River at Kennebunkport, Maine.jpg",
+          "url": "https://commons.wikimedia.org/wiki/File:Boats_on_the_Kennebunk_River_at_Kennebunkport%2C_Maine.jpg"
+        },
+        {
+          "title": "Wikimedia Commons – St Ann's Episcopal Chruch - Kennebunkport ME.jpg",
+          "url": "https://commons.wikimedia.org/wiki/File:St_Ann%27s_Episcopal_Chruch_-_Kennebunkport_ME.jpg"
+        },
+        {
+          "title": "YouTube – Taylor parle du tournage dans le Maine (Short, en anglais)",
+          "url": "https://www.youtube.com/watch?v=kMxQKt971gk"
+        },
+        {
+          "title": "Wikimedia Commons – Taylor Swift 2011 3.jpg",
+          "url": "https://commons.wikimedia.org/wiki/File:Taylor_Swift_2011_3.jpg"
+        }
+      ]
+    },
+    {
+      "id": "2027-01-02-taylor-4",
+      "section": "taylor",
+      "type": "Lyrics-Analyse",
+      "lang": "en",
+      "title": "“mirrorball”, or the hard work of being shiny",
+      "teaser": "The disco has been sent home, the music has stopped, and one small glittering object goes on turning. Inside the most fragile song on folklore.",
+      "readingMinutes": 4,
+      "blocks": [
+        {
+          "type": "youtube",
+          "id": "KaM1bCuG4xo",
+          "caption": "“mirrorball” (official lyric video, 3½ minutes)"
+        },
+        {
+          "type": "p",
+          "text": "A disco ball has no light of its own. It hangs there, covered in splinters, and gives back whatever you shine at it. Most of us have danced under one without sparing it a thought. Taylor looked up and saw **herself**."
+        },
+        {
+          "type": "h",
+          "text": "Written for an empty dance floor"
+        },
+        {
+          "type": "p",
+          "text": "In the spring of 2020 she ought to have been rehearsing for Lover Fest. The pandemic cancelled it. Shortly afterwards she was listening to an instrumental by **Jack Antonoff** when a scene assembled itself in her mind: a lonely dance floor, somebody spinning above it, and the question of what an entertainer is when there is nobody left to entertain."
+        },
+        {
+          "type": "image",
+          "src": "https://upload.wikimedia.org/wikipedia/commons/thumb/1/1c/Aesthetic_Disco_Balls_by_Kevin_Dooley_06-09-21.jpg/1280px-Aesthetic_Disco_Balls_by_Kevin_Dooley_06-09-21.jpg",
+          "alt": "Many glittering disco balls in an art installation",
+          "caption": "A room full of mirrorballs, art installation in Scottsdale, Arizona",
+          "credit": "Photo: Kevin Dooley, CC BY 2.0"
+        },
+        {
+          "type": "h",
+          "text": "Two confessions in one image"
+        },
+        {
+          "type": "p",
+          "text": "The narrator promises to show you every version of yourself. It sounds generous until you notice the cost. Someone who reflects everybody must forever adjust, on tiptoe, in her highest heels. Critics heard a portrait of fame. Taylor wanted the image to be roomier than that."
+        },
+        {
+          "type": "quote",
+          "text": "It was a metaphor for celebrity, but it’s also a metaphor for so many people that have to feel that they have to “be on”.",
+          "by": "Taylor Swift, The Long Pond Studio Sessions"
+        },
+        {
+          "type": "p",
+          "text": "Anyone who has been the cheerful one at a party, the easy one in a family or the lively one in front of a classroom will know the sensation."
+        },
+        {
+          "type": "h",
+          "text": "The bridge that nearly went"
+        },
+        {
+          "type": "p",
+          "text": "Then the circus is called off, and the costume drops. She has never been a natural, she admits; all she does is **try**. Coming from a performer of such apparent ease, the line is startling, and she hesitated before keeping it. “Is that too true?” she recalls asking herself. She decided that nothing was."
+        },
+        {
+          "type": "callout",
+          "text": "**Listen for it:** guitars drenched in reverb and a pedal steel make everything shimmer at the edges. The voice sits right at the front, scarcely above a whisper. The production does what the lyric describes: it glitters so that you might not notice the trembling."
+        },
+        {
+          "type": "youtube",
+          "id": "brmnyWv8hK8",
+          "caption": "The quieter version from the Long Pond Studio Sessions (4 minutes)"
+        },
+        {
+          "type": "h",
+          "text": "What became of the empty dance floor"
+        },
+        {
+          "type": "p",
+          "text": "On **17 March 2023**, in Glendale, Arizona, the Eras Tour opened. When the moment came for the very first surprise song, Taylor chose “mirrorball”. The song about having no audience was played to a stadium. In 2025 she told Stephen Colbert it belonged among her five best."
+        },
+        {
+          "type": "image",
+          "src": "https://upload.wikimedia.org/wikipedia/commons/thumb/8/84/Taylor_Swift_TTPD_Dress.jpg/1280px-Taylor_Swift_TTPD_Dress.jpg",
+          "alt": "Taylor Swift on stage in a white dress during the Eras Tour",
+          "caption": "The Eras Tour in Liverpool, June 2024",
+          "credit": "Photo: Wikithebeavr, CC BY 4.0"
+        },
+        {
+          "type": "quote",
+          "text": "They are broken a million times and that is what makes them so shiny.",
+          "by": "Taylor Swift on mirrorballs"
+        },
+        {
+          "type": "p",
+          "text": "It is the gentlest thought on the album. The cracks are not what spoils the light. They are the reason there is any."
+        }
+      ],
+      "sources": [
+        {
+          "title": "American Songwriter – Behind the meaning of “mirrorball”",
+          "url": "https://americansongwriter.com/behind-the-introspective-meaning-of-mirrorball-by-taylor-swift"
+        },
+        {
+          "title": "Songfacts – mirrorball",
+          "url": "https://www.songfacts.com/facts/taylor-swift/mirrorball"
+        },
+        {
+          "title": "Wikipedia – Mirrorball (song)",
+          "url": "https://en.wikipedia.org/wiki/Mirrorball_(song)"
+        },
+        {
+          "title": "YouTube – “mirrorball” (official lyric video, 3½ minutes)",
+          "url": "https://www.youtube.com/watch?v=KaM1bCuG4xo"
+        },
+        {
+          "title": "Wikimedia Commons – Aesthetic Disco Balls by Kevin Dooley 06-09-21.jpg",
+          "url": "https://commons.wikimedia.org/wiki/File:Aesthetic_Disco_Balls_by_Kevin_Dooley_06-09-21.jpg"
+        },
+        {
+          "title": "YouTube – The quieter version from the Long Pond Studio Sessions (4 minutes)",
+          "url": "https://www.youtube.com/watch?v=brmnyWv8hK8"
+        },
+        {
+          "title": "Wikimedia Commons – Taylor Swift TTPD Dress.jpg",
+          "url": "https://commons.wikimedia.org/wiki/File:Taylor_Swift_TTPD_Dress.jpg"
+        }
+      ]
+    },
+    {
+      "id": "2027-01-02-onedirection-1",
+      "section": "onedirection",
+      "type": "News",
+      "lang": "de",
+      "title": "Volle Agenda, leeres Notizbuch: Louis’ Pläne für 2027",
+      "teaser": "Zu Silvester hat Louis ins neue Jahr geblickt. Es gibt Konzerte, einen Strand und eine Fernsehjury. Nur bei einer Frage blieb er vage.",
+      "readingMinutes": 4,
+      "blocks": [
+        {
+          "type": "image",
+          "src": "https://upload.wikimedia.org/wikipedia/commons/thumb/0/0a/Lt_hard_rock_2023_4.jpg/1280px-Lt_hard_rock_2023_4.jpg",
+          "alt": "Louis Tomlinson singt auf der Bühne",
+          "caption": "Louis auf seiner Welttournee, hier in Florida im Juli 2023",
+          "credit": "Foto: Starklinson, CC BY-SA 4.0"
+        },
+        {
+          "type": "p",
+          "text": "An Silvester meldete sich **Louis Tomlinson** mit einem Video auf Instagram. Er blickte zurück auf ein Jahr mit einem Nummer-eins-Album in Grossbritannien und einer langen Tour. Und dann zählte er auf, was kommt. Die Liste ist ziemlich lang."
+        },
+        {
+          "type": "h",
+          "text": "Und das neue Album?"
+        },
+        {
+          "type": "p",
+          "text": "Beginnen wir mit der Frage, die alle stellen. Die ehrliche Antwort lautet: Es gibt noch **keins**. Louis hat nicht damit angefangen, und er weiss auch noch nicht, wann er es tut."
+        },
+        {
+          "type": "quote",
+          "text": "I haven’t really got the image yet.",
+          "by": "Louis Tomlinson über das nächste Album"
+        },
+        {
+          "type": "p",
+          "text": "Das ist eigentlich eine gute Nachricht. Er will zuerst wissen, **wohin** die Reise geht, und erst dann losfahren. Sein letztes Album ist ja auch noch kein Jahr alt."
+        },
+        {
+          "type": "h",
+          "text": "Jury statt Casting: «Who’s In The Band?»"
+        },
+        {
+          "type": "p",
+          "text": "Im Sommer sitzt Louis in der Jury einer neuen Show des US-Senders **ABC**. Gedreht wird ab Januar in Nashville. Die Idee ist verrückt: Fünf Leute singen gleichzeitig dasselbe Lied in schalldichten Röhren. Die Jury hat Mischpulte, kann jede Stimme einzeln anhören und entscheidet, wer bleibt. Am Ende sollen eine neue Boyband und eine neue Girlgroup entstehen."
+        },
+        {
+          "type": "list",
+          "items": [
+            "**Mel B** von den Spice Girls",
+            "**Savan Kotecha**, Songschreiber und Mit-Erfinder der Show",
+            "**Ray Daniels**, Musikmanager",
+            "**Louis**, der als Einziger weiss, wie es ist, selbst in eine Boyband gesteckt zu werden"
+          ],
+          "ordered": false
+        },
+        {
+          "type": "callout",
+          "text": "**Insider:** Erfunden hat die Show auch **Simon Cowell**, der 2010 bei *The X Factor* dabei war, als aus fünf Solisten One Direction wurde. Und Savan Kotecha hat «What Makes You Beautiful» mitgeschrieben. Das ist also fast ein Familientreffen. Ein anderes Lied von ihm steckt heute übrigens noch in einem zweiten Beitrag."
+        },
+        {
+          "type": "h",
+          "text": "Die Konzerte"
+        },
+        {
+          "type": "p",
+          "text": "In einigen Berichten ist die Zahl der Konzerte in Südamerika durcheinandergeraten. Auf Louis’ eigener Website stehen diese Daten:"
+        },
+        {
+          "type": "facts",
+          "items": [
+            {
+              "label": "31. März",
+              "value": "Santiago de Chile"
+            },
+            {
+              "label": "2. April",
+              "value": "Buenos Aires"
+            },
+            {
+              "label": "6. und 7. April",
+              "value": "São Paulo"
+            },
+            {
+              "label": "10. April",
+              "value": "Mexiko-Stadt"
+            },
+            {
+              "label": "22. Juni",
+              "value": "München, Tollwood"
+            },
+            {
+              "label": "8. und 10. Juli",
+              "value": "Bari und Lucca"
+            },
+            {
+              "label": "23. und 24. Juli",
+              "value": "Away From Home Festival, Portugal"
+            }
+          ]
+        },
+        {
+          "type": "image",
+          "src": "https://upload.wikimedia.org/wikipedia/commons/thumb/0/0a/Anoitecer_na_Figueira_da_Foz_%281%29.jpg/1280px-Anoitecer_na_Figueira_da_Foz_%281%29.jpg",
+          "alt": "Die Strandpromenade von Figueira da Foz am Abend",
+          "caption": "Figueira da Foz am Abend: Beim Uhrturm am Strand findet im Juli Louis’ Festival statt",
+          "credit": "Foto: Joehawkins, CC BY-SA 4.0"
+        },
+        {
+          "type": "p",
+          "text": "Für uns liegt **München** am nächsten. Wer Ferien und Konzert verbinden möchte, schaut nach **Lucca** in der Toskana."
+        },
+        {
+          "type": "youtube",
+          "id": "IDGm-geS-bw",
+          "caption": "«Most Recents»: Louis erzählt, was er zuletzt so gemacht hat (BuzzFeed UK, 13 Minuten, englisch)"
+        },
+        {
+          "type": "youtube",
+          "id": "150gh__C6Yg",
+          "caption": "So war die Tour 2026 in Europa (5 Minuten)"
+        }
+      ],
+      "sources": [
+        {
+          "title": "Geo.tv – Louis Tomlinson reveals 2027 plans (1. Jan. 2027)",
+          "url": "https://www.geo.tv/latest/697315-louis-tomlinson-reveals-2027-plans-new-album-tv-appearance-and-more"
+        },
+        {
+          "title": "Louis Tomlinson – offizielle Website mit Tourdaten",
+          "url": "https://louis-tomlinson.com/"
+        },
+        {
+          "title": "TV Insider – Who’s In The Band?: Judges, Premiere Date, Premise",
+          "url": "https://www.tvinsider.com/1344287/whos-in-the-band-judges-premiere-date-premise-winner-auditions-more/"
+        },
+        {
+          "title": "Dork – Away From Home Festival in Portugal",
+          "url": "https://readdork.com/news/louis-tomlinson-away-home-festival-portuguese-beach"
+        },
+        {
+          "title": "Wikimedia Commons – Lt hard rock 2023 4.jpg",
+          "url": "https://commons.wikimedia.org/wiki/File:Lt_hard_rock_2023_4.jpg"
+        },
+        {
+          "title": "Wikimedia Commons – Anoitecer na Figueira da Foz (1).jpg",
+          "url": "https://commons.wikimedia.org/wiki/File:Anoitecer_na_Figueira_da_Foz_%281%29.jpg"
+        },
+        {
+          "title": "YouTube – «Most Recents»: Louis erzählt, was er zuletzt so gemacht hat (BuzzFeed UK, 13 Minuten, englisch)",
+          "url": "https://www.youtube.com/watch?v=IDGm-geS-bw"
+        },
+        {
+          "title": "YouTube – So war die Tour 2026 in Europa (5 Minuten)",
+          "url": "https://www.youtube.com/watch?v=150gh__C6Yg"
+        }
+      ]
+    },
+    {
+      "id": "2027-01-02-onedirection-2",
+      "section": "onedirection",
+      "type": "Interview",
+      "lang": "en",
+      "title": "Zayn, six chickens and the end of a long silence",
+      "teaser": "For six years he gave no interviews at all. Then he sat down for an hour and turned out to be dry, candid and surprisingly good company.",
+      "readingMinutes": 4,
+      "blocks": [
+        {
+          "type": "youtube",
+          "id": "_EveoVINrqc",
+          "caption": "Zayn on Call Her Daddy, the full episode (1 hour 9 minutes)"
+        },
+        {
+          "type": "p",
+          "text": "In July 2023 **Zayn** did something his fans had largely stopped hoping for: he talked. It was his first interview in **six years**, and he had chosen Alex Cooper’s podcast *Call Her Daddy*, a programme not known for its timidity. He brought nerves he made no effort to hide, and a reason for being there."
+        },
+        {
+          "type": "quote",
+          "text": "Since I’ve had my daughter, the main thing in my mind is trying to be a good example to her.",
+          "by": "Zayn"
+        },
+        {
+          "type": "p",
+          "text": "He wanted her to see that her father could do the thing that frightened him."
+        },
+        {
+          "type": "h",
+          "text": "The mystery, explained"
+        },
+        {
+          "type": "p",
+          "text": "For years he was filed under “the mysterious one”. His own account is considerably funnier. In the band’s photographs, he says, he had only one face, and it was borrowed from *Zoolander*, because as a kid he did not know what else to do with himself."
+        },
+        {
+          "type": "image",
+          "src": "https://upload.wikimedia.org/wikipedia/commons/thumb/4/48/Zayn_Wiki.jpg/1280px-Zayn_Wiki.jpg",
+          "alt": "Portrait of Zayn Malik",
+          "caption": "Zayn in December 2015, a few months after leaving the band",
+          "credit": "Photo: First Access Entertainment, CC BY-SA 3.0"
+        },
+        {
+          "type": "h",
+          "text": "On leaving"
+        },
+        {
+          "type": "p",
+          "text": "He is neither bitter nor evasive about March 2015. He had sensed that the end was near and decided to go first. He calls that decision selfish himself: he wanted to be the first to make his own record."
+        },
+        {
+          "type": "quote",
+          "text": "We’ve been together every day for five years, and we got sick of each other, if I’m being completely honest.",
+          "by": "Zayn on One Direction"
+        },
+        {
+          "type": "p",
+          "text": "Anyone who has shared a tent for a week will sympathise. He adds that they were **close** all the same."
+        },
+        {
+          "type": "h",
+          "text": "A word for the feeling"
+        },
+        {
+          "type": "p",
+          "text": "In the early days, he says, there was simply no time to be nervous. “You’ve just got to go and do it. Sink or swim.” The nerves arrived later, and for a while he had no name for them."
+        },
+        {
+          "type": "quote",
+          "text": "Anxiety for me, I’ve learned is a feeling that now has a word.",
+          "by": "Zayn"
+        },
+        {
+          "type": "p",
+          "text": "It is the most quietly useful sentence of the hour. Naming a thing does not abolish it, but it does stop it from being *everything*."
+        },
+        {
+          "type": "h",
+          "text": "Life among the animals"
+        },
+        {
+          "type": "p",
+          "text": "And so to Pennsylvania, where he had settled for the calm. At the time of the interview his household comprised three cats, three dogs, three turtles and **six chickens**. His social life was progressing too: “I’m getting better at hanging with people,” he reports, like a man reading out a promising school report."
+        },
+        {
+          "type": "youtube",
+          "id": "TJA5WLsafJo",
+          "caption": "Zayn on his chickens (Short, Spotify)",
+          "short": true
+        },
+        {
+          "type": "image",
+          "src": "https://upload.wikimedia.org/wikipedia/commons/9/97/Zayn_at_the_5th_Asian_Awards.png",
+          "alt": "Zayn Malik accepts a prize at the Asian Awards",
+          "caption": "At the Asian Awards in London, April 2015",
+          "credit": "Photo: TheAsianAwards, CC BY 3.0"
+        },
+        {
+          "type": "callout",
+          "text": "**What happened next:** the silence did not return. In the years since he has released new music and given further interviews, and in March he plays five deliberately intimate shows in the United States. The chickens could not be reached for comment."
+        }
+      ],
+      "sources": [
+        {
+          "title": "Rolling Stone Australia – Zayn Malik on Call Her Daddy",
+          "url": "https://au.rollingstone.com/music/music-news/zayn-malik-call-her-daddy-interview-48545"
+        },
+        {
+          "title": "Yahoo – What we learned from his first interview in six years",
+          "url": "https://ca.news.yahoo.com/zayn-malik-learned-first-interview-130038081.html"
+        },
+        {
+          "title": "Bustle – Zayn Malik’s Call Her Daddy interview",
+          "url": "https://www.bustle.com/entertainment/zayn-malik-call-her-daddy-podcast-interview-one-direction"
+        },
+        {
+          "title": "Daily Hive – Zayn Malik talks fatherhood and One Direction",
+          "url": "https://dailyhive.com/canada/zayn-malik-call-her-daddy-podcast-interview"
+        },
+        {
+          "title": "Wonderland – Five key takeaways",
+          "url": "https://www.wonderlandmagazine.com/2023/07/12/call-her-daddy-zayn-malik/"
+        },
+        {
+          "title": "YouTube – Zayn on Call Her Daddy, the full episode (1 hour 9 minutes)",
+          "url": "https://www.youtube.com/watch?v=_EveoVINrqc"
+        },
+        {
+          "title": "Wikimedia Commons – Zayn Wiki.jpg",
+          "url": "https://commons.wikimedia.org/wiki/File:Zayn_Wiki.jpg"
+        },
+        {
+          "title": "YouTube – Zayn on his chickens (Short, Spotify)",
+          "url": "https://www.youtube.com/watch?v=TJA5WLsafJo"
+        },
+        {
+          "title": "Wikimedia Commons – Zayn at the 5th Asian Awards.png",
+          "url": "https://commons.wikimedia.org/wiki/File:Zayn_at_the_5th_Asian_Awards.png"
+        }
+      ]
+    },
+    {
+      "id": "2027-01-02-onedirection-3",
+      "section": "onedirection",
+      "type": "In Erinnerung an Liam",
+      "lang": "de",
+      "title": "«For You»: Liam, Rita und das Haus von Frank Sinatra",
+      "teaser": "Am Dienstag wird dieses Duett neun Jahre alt. Es brachte Liam in Deutschland auf Platz 1, in der Schweiz auf Platz 3 und in ein ziemlich berühmtes Wohnzimmer.",
+      "readingMinutes": 4,
+      "blocks": [
+        {
+          "type": "image",
+          "src": "https://upload.wikimedia.org/wikipedia/commons/2/22/Liam_Payne_2019.jpg",
+          "alt": "Liam Payne lächelt in einem Interview",
+          "caption": "Liam im Sommer 2019",
+          "credit": "Foto: Essential Homme, CC BY 3.0"
+        },
+        {
+          "type": "p",
+          "text": "Es gibt Lieder, bei denen man sofort wieder weiss, in welchem Winter man sie gehört hat. **«For You»** ist so eines. Am **5. Januar 2018** erschien das Duett von **Liam Payne** und **Rita Ora** für den Film *Fifty Shades Freed*. Wir hören es heute mit etwas anderen Ohren, und trotzdem gern."
+        },
+        {
+          "type": "youtube",
+          "id": "RQUuqbzQVsY",
+          "caption": "«For You», das offizielle Video (4 Minuten)"
+        },
+        {
+          "type": "h",
+          "text": "Aufnahme bei Frankie"
+        },
+        {
+          "type": "p",
+          "text": "Liam nahm das Lied nicht irgendwo auf, sondern in einem Haus, das früher **Frank Sinatra** gehörte und inzwischen ein Studio war. In einem Interview erzählte er davon, und das kleine Wort «actually» verrät, dass er es selbst kaum glauben konnte."
+        },
+        {
+          "type": "quote",
+          "text": "I actually got to record it in Frank Sinatra’s old house.",
+          "by": "Liam Payne, Februar 2018"
+        },
+        {
+          "type": "h",
+          "text": "Das romantischste Duett unter Geschwistern"
+        },
+        {
+          "type": "p",
+          "text": "Im Video suchen sich die beiden in einem Schloss: Rita im roten Kleid im Garten, Liam in den Sälen, bis sie sich auf der grossen Treppe treffen. Gedreht wurde auf **Oheka Castle** bei New York. In Wirklichkeit ging es sehr viel weniger dramatisch zu."
+        },
+        {
+          "type": "quote",
+          "text": "She’s like my older sister, so it’s a bit weird in that sense.",
+          "by": "Liam über Rita Ora"
+        },
+        {
+          "type": "p",
+          "text": "Genau das hört man auch. Die beiden singen sich nicht an, sie singen **zusammen**. Liams warme, tiefe Stimme hält das Lied unten fest, damit Ritas Stimme oben fliegen kann."
+        },
+        {
+          "type": "gallery",
+          "caption": "Schloss und Bühne",
+          "images": [
+            {
+              "src": "https://upload.wikimedia.org/wikipedia/commons/thumb/f/fc/OHEKA_CASTLE_Courtyard_View.jpg/1280px-OHEKA_CASTLE_Courtyard_View.jpg",
+              "alt": "Der Innenhof von Oheka Castle",
+              "caption": "Oheka Castle auf Long Island, der Drehort des Videos",
+              "credit": "Foto: OhekaCastleNY, CC BY-SA 4.0"
+            },
+            {
+              "src": "https://upload.wikimedia.org/wikipedia/commons/thumb/9/98/Rita_Ora_performing_at_the_BRIT_Awards_2018_%2845212891504%29.jpg/1280px-Rita_Ora_performing_at_the_BRIT_Awards_2018_%2845212891504%29.jpg",
+              "alt": "Rita Ora auf der Bühne der Brit Awards",
+              "caption": "Rita bei den Brit Awards im Februar 2018, wo Liam für «For You» zu ihr auf die Bühne kam",
+              "credit": "Foto: David C. Jones, CC BY 2.0"
+            }
+          ]
+        },
+        {
+          "type": "facts",
+          "items": [
+            {
+              "label": "Deutschland",
+              "value": "Platz 1"
+            },
+            {
+              "label": "Schweiz",
+              "value": "Platz 3"
+            },
+            {
+              "label": "Österreich",
+              "value": "Platz 4"
+            },
+            {
+              "label": "Grossbritannien",
+              "value": "Platz 8"
+            }
+          ]
+        },
+        {
+          "type": "h",
+          "text": "Noch einmal, von zu Hause aus"
+        },
+        {
+          "type": "p",
+          "text": "Im April 2020, als die ganze Welt daheim sass, sangen die beiden das Lied noch einmal für das grosse Benefizkonzert *One World: Together at Home*. Ohne Schloss und ohne Treppe, jeder für sich. Es ist vielleicht die schönste Version."
+        },
+        {
+          "type": "youtube",
+          "id": "Ty7L9c4OY5M",
+          "caption": "Liam und Rita von zu Hause aus, April 2020 (Global Citizen, 4 Minuten)"
+        },
+        {
+          "type": "p",
+          "text": "Im Herbst 2024 hörten so viele Menschen das Lied wieder, dass es in die britischen Charts zurückkehrte. Der Titel sagte ja schon alles."
+        },
+        {
+          "type": "callout",
+          "text": "**Für heute Abend:** Kopfhörer auf, Live-Version von 2018 an, und einmal nur auf Liams Stimme achten. Danke, Liam."
+        },
+        {
+          "type": "youtube",
+          "id": "yGMSslHBME0",
+          "caption": "Live bei den Global Awards 2018 (Capital, 4 Minuten)"
+        }
+      ],
+      "sources": [
+        {
+          "title": "Wikipedia – For You (Liam Payne and Rita Ora song)",
+          "url": "https://en.wikipedia.org/wiki/For_You_(Liam_Payne_and_Rita_Ora_song)"
+        },
+        {
+          "title": "iHeart – How Liam Payne ended up recording in Frank Sinatra’s old house",
+          "url": "https://www.iheart.com/content/2018-02-16-interview-how-liam-payne-ended-up-recording-in-frank-sinatras-old-house"
+        },
+        {
+          "title": "Capital – Liam Payne and Rita Ora tease «For You»",
+          "url": "https://www.capitalfm.com/artists/liam-payne/news/rita-ora-fifty-shades-freed-song-recording-for-you/"
+        },
+        {
+          "title": "Wikimedia Commons – Liam Payne 2019.jpg",
+          "url": "https://commons.wikimedia.org/wiki/File:Liam_Payne_2019.jpg"
+        },
+        {
+          "title": "YouTube – «For You», das offizielle Video (4 Minuten)",
+          "url": "https://www.youtube.com/watch?v=RQUuqbzQVsY"
+        },
+        {
+          "title": "Wikimedia Commons – OHEKA CASTLE Courtyard View.jpg",
+          "url": "https://commons.wikimedia.org/wiki/File:OHEKA_CASTLE_Courtyard_View.jpg"
+        },
+        {
+          "title": "Wikimedia Commons – Rita Ora performing at the BRIT Awards 2018 (45212891504).jpg",
+          "url": "https://commons.wikimedia.org/wiki/File:Rita_Ora_performing_at_the_BRIT_Awards_2018_%2845212891504%29.jpg"
+        },
+        {
+          "title": "YouTube – Liam und Rita von zu Hause aus, April 2020 (Global Citizen, 4 Minuten)",
+          "url": "https://www.youtube.com/watch?v=Ty7L9c4OY5M"
+        },
+        {
+          "title": "YouTube – Live bei den Global Awards 2018 (Capital, 4 Minuten)",
+          "url": "https://www.youtube.com/watch?v=yGMSslHBME0"
+        }
+      ]
+    },
+    {
+      "id": "2027-01-02-onedirection-4",
+      "section": "onedirection",
+      "type": "Klassiker",
+      "lang": "fr",
+      "title": "« Live While We’re Young » : l’été le plus froid du Kent",
+      "teaser": "Une tente, une piscine, des ballons : c’est l’été parfait. En vrai, les cinq garçons avaient froid. Et le clip est sorti quatre jours trop tôt.",
+      "readingMinutes": 3,
+      "blocks": [
+        {
+          "type": "youtube",
+          "id": "qKVWYJFct5U",
+          "caption": "« Live While We’re Young », le clip officiel (3 minutes)"
+        },
+        {
+          "type": "p",
+          "text": "C’est le 2 janvier, il fait froid, et l’été est encore loin. C’est donc le moment idéal pour regarder ce clip ! Cinq garçons se réveillent dans une tente. Ensuite, ils jouent au foot, ils vont au lac et ils font la fête dans une piscine."
+        },
+        {
+          "type": "h",
+          "text": "La vérité sur la météo"
+        },
+        {
+          "type": "p",
+          "text": "Le tournage a lieu les **23 et 24 août 2012**, dans un champ du Kent, en Angleterre. C’est l’été, mais il ne fait pas chaud du tout. Et presque toutes les scènes sont **mouillées** ! Entre deux prises, Liam fait des saltos sur un trampoline. Après le tournage, Harry écrit sur Twitter que c’était une super journée, mais un peu « nippy ». En anglais, cela veut dire « frisquet »."
+        },
+        {
+          "type": "youtube",
+          "id": "K0jTDqtXy5g",
+          "caption": "Dans les coulisses du tournage (5 minutes, en anglais)"
+        },
+        {
+          "type": "h",
+          "text": "Un clip trop pressé"
+        },
+        {
+          "type": "p",
+          "text": "Le clip doit sortir le 24 septembre. Mais le 20, une mauvaise copie apparaît sur internet. L’équipe décide alors de publier la vraie version **le jour même**. Résultat : **8,24 millions** de vues en 24 heures. C’est un record sur Vevo ! Avant, le record était à Justin Bieber. Un mois plus tard, il le reprend."
+        },
+        {
+          "type": "facts",
+          "items": [
+            {
+              "label": "Sortie de la chanson",
+              "value": "fin septembre 2012"
+            },
+            {
+              "label": "Album",
+              "value": "Take Me Home"
+            },
+            {
+              "label": "Irlande et Nouvelle-Zélande",
+              "value": "n° 1"
+            },
+            {
+              "label": "États-Unis et Royaume-Uni",
+              "value": "n° 3"
+            }
+          ]
+        },
+        {
+          "type": "image",
+          "src": "https://upload.wikimedia.org/wikipedia/commons/thumb/8/85/One_Direction_2013.jpg/1280px-One_Direction_2013.jpg",
+          "alt": "One Direction sur scène à Glasgow",
+          "caption": "One Direction à Glasgow, le 27 février 2013, pendant la tournée Take Me Home",
+          "credit": "Photo : Fiona McKinlay, CC BY-SA 2.0"
+        },
+        {
+          "type": "h",
+          "text": "Cette guitare, je la connais !"
+        },
+        {
+          "type": "p",
+          "text": "Écoute les premières secondes. Tu penses à « Should I Stay or Should I Go » du groupe **The Clash** ? Tu n’es pas seul. Les journalistes l’ont remarqué tout de suite. Harry a répondu très simplement :"
+        },
+        {
+          "type": "quote",
+          "text": "It’s kind of on purpose though, it’s a great riff.",
+          "by": "Harry Styles à l’agence AP"
+        },
+        {
+          "type": "p",
+          "text": "En français : « On l’a un peu fait exprès, c’est un super riff. » Au moins, c’est honnête !"
+        },
+        {
+          "type": "image",
+          "src": "https://upload.wikimedia.org/wikipedia/commons/thumb/a/a6/One_Direction%2C_SECC%2C_Glasgow_12.jpg/1280px-One_Direction%2C_SECC%2C_Glasgow_12.jpg",
+          "alt": "One Direction en concert en 2013",
+          "caption": "Le même soir à Glasgow",
+          "credit": "Photo : Fiona McKinlay, CC BY-SA 2.0"
+        },
+        {
+          "type": "callout",
+          "text": "**Le petit lien du jour :** la chanson est écrite par **Savan Kotecha**, avec Rami Yacoub et Carl Falk. Cette année, Savan est dans le jury d’une émission de télé… avec Louis !"
+        },
+        {
+          "type": "youtube",
+          "id": "_LSRHEimv1Y",
+          "caption": "En direct à la BBC pour Children in Need, 2012 (3½ minutes)"
+        },
+        {
+          "type": "p",
+          "text": "**Mot du jour : frisquet.** On utilise ce mot quand il fait un peu froid. « Il fait frisquet ce matin, prends ton écharpe ! »"
+        }
+      ],
+      "sources": [
+        {
+          "title": "Songfacts – Live While We’re Young",
+          "url": "https://www.songfacts.com/facts/one-direction/live-while-were-young"
+        },
+        {
+          "title": "Wikipedia – Live While We’re Young",
+          "url": "https://en.wikipedia.org/wiki/Live_While_We%27re_Young"
+        },
+        {
+          "title": "Capital – One Direction shooting “Live While We’re Young”",
+          "url": "https://www.capitalfm.com/artists/one-direction/news/live-while-were-young-music-video-shoot/"
+        },
+        {
+          "title": "YouTube – « Live While We’re Young », le clip officiel (3 minutes)",
+          "url": "https://www.youtube.com/watch?v=qKVWYJFct5U"
+        },
+        {
+          "title": "YouTube – Dans les coulisses du tournage (5 minutes, en anglais)",
+          "url": "https://www.youtube.com/watch?v=K0jTDqtXy5g"
+        },
+        {
+          "title": "Wikimedia Commons – One Direction 2013.jpg",
+          "url": "https://commons.wikimedia.org/wiki/File:One_Direction_2013.jpg"
+        },
+        {
+          "title": "Wikimedia Commons – One Direction, SECC, Glasgow 12.jpg",
+          "url": "https://commons.wikimedia.org/wiki/File:One_Direction%2C_SECC%2C_Glasgow_12.jpg"
+        },
+        {
+          "title": "YouTube – En direct à la BBC pour Children in Need, 2012 (3½ minutes)",
+          "url": "https://www.youtube.com/watch?v=_LSRHEimv1Y"
+        }
+      ]
+    },
+    {
+      "id": "2027-01-02-harry-1",
+      "section": "harry",
+      "type": "News",
+      "lang": "de",
+      "title": "Harry über der Themse: «Aperture» im Londoner Neujahrsfeuerwerk",
+      "teaser": "Zwölf Minuten, 22 Lieder, 12’000 Feuerwerkskörper: Mitten in der grossen Londoner Neujahrsshow lief plötzlich Harrys Song. Hier kannst du es in voller Länge nachschauen.",
+      "readingMinutes": 3,
+      "blocks": [
+        {
+          "type": "image",
+          "src": "https://upload.wikimedia.org/wikipedia/commons/thumb/0/07/London_Eye_-_New_Year_2020_Fireworks.jpg/1280px-London_Eye_-_New_Year_2020_Fireworks.jpg",
+          "alt": "Feuerwerk rund um das London Eye",
+          "caption": "Das London Eye an Neujahr, hier beim Jahreswechsel 2019/20",
+          "credit": "Foto: sergejf, CC BY 2.0"
+        },
+        {
+          "type": "p",
+          "text": "Big Ben schlägt zwölf, rund **100’000 Menschen** stehen am Ufer der Themse, und das Riesenrad verschwindet hinter Funken. So begann in London das Jahr 2027. Und irgendwo in der Mitte der Show pulsierte ein Beat, den wir sehr gut kennen: **«Aperture»**."
+        },
+        {
+          "type": "youtube",
+          "id": "M-HzzLqE8O0",
+          "caption": "Die ganze Show zum Nachschauen (BBC, knapp 14 Minuten)"
+        },
+        {
+          "type": "h",
+          "text": "Lied Nummer 12 von 22"
+        },
+        {
+          "type": "p",
+          "text": "Die Stadt London hat die Liste der Lieder veröffentlicht. «Aperture» steht ziemlich genau in der Mitte, zwischen zwei sehr verschiedenen Nachbarn: Davor lief die gewaltige Orchesterfassung von «Pompeii» von **Bastille und Hans Zimmer**, danach kamen die **Spice Girls** mit «Wannabe». Vom Vulkan über die Tanzfläche zur Mädchenpower, und das in wenigen Minuten."
+        },
+        {
+          "type": "p",
+          "text": "Wichtig, falls du jetzt nach ihm suchst: Harry trat **nicht selbst** auf. Sein Lied war Teil der Playlist zur Show."
+        },
+        {
+          "type": "youtube",
+          "id": "a5c3N3NHKcE",
+          "caption": "Der Harry-Moment, von einer Fanpage geteilt (Short)",
+          "short": true
+        },
+        {
+          "type": "h",
+          "text": "Warum das so gut passt"
+        },
+        {
+          "type": "p",
+          "text": "Eine *Aperture* ist die Blende einer Kamera, also die **Öffnung**, die Licht hereinlässt. Ein Lied über das Öffnen, um Mitternacht, am Himmel über London: Besser kann man es kaum planen. Fast ein Jahr alt ist der Song inzwischen. Er erschien am **23. Januar 2026** und stand in Grossbritannien und in den USA auf Platz 1."
+        },
+        {
+          "type": "facts",
+          "items": [
+            {
+              "label": "Dauer der Show",
+              "value": "12 Minuten"
+            },
+            {
+              "label": "Feuerwerkskörper",
+              "value": "über 12’000"
+            },
+            {
+              "label": "Lichter und Laser",
+              "value": "über 340"
+            },
+            {
+              "label": "Kabel",
+              "value": "18 Kilometer"
+            },
+            {
+              "label": "Aufbau",
+              "value": "ab 18. Dezember"
+            }
+          ]
+        },
+        {
+          "type": "image",
+          "src": "https://upload.wikimedia.org/wikipedia/commons/3/31/London_Fireworks_2018.jpg",
+          "alt": "Farbiges Feuerwerk über der Themse",
+          "caption": "Farben über der Themse, hier bei einer früheren Ausgabe",
+          "credit": "Foto: SIMarsden, CC BY-SA 4.0"
+        },
+        {
+          "type": "h",
+          "text": "Wer sonst noch zu hören war"
+        },
+        {
+          "type": "list",
+          "items": [
+            "**Sir David Attenborough** sprach über die Natur und den Klimaschutz",
+            "**RAYE**, **Little Simz** und **Myles Smith** vertraten das neue britische Pop-Jahr",
+            "**Dolly Parton** mit «9 To 5» und **Madonna** mit «Into The Groove» waren für alle Generationen da",
+            "Zum Schluss sangen alle **«Auld Lang Syne»**"
+          ],
+          "ordered": false
+        },
+        {
+          "type": "callout",
+          "text": "**Für den Kalender:** Im Sommer kommt Harry selbst zurück in die Stadt und singt wieder im Wembley-Stadion. Dann mit echter Stimme, aber hoffentlich mit ebenso viel Glitzer."
+        }
+      ],
+      "sources": [
+        {
+          "title": "Greater London Authority – London welcomes 2027",
+          "url": "https://www.london.gov.uk/london-welcomes-2027-spectacular-new-years-eve-celebration"
+        },
+        {
+          "title": "Nacionale – 22 songs: the London fireworks 2027 soundtrack in full",
+          "url": "https://www.nacionale.com/en/articles/london-fireworks-2027-songs-tracklist-soundtrack-what-music-was-played"
+        },
+        {
+          "title": "PinkNews – Voices and songs of the London fireworks 2027",
+          "url": "https://www.thepinknews.com/2027/01/01/london-fireworks-2027-voices-songs-list/"
+        },
+        {
+          "title": "Wikipedia – Aperture (song)",
+          "url": "https://en.wikipedia.org/wiki/Aperture_(song)"
+        },
+        {
+          "title": "Wikimedia Commons – London Eye - New Year 2020 Fireworks.jpg",
+          "url": "https://commons.wikimedia.org/wiki/File:London_Eye_-_New_Year_2020_Fireworks.jpg"
+        },
+        {
+          "title": "YouTube – Die ganze Show zum Nachschauen (BBC, knapp 14 Minuten)",
+          "url": "https://www.youtube.com/watch?v=M-HzzLqE8O0"
+        },
+        {
+          "title": "YouTube – Der Harry-Moment, von einer Fanpage geteilt (Short)",
+          "url": "https://www.youtube.com/watch?v=a5c3N3NHKcE"
+        },
+        {
+          "title": "Wikimedia Commons – London Fireworks 2018.jpg",
+          "url": "https://commons.wikimedia.org/wiki/File:London_Fireworks_2018.jpg"
+        }
+      ]
+    },
+    {
+      "id": "2027-01-02-harry-2",
+      "section": "harry",
+      "type": "Lyrics-Analyse",
+      "lang": "en",
+      "title": "“Keep Driving”: breakfast for two at the end of the world",
+      "teaser": "Two minutes and twenty-one seconds, a great deal of maple syrup, and a question that gets harder to answer each time it is asked.",
+      "readingMinutes": 4,
+      "blocks": [
+        {
+          "type": "youtube",
+          "id": "qbcmsEIHWeE",
+          "caption": "“Keep Driving” (official audio, 2 minutes 21)"
+        },
+        {
+          "type": "p",
+          "text": "Some songs argue their case. This one simply empties its pockets on to the table. **“Keep Driving”**, from *Harry’s House*, consists almost entirely of nouns: things seen, eaten, overheard. There is scarcely a complete sentence in the verses, and yet by the end you know these two people rather well."
+        },
+        {
+          "type": "h",
+          "text": "First, the snapshots"
+        },
+        {
+          "type": "p",
+          "text": "The opening verse is a handful of holiday pictures: a film camera, sunglasses, a swimming pool. Each image lasts about as long as a glance. Harry gives no explanation of who or where, because memory never does. Only one detail is out of place: the engine has started to make a **worrying sound**."
+        },
+        {
+          "type": "image",
+          "src": "https://upload.wikimedia.org/wikipedia/commons/thumb/9/9c/Harry_Styles_%2852357941232%29.jpg/1280px-Harry_Styles_%2852357941232%29.jpg",
+          "alt": "Harry Styles at a film premiere in Toronto",
+          "caption": "Harry in Toronto, September 2022, four months after Harry’s House came out",
+          "credit": "Photo: GabboT, CC BY-SA 2.0"
+        },
+        {
+          "type": "h",
+          "text": "Then the question"
+        },
+        {
+          "type": "p",
+          "text": "The chorus is a single proposal put to the person beside him: should we just **keep driving**? The first time, it sounds like part of the holiday. Nobody wants to arrive. Then comes breakfast, with coffee, pancakes and maple syrup, and the question seems to answer itself. Why on earth would one stop?"
+        },
+        {
+          "type": "h",
+          "text": "Then the news comes on"
+        },
+        {
+          "type": "p",
+          "text": "And now the trapdoor. In the bridge the list speeds up and darkens. Passports, unrest in America, viral life hacks, private scenes and a coffee pot come tumbling out in one breath, with no hierarchy whatever, exactly as they do when one scrolls through a telephone at midnight. Critics have connected one fragment to the protests of 2020, in which Harry took part. The bass, meanwhile, has begun to growl."
+        },
+        {
+          "type": "p",
+          "text": "When the chorus returns, not a word of it has changed. But it is a **different question**. It no longer means “isn’t this lovely?” It means “what else can we do?”"
+        },
+        {
+          "type": "callout",
+          "text": "**The trick, in one line:** he lets the context do the rewriting. The same five-second question is innocent the first time and brave the second."
+        },
+        {
+          "type": "h",
+          "text": "Who was in the car"
+        },
+        {
+          "type": "facts",
+          "items": [
+            {
+              "label": "Written with",
+              "value": "Mitch Rowland, Kid Harpoon and Tyler Johnson"
+            },
+            {
+              "label": "Harry plays",
+              "value": "the glockenspiel"
+            },
+            {
+              "label": "Percussion",
+              "value": "Sarah Jones, his touring drummer"
+            },
+            {
+              "label": "Released",
+              "value": "20 May 2022"
+            }
+          ]
+        },
+        {
+          "type": "p",
+          "text": "It is worth listening once for the glockenspiel alone. That small, bright, slightly childish chime is Harry himself, and it goes on twinkling above the distortion like a dashboard ornament in bad weather."
+        },
+        {
+          "type": "h",
+          "text": "Escape, or endurance?"
+        },
+        {
+          "type": "p",
+          "text": "One may hear the song as a retreat: two people turning their faces from the world. I prefer the other reading. The bad news is all there, **named and counted**. They have heard it. They have decided to have breakfast anyway, and to go on together. In the first week of January that seems a perfectly sound plan."
+        }
+      ],
+      "sources": [
+        {
+          "title": "American Songwriter – Behind the meaning of “Keep Driving”",
+          "url": "https://americansongwriter.com/behind-the-meaning-of-keep-driving-by-harry-styles"
+        },
+        {
+          "title": "Songfacts – Keep Driving",
+          "url": "https://www.songfacts.com/facts/harry-styles/keep-driving"
+        },
+        {
+          "title": "Yahoo – Harry’s House unlocked: the meaning behind every song",
+          "url": "https://www.yahoo.com/entertainment/harrys-house-unlocked-meaning-behind-160355748.html"
+        },
+        {
+          "title": "YouTube – “Keep Driving” (official audio, 2 minutes 21)",
+          "url": "https://www.youtube.com/watch?v=qbcmsEIHWeE"
+        },
+        {
+          "title": "Wikimedia Commons – Harry Styles (52357941232).jpg",
+          "url": "https://commons.wikimedia.org/wiki/File:Harry_Styles_%2852357941232%29.jpg"
+        }
+      ]
+    },
+    {
+      "id": "2027-01-02-horizont-1",
+      "section": "horizont",
+      "type": "Bern · Quartier",
+      "lang": "de",
+      "title": "Über die Brücke: ein Nachmittag in Lorraine und Breitenrain",
+      "teaser": "Gleich hinter dem Bahnhof, auf der anderen Seite der Aare, beginnt ein anderes Bern: mit Quartierbeizen, sehr gutem Kaffee und einem Lotto, bei dem es Fondue gibt.",
+      "readingMinutes": 4,
+      "blocks": [
+        {
+          "type": "image",
+          "src": "https://upload.wikimedia.org/wikipedia/commons/thumb/f/f6/Johanneskirche_Bern_%28Breitenrain_quarter%29.JPG/1280px-Johanneskirche_Bern_%28Breitenrain_quarter%29.JPG",
+          "alt": "Die Johanneskirche im Berner Breitenrain",
+          "caption": "Die Johanneskirche im Breitenrain",
+          "credit": "Foto: Robert Illes, CC BY-SA 3.0"
+        },
+        {
+          "type": "p",
+          "text": "Die Altstadt kennen alle. Heute gehen wir in die andere Richtung: über die **Lorrainebrücke**, hoch über der Aare, in zwei Quartiere, in denen Bern ganz ohne Postkarte auskommt. Der Spaziergang lohnt sich besonders ab nächster Woche, denn heute ist in Bern **Bärzelistag**, und vieles hat noch zu."
+        },
+        {
+          "type": "h",
+          "text": "1. Kaffee im «Breitsch»"
+        },
+        {
+          "type": "p",
+          "text": "**Noy** an der Moserstrasse gehört zu den Cafés, die ihren Kaffee ernst nehmen: Espresso, Filter, auch Cold Brew und Pflanzendrinks. Dazu gibt es Zmorge und Zmittag. An derselben Adresse kocht das **Mont Liban** libanesisch. Rund 80 Prozent der kalten Mezze sind vegetarisch, laut dem Restaurant."
+        },
+        {
+          "type": "facts",
+          "items": [
+            {
+              "label": "Noy, Moserstrasse 33",
+              "value": "Mo–Sa 8–18 Uhr, So 9–18 Uhr"
+            },
+            {
+              "label": "Mont Liban, Moserstrasse 33",
+              "value": "Mo–Fr mittags und abends, Sa ab 17.30 Uhr"
+            }
+          ]
+        },
+        {
+          "type": "h",
+          "text": "2. Ein Bier aus der Apotheke"
+        },
+        {
+          "type": "p",
+          "text": "Am Breitenrainplatz 40 war früher eine Apotheke. Heute ist es das **Barbière**: ein Bistro mit eigener Brauerei im hinteren Teil. Über Mittag gibt es zwei Menüs und Pasta, am Abend Salate und Plättli. Geöffnet ist Montag bis Freitag ab 7 Uhr und am Samstag ab 9 Uhr."
+        },
+        {
+          "type": "gallery",
+          "caption": "Unterwegs im Quartier",
+          "images": [
+            {
+              "src": "https://upload.wikimedia.org/wikipedia/commons/thumb/1/16/Breitenrain_%2845511470054%29.jpg/1280px-Breitenrain_%2845511470054%29.jpg",
+              "alt": "Strassenszene im Breitenrain",
+              "caption": "Im Breitenrain, November 2018",
+              "credit": "Foto: Thomas Woodtli, CC BY-SA 2.0"
+            },
+            {
+              "src": "https://upload.wikimedia.org/wikipedia/commons/thumb/6/63/Bern%2C_Quartierstrasse_%28Lorraine_quarter%29.JPG/1280px-Bern%2C_Quartierstrasse_%28Lorraine_quarter%29.JPG",
+              "alt": "Alte Häuser an einer Strasse in der Lorraine",
+              "caption": "Häuser in der Lorraine",
+              "credit": "Foto: Robert Illes, CC BY-SA 3.0"
+            }
+          ]
+        },
+        {
+          "type": "h",
+          "text": "3. Café Kairo: das Wohnzimmer der Lorraine"
+        },
+        {
+          "type": "p",
+          "text": "Seit **1998** gibt es am Dammweg 43 das Café Kairo. Oben wird biologisch gekocht, im Keller spielen Bands. Im Januar stehen drei Abende auf dem Programm, und der erste ist unser Liebling:"
+        },
+        {
+          "type": "list",
+          "items": [
+            "**Sa, 16. Januar: Fondue-Lotto.** Fondue ab 18 Uhr, Lotto ab 19 Uhr",
+            "**Do, 21. Januar: Mary Ocher**, experimenteller Pop aus Berlin. Türe 20.30 Uhr, CHF 15, 20 oder 25, nur Abendkasse",
+            "**Sa, 30. Januar: Konzert und Tanznacht** zur Tour de Lorraine, ab 22 Uhr, ab CHF 30"
+          ],
+          "ordered": false
+        },
+        {
+          "type": "facts",
+          "items": [
+            {
+              "label": "Café Kairo",
+              "value": "Mo–Fr 9–0.30 Uhr, Sa 10–0.30 Uhr"
+            },
+            {
+              "label": "Sonntag",
+              "value": "geschlossen"
+            }
+          ]
+        },
+        {
+          "type": "h",
+          "text": "4. Günstig, bio, selbstverwaltet"
+        },
+        {
+          "type": "p",
+          "text": "Die **Brasserie Lorraine** an der Quartiergasse 17 ist eine Genossenschaft. Auf der Karte stehen regionale und biologische Gerichte, viele davon vegetarisch oder vegan, und die Preise sollen bewusst tief bleiben. Über die Feiertage gelten andere Zeiten, also zuerst auf der Website nachschauen."
+        },
+        {
+          "type": "callout",
+          "text": "**Schon heute Lust auf etwas?** Im Stadttheater läuft um **18 Uhr** «Die Schneekönigin» (ab 8 Jahren, CHF 10 bis 37). Und ab Montag steht auf dem Waisenhausplatz bis 9. Januar der Neujahresmarkt."
+        },
+        {
+          "type": "p",
+          "text": "**So kommst du hin:** zu Fuss ab Bahnhof über die Lorrainebrücke, oder mit dem Tram 9 bis Breitenrainplatz. Am schönsten ist die Brücke, wenn es eindunkelt und unten die Aare leuchtet."
+        }
+      ],
+      "sources": [
+        {
+          "title": "Bern Welcome – Our top places in Bern’s neighbourhoods",
+          "url": "https://bern.com/en/news/stories-and-recommendations/our-top-places-in-berns-neighbourhoods"
+        },
+        {
+          "title": "Café Kairo – Programm",
+          "url": "https://www.cafe-kairo.ch/programm"
+        },
+        {
+          "title": "Café Kairo – Öffnungszeiten",
+          "url": "https://www.cafe-kairo.ch/infos"
+        },
+        {
+          "title": "European Coffee Trip – Noy",
+          "url": "https://europeancoffeetrip.com/cafe/noy-bern"
+        },
+        {
+          "title": "Mont Liban Breitenrain",
+          "url": "https://montliban-bern.ch/en/"
+        },
+        {
+          "title": "MySwitzerland – Barbière",
+          "url": "https://www.myswitzerland.com/en-ch/experiences/food-wine/restaurant/barbiere"
+        },
+        {
+          "title": "Brasserie Lorraine",
+          "url": "https://brasserie-lorraine.ch/"
+        },
+        {
+          "title": "BernOnline – Neujahr 2027 in Bern",
+          "url": "https://bernonline.ch/neujahr-in-bern-2027-1-bis-3-januar/"
+        },
+        {
+          "title": "Wikimedia Commons – Johanneskirche Bern (Breitenrain quarter).JPG",
+          "url": "https://commons.wikimedia.org/wiki/File:Johanneskirche_Bern_%28Breitenrain_quarter%29.JPG"
+        },
+        {
+          "title": "Wikimedia Commons – Breitenrain (45511470054).jpg",
+          "url": "https://commons.wikimedia.org/wiki/File:Breitenrain_%2845511470054%29.jpg"
+        },
+        {
+          "title": "Wikimedia Commons – Bern, Quartierstrasse (Lorraine quarter).JPG",
+          "url": "https://commons.wikimedia.org/wiki/File:Bern%2C_Quartierstrasse_%28Lorraine_quarter%29.JPG"
+        }
+      ]
+    },
+    {
+      "id": "2027-01-02-horizont-2",
+      "section": "horizont",
+      "type": "Pädagogik",
+      "lang": "en",
+      "title": "One marshmallow now, or two if you trust me",
+      "teaser": "A sweet on a plate was supposed to foretell a child’s whole future. Half a century later, the experiment says rather more about the grown-ups.",
+      "readingMinutes": 5,
+      "blocks": [
+        {
+          "type": "image",
+          "src": "https://upload.wikimedia.org/wikipedia/commons/thumb/3/3d/White_Marshmallows.jpg/1280px-White_Marshmallows.jpg",
+          "alt": "A heap of white marshmallows",
+          "caption": "The most famous sweet in psychology",
+          "credit": "Photo: John Morgan, CC BY 2.0"
+        },
+        {
+          "type": "p",
+          "text": "You will know the scene. A small child, a bare table, a marshmallow. The adult leaves the room with a promise: if it is still there when I come back, you shall have **two**. What follows is fifteen minutes of agony, sniffing and heroic looking-away."
+        },
+        {
+          "type": "youtube",
+          "id": "4y6R5boDqh4",
+          "caption": "How it looks in practice (CBS, 3 minutes)"
+        },
+        {
+          "type": "h",
+          "text": "The legend"
+        },
+        {
+          "type": "p",
+          "text": "Walter Mischel and his colleagues began these studies in the 1960s. When they looked up the children years later, those who had waited longer tended to do better at school and beyond. The public drew a bold conclusion: **willpower at four decides your life**. The idea travelled into parenting books, motivational talks and classrooms."
+        },
+        {
+          "type": "h",
+          "text": "The larger look"
+        },
+        {
+          "type": "p",
+          "text": "In 2018 Tyler Watts and two co-authors repeated the analysis with more than **900 children** from a far more varied range of families. The link with later attainment was still there, but small. Once they accounted for home background and early circumstances, it all but vanished. A follow-up published in 2024 traced 702 of the participants to the age of **26**. Waiting for the sweet told the researchers next to nothing about earnings, depressive symptoms or risky behaviour."
+        },
+        {
+          "type": "quote",
+          "text": "I think we have learned that all measures of “self-control” are not created equally.",
+          "by": "Tyler Watts, co-author"
+        },
+        {
+          "type": "h",
+          "text": "The experiment I wish everyone knew"
+        },
+        {
+          "type": "p",
+          "text": "In 2012 Celeste Kidd’s team at Rochester added one ingenious step. Before the marshmallow came out, each of 28 children was promised some better art supplies. For half of them the adult **kept the promise**. For the other half she returned empty-handed and apologised."
+        },
+        {
+          "type": "facts",
+          "items": [
+            {
+              "label": "After a kept promise",
+              "value": "12 minutes’ wait on average"
+            },
+            {
+              "label": "After a broken promise",
+              "value": "3 minutes"
+            },
+            {
+              "label": "Waited the full 15 minutes",
+              "value": "9 of 14, against 1 of 14"
+            }
+          ]
+        },
+        {
+          "type": "p",
+          "text": "The children had not been sorted by character. They had been sorted by **experience**. If grown-ups do not deliver, eating the marshmallow at once is no failure of will. It is sound reasoning."
+        },
+        {
+          "type": "callout",
+          "text": "**A fair caveat:** 28 children is a small group, and one clever study does not settle a question. But the size of the effect surprised even the authors."
+        },
+        {
+          "type": "h",
+          "text": "What this means on Monday morning"
+        },
+        {
+          "type": "list",
+          "items": [
+            "**Keep small promises.** “We’ll finish the story after break” is a marshmallow. So is “I’ll look at it later.”",
+            "**If you can’t keep one, say so early** and offer something real instead.",
+            "**Be slow to diagnose.** The child who grabs may have learned elsewhere that waiting does not pay.",
+            "**Teach the tricks, too.** Looking away, singing, turning the thing into a cloud: children invent excellent strategies. Just don’t expect a strategy to replace a secure home."
+          ],
+          "ordered": false
+        },
+        {
+          "type": "p",
+          "text": "The old version of the story asked what was wrong with the child who could not wait. The newer one turns the chair round and asks the adult: **are you someone worth waiting for?** It is the less comfortable question, and much the more useful one."
+        }
+      ],
+      "sources": [
+        {
+          "title": "Watts, Duncan & Quan (2018), Psychological Science",
+          "url": "https://journals.sagepub.com/doi/abs/10.1177/0956797618761661"
+        },
+        {
+          "title": "Association for Psychological Science – A new approach to the marshmallow test",
+          "url": "https://www.psychologicalscience.org/publications/observer/obsonline/a-new-approach-to-the-marshmallow-test-yields-complex-findings.html"
+        },
+        {
+          "title": "PsyPost – Sperber et al., follow-up to age 26",
+          "url": "https://www.psypost.org/an-iconic-psychology-test-just-took-a-massive-hit-to-its-credibility/"
+        },
+        {
+          "title": "University of Rochester – The marshmallow study revisited",
+          "url": "https://www.rochester.edu/news/printable.php?id=4622"
+        },
+        {
+          "title": "Kidd, Palmeri & Aslin – Rational snacking",
+          "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC3730121/"
+        },
+        {
+          "title": "Wikimedia Commons – White Marshmallows.jpg",
+          "url": "https://commons.wikimedia.org/wiki/File:White_Marshmallows.jpg"
+        },
+        {
+          "title": "YouTube – How it looks in practice (CBS, 3 minutes)",
+          "url": "https://www.youtube.com/watch?v=4y6R5boDqh4"
+        }
+      ]
+    },
+    {
+      "id": "2027-01-02-horizont-3",
+      "section": "horizont",
+      "type": "Surf",
+      "lang": "de",
+      "title": "Fünfzehn Jahre allein: der Mann, dem niemand seine Welle glaubte",
+      "teaser": "In Kalifornien brach eine der grössten Wellen der Welt, und fast nur ein einziger Mensch surfte sie. Nicht, weil er sie geheim hielt. Es wollte einfach niemand mit.",
+      "readingMinutes": 4,
+      "blocks": [
+        {
+          "type": "image",
+          "src": "https://upload.wikimedia.org/wikipedia/commons/thumb/1/1e/2010_mavericks_competition.jpg/1280px-2010_mavericks_competition.jpg",
+          "alt": "Surfer auf einer riesigen Welle vor Kalifornien",
+          "caption": "Mavericks beim Wettkampf im Februar 2010",
+          "credit": "Foto: Shalom Jacobovitz, CC BY-SA 2.0"
+        },
+        {
+          "type": "p",
+          "text": "Stell dir vor, du entdeckst etwas Unglaubliches und erzählst allen davon. Und alle sagen: «Ja, ja.» So ging es **Jeff Clark** aus Half Moon Bay, einer kleinen Stadt südlich von San Francisco."
+        },
+        {
+          "type": "h",
+          "text": "1975: Ein Teenager paddelt los"
+        },
+        {
+          "type": "p",
+          "text": "Clark war 17, nach einigen Quellen 18, als er zum ersten Mal hinauspaddelte. Lange hatte er vom Ufer aus studiert, wie sich die Wellen vor Pillar Point aufbauen. Sein Schulfreund blieb am Strand und soll gewitzelt haben, er könne ja schon mal die **Küstenwache** rufen. Die Wellen waren etwa sechs bis sieben Meter hoch. Clark kam zurück, glücklich, und ging wieder. Und wieder."
+        },
+        {
+          "type": "p",
+          "text": "Rund fünfzehn Jahre lang surfte er den Ort praktisch allein. Ein paar Leute kamen mit hinaus, schauten sich die Sache an und verzichteten. Dabei war damals klar: Riesenwellen gibt es auf **Hawaii**, nicht in Kalifornien."
+        },
+        {
+          "type": "youtube",
+          "id": "Y-AVmv2Muec",
+          "caption": "Jeff Clark und seine Welle (7 Minuten, englisch)"
+        },
+        {
+          "type": "h",
+          "text": "1990: Endlich Zeugen"
+        },
+        {
+          "type": "p",
+          "text": "Am **22. Januar 1990** war er mit zwei anderen Surfern draussen, David Schmidt und Tom Powers. Danach glaubte man ihm. Zwei Jahre später war die Welle auf dem Titelbild des Magazins *Surfer*, und mit der Ruhe war es vorbei."
+        },
+        {
+          "type": "h",
+          "text": "Warum sie so gross wird"
+        },
+        {
+          "type": "p",
+          "text": "Das Geheimnis liegt unter Wasser. Vor der Küste steigt eine lange **Felsrampe** an. Sie bremst die Mitte der Welle, während die Seiten in tieferem Wasser schneller bleiben. Dadurch biegt sich die Welle zu einem V, und die ganze Kraft sammelt sich an einem Punkt. Forschende haben den Meeresboden dort 2007 genau vermessen."
+        },
+        {
+          "type": "gallery",
+          "caption": "Vor und hinter der Klippe",
+          "images": [
+            {
+              "src": "https://upload.wikimedia.org/wikipedia/commons/thumb/0/0a/Surfers_at_Mavericks.jpg/1280px-Surfers_at_Mavericks.jpg",
+              "alt": "Mehrere Surfer an einer grossen Welle",
+              "caption": "Gross genug für mehrere: Mavericks im Januar 2008",
+              "credit": "Foto: Steve Jurvetson, CC BY 2.0"
+            },
+            {
+              "src": "https://upload.wikimedia.org/wikipedia/commons/e/e2/Mavericks_wave_and_two_surfers.jpg",
+              "alt": "Eine brechende Welle mit zwei Surfern",
+              "caption": "Zum Grössenvergleich: zwei Surfer, Februar 2010",
+              "credit": "Foto: Brocken Inaglory, CC BY 3.0"
+            },
+            {
+              "src": "https://upload.wikimedia.org/wikipedia/commons/thumb/f/f7/2006_Sunrise_over_Pillar_Point.jpg/1280px-2006_Sunrise_over_Pillar_Point.jpg",
+              "alt": "Sonnenaufgang über Pillar Point",
+              "caption": "Pillar Point am Morgen, ganz friedlich",
+              "credit": "Foto: Dennis Yang, CC BY 2.0"
+            }
+          ]
+        },
+        {
+          "type": "h",
+          "text": "Benannt nach einem Hund"
+        },
+        {
+          "type": "p",
+          "text": "Der Name ist älter als Clarks Geschichte. In den Sechzigerjahren surften drei Freunde an den kleineren Wellen weiter innen, und ein weisser **Schäferhund** namens Maverick schwamm ihnen hinterher. Zu seinem Schutz musste man ihn am Ufer anbinden. Die Welle heisst bis heute nach dem, der am meisten Freude daran hatte."
+        },
+        {
+          "type": "facts",
+          "items": [
+            {
+              "label": "Saison",
+              "value": "November bis März"
+            },
+            {
+              "label": "Grösste Welle",
+              "value": "geschätzte 33 Meter, Alo Slebir, 23. Dezember 2024 (nicht offiziell bestätigt)"
+            },
+            {
+              "label": "Wassertemperatur",
+              "value": "kalt, sehr kalt"
+            }
+          ]
+        },
+        {
+          "type": "youtube",
+          "id": "9rR6V_gsQBQ",
+          "caption": "Frisch aus dem neuen Jahr: Luca Padua an der Mavericks (Short)",
+          "short": true
+        },
+        {
+          "type": "callout",
+          "text": "**Zum Mitnehmen:** Mavericks ist nur etwas für Profis mit Rettungsteam, dort sind auch sehr erfahrene Surfer ums Leben gekommen. «Egal, wie gut du vorbereitet bist, du bist in Neptuns Spielplatz», sagte Clark einmal. Was wir übernehmen können, ist seine Geduld: zuerst lange **schauen**, dann paddeln. Das gilt auch bei einem halben Meter."
+        }
+      ],
+      "sources": [
+        {
+          "title": "The Inertia – A short history of Maverick’s",
+          "url": "https://www.theinertia.com/surf/a-short-history-of-mavericks-myth-legend-and-the-truth-behind-the-name/"
+        },
+        {
+          "title": "Wikipedia – Jeff Clark (surfer)",
+          "url": "https://en.wikipedia.org/wiki/Jeff_Clark_(surfer)"
+        },
+        {
+          "title": "Wikipedia – Mavericks, California",
+          "url": "https://en.wikipedia.org/wiki/Mavericks,_California"
+        },
+        {
+          "title": "Wikimedia Commons – 2010 mavericks competition.jpg",
+          "url": "https://commons.wikimedia.org/wiki/File:2010_mavericks_competition.jpg"
+        },
+        {
+          "title": "YouTube – Jeff Clark und seine Welle (7 Minuten, englisch)",
+          "url": "https://www.youtube.com/watch?v=Y-AVmv2Muec"
+        },
+        {
+          "title": "Wikimedia Commons – Surfers at Mavericks.jpg",
+          "url": "https://commons.wikimedia.org/wiki/File:Surfers_at_Mavericks.jpg"
+        },
+        {
+          "title": "Wikimedia Commons – Mavericks wave and two surfers.jpg",
+          "url": "https://commons.wikimedia.org/wiki/File:Mavericks_wave_and_two_surfers.jpg"
+        },
+        {
+          "title": "Wikimedia Commons – 2006 Sunrise over Pillar Point.jpg",
+          "url": "https://commons.wikimedia.org/wiki/File:2006_Sunrise_over_Pillar_Point.jpg"
+        },
+        {
+          "title": "YouTube – Frisch aus dem neuen Jahr: Luca Padua an der Mavericks (Short)",
+          "url": "https://www.youtube.com/watch?v=9rR6V_gsQBQ"
+        }
+      ]
+    },
+    {
+      "id": "2027-01-02-horizont-4",
+      "section": "horizont",
+      "type": "Curiosité",
+      "lang": "fr",
+      "title": "2 janvier : le jour où les monstres descendent à Interlaken",
+      "teaser": "Aujourd’hui, une partie de la Suisse a congé. Pourquoi ? Personne n’est vraiment sûr. Mais à Interlaken, on a une bonne raison de courir.",
+      "readingMinutes": 3,
+      "blocks": [
+        {
+          "type": "youtube",
+          "id": "xRWRd_x3trM",
+          "caption": "La Harder-Potschete à Interlaken (4 minutes)"
+        },
+        {
+          "type": "p",
+          "text": "Hier, c’était le Nouvel An. Et aujourd’hui ? Dans plusieurs cantons, c’est encore la fête : c’est la **Saint-Berchtold**. En suisse allemand, on dit *Bärzelistag* ou *Berchtoldstag*. À Berne et dans le canton de Vaud, c’est un jour férié. À Lucerne, c’est plutôt une tradition : tout dépend de ton employeur."
+        },
+        {
+          "type": "h",
+          "text": "Mais qui est Berchtold ?"
+        },
+        {
+          "type": "p",
+          "text": "Bonne question ! Il y a plusieurs réponses :"
+        },
+        {
+          "type": "list",
+          "items": [
+            "Un **moine** du couvent d’Engelberg, mort vers 1197",
+            "Un **duc**, Berchtold V, le fondateur de la ville de Berne",
+            "**Perchta**, une figure mystérieuse des vieilles légendes d’hiver",
+            "Un ancien mot allemand pour la fête des **Rois**, le 6 janvier"
+          ],
+          "ordered": false
+        },
+        {
+          "type": "p",
+          "text": "Les spécialistes préfèrent la dernière explication. Dans les régions protestantes, la fête des Rois a disparu. On a peut-être gardé un jour libre juste après le Nouvel An. Donc saint Berchtold n’est probablement… pas un saint du tout !"
+        },
+        {
+          "type": "image",
+          "src": "https://upload.wikimedia.org/wikipedia/commons/thumb/c/c5/Unterseen_from_above_140622.jpg/1280px-Unterseen_from_above_140622.jpg",
+          "alt": "Vue d’en haut sur Unterseen près d’Interlaken",
+          "caption": "Unterseen, à côté d’Interlaken : le cortège passe aussi par ici",
+          "credit": "Photo : Bob Tan, CC BY-SA 4.0"
+        },
+        {
+          "type": "h",
+          "text": "Attention, ils arrivent !"
+        },
+        {
+          "type": "p",
+          "text": "À Interlaken, le 2 janvier est le jour de la **Harder-Potschete**. Le Harder est la montagne au-dessus de la ville. Dans la roche, on peut voir un grand visage. C’est le *Hardermannli*. Selon la légende, c’était un moine très méchant, et il a été changé en pierre."
+        },
+        {
+          "type": "p",
+          "text": "Une fois par an, il descend en ville avec sa femme et les *Potschen*. Ils portent des fourrures et des **masques en bois**, faits à la main. Le plus lourd pèse environ **onze kilos** ! Ils font beaucoup de bruit et ils courent après les gens. Le but : chasser les mauvais esprits de l’hiver."
+        },
+        {
+          "type": "facts",
+          "items": [
+            {
+              "label": "Départ du cortège",
+              "value": "aujourd’hui, 14 h 10, Marktgasse"
+            },
+            {
+              "label": "Présentation des masques",
+              "value": "15 h"
+            },
+            {
+              "label": "Prix",
+              "value": "gratuit"
+            }
+          ]
+        },
+        {
+          "type": "image",
+          "src": "https://upload.wikimedia.org/wikipedia/commons/thumb/9/94/2025-08-22_-_Harderbahn.jpg/1280px-2025-08-22_-_Harderbahn.jpg",
+          "alt": "Le funiculaire du Harder à Interlaken",
+          "caption": "Les autres jours, on monte au Harder en funiculaire",
+          "credit": "Photo : Oleg Yunakov, CC BY-SA 4.0"
+        },
+        {
+          "type": "h",
+          "text": "Et les noix ?"
+        },
+        {
+          "type": "p",
+          "text": "La tradition la plus calme se joue à table. Autrefois, les enfants mangeaient des **noix** ce jour-là et jouaient avec. Le défi : poser quatre noix ensemble, puis une cinquième **en équilibre** au-dessus. Ça a l’air facile. Essaie !"
+        },
+        {
+          "type": "youtube",
+          "id": "UAKw0t0hFgM",
+          "caption": "Le cortège de l’année dernière, sans commentaire (10 minutes)"
+        },
+        {
+          "type": "callout",
+          "text": "**Mot du jour : un jour férié.** C’est un jour où on ne travaille pas, parce qu’il y a une fête officielle. Attention : « férié » n’a pas de rapport avec « fier ». Mais on peut être fier d’avoir un jour férié !"
+        }
+      ],
+      "sources": [
+        {
+          "title": "Newly Swissed – Berchtoldstag 2027",
+          "url": "https://www.newlyswissed.com/berchtoldstag-january-2-switzerland/"
+        },
+        {
+          "title": "Wikipedia – Berchtoldstag",
+          "url": "https://en.wikipedia.org/wiki/Berchtoldstag"
+        },
+        {
+          "title": "The Local – Berchtold’s Day",
+          "url": "https://www.thelocal.ch/20231229/berchtolds-day-where-in-switzerland-is-january-2nd-a-bank-holiday"
+        },
+        {
+          "title": "Interlaken Tourismus – Harder-Potschete",
+          "url": "https://www.interlaken.swiss/en/planning/events/top-events/harder-potschete"
+        },
+        {
+          "title": "Plattform J – Harder-Potschete",
+          "url": "https://www.plattformj.ch/artikel/206212/"
+        },
+        {
+          "title": "YouTube – La Harder-Potschete à Interlaken (4 minutes)",
+          "url": "https://www.youtube.com/watch?v=xRWRd_x3trM"
+        },
+        {
+          "title": "Wikimedia Commons – Unterseen from above 140622.jpg",
+          "url": "https://commons.wikimedia.org/wiki/File:Unterseen_from_above_140622.jpg"
+        },
+        {
+          "title": "Wikimedia Commons – 2025-08-22 - Harderbahn.jpg",
+          "url": "https://commons.wikimedia.org/wiki/File:2025-08-22_-_Harderbahn.jpg"
+        },
+        {
+          "title": "YouTube – Le cortège de l’année dernière, sans commentaire (10 minutes)",
+          "url": "https://www.youtube.com/watch?v=UAKw0t0hFgM"
+        }
+      ]
+    }
+  ]
+}

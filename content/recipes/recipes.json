@@ -3488,6 +3488,194 @@
       ],
       "tip": "Vorsichtig salzen, denn der Saucisson bringt selbst viel Salz mit. Dazu passt etwas Saures, zum Beispiel ein Endiviensalat oder Essiggurken.",
       "why": "Lauch hat jetzt Saison und macht hier die Hauptmenge aus. So genügt eine Wurst für zwei, und der Teller ist trotzdem voller Gemüse."
+    },
+    {
+      "id": "rueebli-kichererbsen-halloumi-blech",
+      "title": "Honig-Rüebli mit Halloumi, Kichererbsen und Zitronenjoghurt",
+      "diet": "vegi",
+      "time": "45 Min.",
+      "difficulty": "einfach",
+      "servings": 2,
+      "season": "Winter",
+      "featured": "2027-01-02",
+      "intro": "Alles auf ein Blech, und der Ofen macht den Rest. Süsse Rüebli, knusprige Kichererbsen und goldener Halloumi treffen auf kühlen Zitronenjoghurt.",
+      "ingredients": [
+        {
+          "qty": 500,
+          "unit": "g",
+          "item": "Rüebli, gern in verschiedenen Farben"
+        },
+        {
+          "qty": 1,
+          "unit": "",
+          "item": "rote Zwiebel"
+        },
+        {
+          "qty": 1,
+          "unit": "Dose",
+          "item": "Kichererbsen (ca. 240 g abgetropft)"
+        },
+        {
+          "qty": 200,
+          "unit": "g",
+          "item": "Halloumi"
+        },
+        {
+          "qty": 3,
+          "unit": "EL",
+          "item": "Olivenöl"
+        },
+        {
+          "qty": 1,
+          "unit": "TL",
+          "item": "Kreuzkümmel, gemahlen"
+        },
+        {
+          "qty": 1,
+          "unit": "TL",
+          "item": "geräuchertes Paprikapulver"
+        },
+        {
+          "qty": 1,
+          "unit": "EL",
+          "item": "Honig"
+        },
+        {
+          "qty": 150,
+          "unit": "g",
+          "item": "griechischer Joghurt"
+        },
+        {
+          "qty": 1,
+          "unit": "",
+          "item": "Bio-Zitrone"
+        },
+        {
+          "qty": 0.5,
+          "unit": "",
+          "item": "Knoblauchzehe"
+        },
+        {
+          "qty": 2,
+          "unit": "EL",
+          "item": "Kürbiskerne"
+        },
+        {
+          "qty": 0.5,
+          "unit": "Bund",
+          "item": "glatte Petersilie"
+        },
+        {
+          "qty": null,
+          "unit": "",
+          "item": "Salz, Pfeffer"
+        }
+      ],
+      "steps": [
+        "Ofen auf 210 Grad Ober- und Unterhitze vorheizen. Ein Blech mit Backpapier belegen.",
+        "Rüebli schälen und längs halbieren, dicke Exemplare vierteln. Zwiebel in Schnitze schneiden. Kichererbsen abgiessen, abspülen und mit einem Küchentuch sehr gut trocken reiben.",
+        "Rüebli, Zwiebel und Kichererbsen auf dem Blech mit Olivenöl, Kreuzkümmel, Paprikapulver, etwas Salz und Pfeffer mischen. Alles in einer Schicht verteilen und 20 Minuten backen.",
+        "Halloumi in 1 cm dicke Scheiben schneiden und trocken tupfen. Gemüse wenden, mit dem Honig beträufeln und den Halloumi dazulegen. Weitere 12 bis 15 Minuten backen, bis der Käse goldbraun ist.",
+        "Inzwischen etwas Zitronenschale fein in den Joghurt reiben. Mit 1 EL Zitronensaft, dem fein geriebenen Knoblauch und einer Prise Salz verrühren.",
+        "Kürbiskerne in einer Pfanne ohne Öl rösten, bis sie knacken. Petersilie grob hacken.",
+        "Joghurt auf zwei Teller streichen, das Ofengemüse mit dem Halloumi darauf anrichten und mit Kürbiskernen und Petersilie bestreuen."
+      ],
+      "tip": "Halloumi ist schon salzig, also das Gemüse nur leicht salzen. Dazu passt das Pita-Fladenbrot aus deinen gemerkten Rezepten.",
+      "why": "Kichererbsen und Halloumi liefern viel Eiweiss, und die Rüebli bringen Farbe und Nahrungsfasern dazu. So macht das Gericht ohne Beilage satt."
+    },
+    {
+      "id": "buendner-gerstensuppe",
+      "title": "Bündner Gerstensuppe mit Lauch, Sellerie und Bündnerfleisch",
+      "diet": "fleisch",
+      "time": "75 Min.",
+      "difficulty": "einfach",
+      "servings": 2,
+      "season": "Winter",
+      "featured": "2027-01-02",
+      "intro": "Die Suppe, die nach Skihütte schmeckt, auch wenn draussen nur Nebel ist. Sie köchelt fast von allein und wird am zweiten Tag noch besser.",
+      "ingredients": [
+        {
+          "qty": 80,
+          "unit": "g",
+          "item": "Rollgerste"
+        },
+        {
+          "qty": 50,
+          "unit": "g",
+          "item": "Speckwürfeli"
+        },
+        {
+          "qty": 50,
+          "unit": "g",
+          "item": "Bündnerfleisch, in dünnen Tranchen"
+        },
+        {
+          "qty": 1,
+          "unit": "",
+          "item": "kleine Zwiebel"
+        },
+        {
+          "qty": 1,
+          "unit": "",
+          "item": "Rüebli (ca. 120 g)"
+        },
+        {
+          "qty": 100,
+          "unit": "g",
+          "item": "Knollensellerie"
+        },
+        {
+          "qty": 1,
+          "unit": "",
+          "item": "kleiner Lauch (ca. 150 g)"
+        },
+        {
+          "qty": 150,
+          "unit": "g",
+          "item": "festkochende Kartoffeln"
+        },
+        {
+          "qty": 1,
+          "unit": "",
+          "item": "Lorbeerblatt"
+        },
+        {
+          "qty": 1,
+          "unit": "l",
+          "item": "Gemüse- oder Fleischbouillon"
+        },
+        {
+          "qty": 50,
+          "unit": "ml",
+          "item": "Rahm"
+        },
+        {
+          "qty": 1,
+          "unit": "TL",
+          "item": "Butter"
+        },
+        {
+          "qty": 0.5,
+          "unit": "Bund",
+          "item": "Schnittlauch"
+        },
+        {
+          "qty": null,
+          "unit": "",
+          "item": "Pfeffer, Muskatnuss, wenig Salz"
+        }
+      ],
+      "steps": [
+        "Zwiebel fein hacken. Rüebli, Sellerie und Kartoffeln schälen und in kleine Würfel von knapp 1 cm schneiden. Lauch längs halbieren, gut waschen und in feine Streifen schneiden. Bündnerfleisch ebenfalls in Streifen schneiden.",
+        "Butter in einem grossen Topf schmelzen. Speckwürfeli darin 3 bis 4 Minuten anbraten, dann die Zwiebel dazugeben und glasig dünsten.",
+        "Rollgerste, Rüebli und Sellerie beifügen und 3 Minuten unter Rühren mitdünsten.",
+        "Mit der Bouillon ablöschen, das Lorbeerblatt dazugeben und aufkochen. Zugedeckt bei kleiner Hitze 35 Minuten köcheln lassen. Ab und zu umrühren, damit die Gerste nicht am Boden klebt.",
+        "Kartoffeln und Lauch dazugeben und weitere 15 bis 20 Minuten köcheln, bis Gerste und Kartoffeln weich sind. Wird die Suppe zu dick, einen Schluck Wasser dazugeben.",
+        "Lorbeerblatt herausnehmen. Rahm und zwei Drittel des Bündnerfleischs einrühren und nur noch heiss werden lassen. Mit Pfeffer und Muskat abschmecken, erst am Schluss vorsichtig salzen.",
+        "In tiefe Teller schöpfen und mit dem restlichen Bündnerfleisch und viel Schnittlauch bestreuen."
+      ],
+      "tip": "Gleich die doppelte Menge kochen: Über Nacht saugt die Gerste Flüssigkeit auf. Beim Aufwärmen einfach etwas Bouillon dazugeben. Dazu passt dunkles Brot.",
+      "why": "Gerste enthält viele lösliche Nahrungsfasern und hält lange satt. Das Fleisch gibt hier vor allem Geschmack, die Hauptrolle spielen Gemüse und Getreide."
     }
   ]
 }
